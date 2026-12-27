@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF4DC">
+<meta name="robots" content="noindex">
+<title>आमाको औषधि</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF8EA; --card:#FFFFFF; --ink:#1F1A17; --soft:#5C534C; --line:#EADFCB; --well:#FBF0DA;
+  --sun:#FFB020; --saffron:#F28C0F; --red:#D7263D; --green:#15803D; --green-soft:#DCF5E3; --sky:#2B8FD6;
+  --m:#F28C0F; --a:#15803D; --e:#5B3FD1;
+  --shadow:0 2px 0 rgba(60,40,10,.05),0 14px 30px -18px rgba(60,40,10,.45);
+  --spring:cubic-bezier(.34,1.6,.5,1);
+  --display:"Baloo 2","Mukta",system-ui,sans-serif;
+  --body:"Mukta","Noto Sans Devanagari",system-ui,sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:clamp(18px,0.9vw + 12px,23px);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:linear-gradient(180deg,#BFE6FF 0,#FFF1D6 14rem,var(--bg) 26rem);color:var(--ink);font-family:var(--body);line-height:1.4;overscroll-behavior-y:none}
+button,input,select{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation;transition:transform .4s var(--spring)}
+button:active:not(:disabled){transform:scale(.95);transition-duration:.08s}
+:focus-visible{outline:4px solid var(--sky);outline-offset:3px;border-radius:10px}
+#app{max-width:72rem;margin:0 auto;padding:calc(.8rem + env(safe-area-inset-top,0px)) 1rem calc(5rem + env(safe-area-inset-bottom,0px))}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0}
+
+/* hero */
+.hero{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.sunwrap{flex:none;width:clamp(7rem,14vw,9.5rem);aspect-ratio:1;animation:bob 4s ease-in-out infinite}
+.sunwrap.jump{animation:jump .9s var(--spring) 2}
+.rays{transform-origin:100px 100px;animation:spin 40s linear infinite}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+.bubble{position:relative;flex:1;min-width:16rem;background:#fff;border-radius:1.6rem;padding:.9rem 1.2rem;box-shadow:var(--shadow)}
+.bubble::before{content:"";position:absolute;left:-.9rem;top:2.2rem;border:.6rem solid transparent;border-right:1rem solid #fff}
+.bubble h1{font-size:clamp(2rem,4vw,2.9rem);color:var(--red)}
+.bubble .greet{font-family:var(--display);font-weight:700;font-size:1.35rem;color:var(--saffron)}
+.bubble .date{font-weight:600;color:var(--soft);font-size:1.05rem}
+.toprow{display:flex;justify-content:flex-end;gap:.6rem;margin-bottom:.4rem}
+.langbtn{display:flex;border-radius:999px;background:#fff;box-shadow:var(--shadow);padding:.25rem}
+.langbtn button{padding:.45rem 1rem;border-radius:999px;font-weight:800;font-size:1rem;color:var(--soft)}
+.langbtn button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.clock{font-family:var(--display);font-weight:800;font-size:1.6rem;color:var(--ink)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes jump{0%,100%{transform:translateY(0) scale(1)}40%{transform:translateY(-22px) scale(1.08)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+
+/* quote */
+.quote{margin:1rem 0 0;padding:1.1rem 1.3rem;border-radius:1.6rem;background:linear-gradient(120deg,#FF7A59,#FFB020 55%,#FFD45C);color:#2A1300;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.quote::after{content:"❝";position:absolute;right:.6rem;top:-1.6rem;font-size:7rem;opacity:.18;font-family:Georgia,serif}
+.quote small{display:block;font-weight:800;letter-spacing:.04em;opacity:.8;font-size:.9rem}
+.quote p{margin:.2rem 0 0;font-family:var(--display);font-weight:700;font-size:clamp(1.35rem,2.4vw,1.75rem);line-height:1.3}
+.quote .en{font-family:var(--body);font-weight:600;font-size:1rem;opacity:.85;margin-top:.3rem}
+
+/* banners */
+.banner{display:flex;align-items:center;gap:.8rem;margin:.8rem 0 0;padding:.8rem 1.1rem;border-radius:1.2rem;font-weight:700;font-size:1.1rem;box-shadow:var(--shadow)}
+.banner .ic{font-size:1.8rem}
+.banner.warn{background:#FFE3E3;color:#8A1020}
+.banner.info{background:#E3F1FF;color:#0D3C66}
+.banner.due{background:var(--red);color:#fff;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.015)}}
+
+/* parts */
+.parts{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:.7rem;margin:1.2rem 0 .4rem}
+.part{position:relative;display:flex;flex-direction:column;align-items:center;gap:.1rem;padding:.8rem .4rem;border-radius:1.4rem;background:#fff;box-shadow:var(--shadow);border:4px solid transparent}
+.part .pi{font-size:2rem;line-height:1}
+.part b{font-family:var(--display);font-size:1.4rem}
+.part span{font-weight:700;color:var(--soft);font-size:1rem}
+.part[aria-pressed="true"]{border-color:var(--pc)}
+.part[aria-pressed="true"] b{color:var(--pc)}
+.part.done{background:var(--green-soft)}
+.part .flag{position:absolute;top:-.5rem;right:-.3rem;padding:.1rem .55rem;border-radius:999px;font-size:.8rem;font-weight:800}
+.part .flag.ok{background:var(--green);color:#fff}
+.part .flag.left{background:var(--red);color:#fff}
+
+/* steps */
+.step{margin:1.3rem 0 0;padding:1rem;border-radius:1.8rem;background:rgba(255,255,255,.55);border:3px solid var(--line)}
+.step.now{border-color:var(--red);background:#FFF0EC}
+.step.complete{border-color:#9ADBB0;background:#F1FBF4}
+.sthead{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin-bottom:.8rem}
+.sthead .time{font-family:var(--display);font-weight:800;font-size:1.7rem}
+.food{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .8rem;border-radius:999px;background:var(--well);font-weight:800;font-size:1.05rem}
+.food.before{background:#FFF1C2;color:#6A4A00}
+.food.with{background:#FFE1CC;color:#7A2E00}
+.food.after{background:#DDF0FF;color:#0B3B66}
+.nowtag{padding:.3rem .8rem;border-radius:999px;background:var(--red);color:#fff;font-weight:800;animation:pulse 1.4s ease-in-out infinite}
+.oktag{padding:.3rem .8rem;border-radius:999px;background:var(--green);color:#fff;font-weight:800}
+.speak{margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;padding:.5rem .9rem;border-radius:999px;background:#fff;box-shadow:var(--shadow);font-weight:800}
+.total{margin:-.3rem 0 .8rem;padding:.6rem .9rem;border-radius:1rem;background:#EEF4FF;color:#1C2F6B;font-weight:800;font-size:1.15rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17.5rem),1fr));gap:.9rem}
+.med{display:flex;flex-direction:column;background:#fff;border-radius:1.5rem;box-shadow:var(--shadow);overflow:hidden;border:3px solid transparent;transition:background .3s}
+.med.taken{background:var(--green-soft);border-color:#86D3A0}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#222}
+.photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.photos.one{grid-template-columns:1fr}
+.photos.one img{aspect-ratio:16/9}
+.mbody{padding:.8rem .9rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.mname{font-family:var(--display);font-weight:800;font-size:1.55rem;line-height:1.1}
+.mne{font-weight:700;color:var(--soft);font-size:1.05rem}
+.count{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.count .pills{display:flex;gap:.3rem;align-items:center}
+.count b{font-family:var(--display);font-size:1.6rem;color:var(--sky)}
+.colornote{font-weight:700;font-size:1rem;color:var(--soft)}
+.takebtn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:4.4rem;border-radius:1.2rem;background:var(--green);color:#fff;font-family:var(--display);font-weight:800;font-size:1.7rem;box-shadow:0 8px 0 #0E5A2A}
+.takebtn:active{box-shadow:0 2px 0 #0E5A2A;transform:translateY(5px)}
+.donebox{margin-top:auto;display:flex;flex-direction:column;align-items:center;gap:.25rem;padding:.6rem;border-radius:1.1rem;background:#fff;text-align:center}
+.donebox b{font-family:var(--display);font-size:1.45rem;color:var(--green)}
+.chipst{padding:.15rem .7rem;border-radius:999px;font-weight:800;font-size:1rem}
+.chipst.ok{background:var(--green);color:#fff}
+.chipst.late{background:#FFB020;color:#3A2400}
+.chipst.early{background:#CFE6FF;color:#0B3B66}
+.undo{margin-top:.2rem;padding:.4rem .9rem;border-radius:999px;background:var(--well);font-weight:800;font-size:.95rem}
+.empty{margin:1.4rem 0;padding:1.4rem;border-radius:1.6rem;background:#fff;text-align:center;font-weight:700;font-size:1.25rem;box-shadow:var(--shadow)}
+
+/* garden */
+.garden{margin:1.6rem 0 0;padding:1rem 1.2rem;border-radius:1.6rem;background:#fff;box-shadow:var(--shadow)}
+.garden h3{font-size:1.35rem;color:var(--green)}
+.flowers{display:grid;grid-template-columns:repeat(14,1fr);gap:.2rem;margin-top:.5rem}
+@media (max-width:700px){.flowers{grid-template-columns:repeat(7,1fr);row-gap:.5rem}}
+.fl{display:flex;flex-direction:column;align-items:center;font-size:1.7rem;line-height:1}
+.fl small{font-size:.7rem;font-weight:700;color:var(--soft);margin-top:.15rem}
+.fl.today{border-radius:.7rem;background:var(--well)}
+.fl .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--line);margin:.6rem 0}
+.streak{margin:.6rem 0 0;font-weight:800;font-size:1.15rem}
+.lock{display:grid;place-items:center;width:2.8rem;height:2.8rem;margin:.8rem auto 0;border-radius:50%;background:rgba(255,255,255,.8);font-size:1.2rem;opacity:.6}
+.credit{margin:1.2rem 0 0;text-align:center;font-size:.8rem;color:var(--soft)}
+
+/* overlays */
+.ov{position:fixed;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;padding:1rem;background:rgba(20,12,4,.55);animation:fade .25s}
+.ovp{position:relative;width:min(100%,46rem);max-height:94vh;overflow:auto;background:#FFF8EA;border-radius:2rem;padding:1.4rem;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);animation:pop .55s var(--spring)}
+.close{display:block;width:100%;margin-top:1rem;padding:1rem;border-radius:1.2rem;background:var(--ink);color:#fff;font-family:var(--display);font-weight:800;font-size:1.4rem;text-align:center}
+.zoomimgs{display:grid;gap:.6rem}
+.zoomimgs img{width:100%;border-radius:1rem;display:block}
+.celebrate{text-align:center}
+.celebrate .photo{width:min(60vw,36vh);aspect-ratio:1;object-fit:cover;border-radius:50%;border:8px solid #fff;box-shadow:0 18px 40px -16px rgba(0,0,0,.6);animation:pop .8s var(--spring)}
+.celebrate .fam{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;max-width:min(40rem,100%);margin:0 auto}
+@media (max-width:700px){.celebrate .fam{grid-template-columns:repeat(2,1fr);max-width:min(22rem,46vh)}}
+.celebrate .fam img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:1.4rem;border:5px solid #fff}
+.celebrate h1{font-size:clamp(2rem,6vw,3.2rem);color:var(--red);margin-top:.6rem}
+.celebrate h2{font-size:clamp(1.8rem,5vw,2.6rem);color:var(--green)}
+.celebrate p{font-weight:700;font-size:1.25rem;margin:.4rem 0 0}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}60%{transform:scale(1.04);opacity:1}100%{transform:scale(1)}}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+
+/* setup + caregiver */
+.setup{max-width:40rem;margin:3rem auto;text-align:center}
+.setup h1{font-size:2.4rem;color:var(--red);margin:.6rem 0}
+.btn{display:block;width:100%;margin:.7rem 0 0;padding:.9rem 1rem;border-radius:1.1rem;background:var(--ink);color:#fff;font-family:var(--display);font-weight:800;font-size:1.25rem;text-align:center;cursor:pointer}
+.btn.soft{background:#fff;color:var(--ink);box-shadow:var(--shadow)}
+.btn.green{background:var(--green)}
+.btn.red{background:var(--red)}
+.btn.small{display:inline-block;width:auto;padding:.45rem .9rem;font-size:1rem;margin:.2rem .2rem 0 0}
+.cg{font-size:.92rem}
+.cg h2{font-size:1.6rem;margin:.4rem 0}
+.cg h3{font-size:1.15rem;margin:1rem 0 .3rem}
+.tabs{display:flex;gap:.4rem;flex-wrap:wrap;margin:.6rem 0 1rem}
+.tabs button{padding:.5rem .9rem;border-radius:999px;background:#fff;box-shadow:var(--shadow);font-weight:800}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.box{background:#fff;border-radius:1.2rem;padding:.9rem 1rem;margin:.6rem 0;box-shadow:var(--shadow)}
+.row{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.row>label{display:flex;flex-direction:column;font-weight:700;font-size:.85rem;color:var(--soft);gap:.15rem}
+.cg input,.cg select{padding:.45rem .6rem;border:2px solid var(--line);border-radius:.7rem;background:#fff;font-weight:600;min-width:0}
+.cg table{width:100%;border-collapse:collapse;font-size:.9rem}
+.cg td,.cg th{text-align:left;padding:.4rem .35rem;border-bottom:1px solid var(--line);vertical-align:top}
+.cg th{color:var(--soft);font-weight:800}
+.st-ok{color:var(--green);font-weight:800}
+.st-late{color:#9A5B00;font-weight:800}
+.st-miss{color:var(--red);font-weight:800}
+.dayrow{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;font-weight:700}
+.stepr{display:inline-flex;align-items:center;border:2px solid var(--line);border-radius:.8rem;overflow:hidden;background:#fff}
+.stepr button{width:2.2rem;height:2.2rem;font-weight:800;font-size:1.2rem;background:var(--well)}
+.stepr span{min-width:2.4rem;text-align:center;font-weight:800}
+.wk{display:grid;grid-template-columns:repeat(7,auto);gap:.3rem;align-items:center}
+.wk div{display:flex;flex-direction:column;align-items:center;font-size:.75rem;font-weight:800;color:var(--soft)}
+.wk .stepr button{width:1.8rem;height:1.9rem}
+.wk .stepr span{min-width:1.6rem}
+.thumbs{display:flex;gap:.4rem}
+.thumbs img{width:5.5rem;height:4rem;object-fit:cover;border-radius:.5rem}
+.note{color:var(--soft);font-size:.85rem;margin:.3rem 0 0}
+.pin{max-width:22rem;margin:0 auto;text-align:center}
+.pin .dots{display:flex;justify-content:center;gap:.8rem;margin:1rem 0}
+.pin .dots i{width:1.2rem;height:1.2rem;border-radius:50%;border:3px solid var(--ink)}
+.pin .dots i.on{background:var(--ink)}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.keys button{padding:1rem 0;border-radius:1rem;background:#fff;box-shadow:var(--shadow);font-family:var(--display);font-weight:800;font-size:1.6rem}
+.err{color:var(--red);font-weight:800;min-height:1.4rem}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<div id="ov"></div>
+<canvas id="fx"></canvas>
+<script>
+"use strict";
+const QUOTES=[
+["थोपा थोपा पानीले घैँटो भरिन्छ।","Drop by drop, the pot fills up."],
+["स्वास्थ्य नै सबैभन्दा ठूलो धन हो।","Health is the greatest wealth."],
+["आमाको माया, बरको छाया।","A mother's love is like the cool shade of a banyan tree."],
+["समयमा गरेको काम, सुनको दाम।","A task done on time is worth gold."],
+["हाँस्नु नै सबैभन्दा राम्रो औषधि हो।","Laughter is the best medicine."],
+["धैर्यको फल मीठो हुन्छ।","The fruit of patience is sweet."],
+["हरेक बिहान नयाँ सुरुवात हो।","Every morning is a new beginning."],
+["जननी जन्मभूमिश्च स्वर्गादपि गरीयसी।","Mother and motherland are greater even than heaven."],
+["चक्की सानो छ, तर यसको काम ठूलो छ।","The tablet is small, but its work is big."],
+["नातिनातिनाको हाँसो, हजुरआमाको खुसी।","The grandchildren's laughter is Grandma's joy."],
+["जहाँ इच्छा, त्यहाँ उपाय।","Where there is a will, there is a way."],
+["शान्त मन, स्वस्थ तन।","A calm mind makes a healthy body."],
+["आफू भला त जगत भला।","Be good yourself, and the world is good to you."],
+["जस्तो बीउ, उस्तै फल।","As the seed, so the fruit."],
+["जस्तो संगत, उस्तै रंगत।","We take the colour of the company we keep."],
+["दुःख बाँडे आधा, सुख बाँडे दोब्बर।","Sorrow shared is halved; joy shared is doubled."],
+["रात जति अँध्यारो भए पनि बिहान हुन्छ।","However dark the night, morning always comes."],
+["घाम लागेपछि कुहिरो आफैँ हट्छ।","When the sun comes out, the fog clears by itself."],
+["तपाईँको स्वास्थ्य हामी सबैको खुसी हो।","Your health is the happiness of all of us."],
+["तपाईँ हाम्रो घरको उज्यालो हुनुहुन्छ।","You are the light of our home."],
+["शान्तिभन्दा ठूलो सुख अरू छैन। — बुद्ध","There is no happiness greater than peace. — The Buddha"],
+["आरोग्य सबैभन्दा ठूलो लाभ हो, सन्तोष सबैभन्दा ठूलो धन। — बुद्ध","Health is the greatest gift, contentment the greatest wealth. — The Buddha"],
+["मन नै सबै कुराको अगुवा हो। — बुद्ध","The mind leads everything. — The Buddha"],
+["घृणाले घृणा मेटिँदैन, मायाले मात्र मेटिन्छ। — बुद्ध","Hatred never ends hatred; only love ends it. — The Buddha"],
+["कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। — गीता","Your right is to your work alone, never to its fruits. — Bhagavad Gita"],
+["योगः कर्मसु कौशलम्। — गीता","Doing your work with skill is itself yoga. — Bhagavad Gita"],
+["आफैँले आफूलाई उठाउनुपर्छ, आफूलाई कहिल्यै नगिराउनू। — गीता","Lift yourself up by your own effort; never let yourself sink. — Bhagavad Gita"],
+["सन्तुलित खाना, आराम र निद्राले दुःख हटाउँछ। — गीता","Balanced food, rest and sleep take away sorrow. — Bhagavad Gita"],
+["असतो मा सद्गमय, तमसो मा ज्योतिर्गमय।","Lead me from untruth to truth, from darkness to light."],
+["सर्वे भवन्तु सुखिनः, सर्वे सन्तु निरामयाः।","May all be happy, may all be free from illness."],
+["वसुधैव कुटुम्बकम् — सारा संसार एउटै परिवार हो।","The whole world is one family."],
+["मातृदेवो भव।","Honour your mother as God."],
+["सत्यमेव जयते।","Truth alone triumphs."],
+["जे भयो राम्रै भयो, जे हुँदैछ त्यो पनि राम्रै हुँदैछ।","What happened was for the good; what is happening is for the good too."],
+["भगवान्‌ले जे गर्छन्, राम्रैका लागि गर्छन्।","Whatever God does is for the good."],
+["हरेक दिन भगवान्‌को उपहार हो।","Every day is a gift from God."],
+["औषधि समयमा, स्वास्थ्य सधैँभरि।","Medicines on time, health all the time."],
+["समयमा औषधि, खुसी परिवार।","Medicines on time make a happy family."],
+["शरीर मन्दिर हो, यसको हेरचाह गरौँ।","The body is a temple; let us take care of it."],
+["आफ्नो ख्याल गर्नु भनेको परिवारको ख्याल गर्नु हो।","Taking care of yourself is taking care of the family."],
+["नियमित जीवन, निरोगी जीवन।","A regular life is a healthy life."],
+["बिहानको हिँडाइ, दिनभरिको औषधि।","A morning walk is medicine for the whole day."],
+["मनमा शान्ति, जीवनमा कान्ति।","Peace in the heart brings a glow to life."],
+["मुस्कानले दिन उज्यालो बनाउँछ।","A smile brightens the whole day."],
+["तपाईँको मुस्कान हाम्रो घरको घाम हो।","Your smile is the sunshine of our home."],
+["मीठो बोलीले सबैको मन जित्छ।","Sweet words win every heart."],
+["आज गर्ने काम भोलिलाई नसार।","Don't put off today's task until tomorrow."],
+["कर्म गर, फलको चिन्ता नगर।","Do your duty and don't worry about the result."],
+["गर्नेलाई के गाह्रो!","Nothing is hard for the one who tries."],
+["बिस्तारै हिँड्ने पनि टाढा पुग्छ।","Even the one who walks slowly goes far."],
+["बाटो जति लामो भए पनि एक पाइलाबाट सुरु हुन्छ।","However long the road, it starts with one step."],
+["जसले सहन्छ, उसले रहन्छ।","Those who are patient are the ones who last."],
+["दुःखपछि सुख आउँछ।","After hardship comes happiness."],
+["मनले हारे सबै हारिन्छ, मनले जिते सबै जितिन्छ।","Lose heart and you lose everything; keep heart and you win everything."],
+["मनको बल नै सबैभन्दा ठूलो बल हो।","Strength of mind is the greatest strength."],
+["आशा नै जीवन हो।","Hope is life itself."],
+["सूर्य हरेक दिन उदाउँछ, आशा पनि।","The sun rises every day, and so does hope."],
+["सानो दियोले पनि ठूलो अँध्यारो हटाउँछ।","Even a small lamp drives away great darkness."],
+["फूलले आफ्नो सुगन्ध सबैलाई बाँड्छ।","A flower shares its fragrance with everyone."],
+["फूल फुल्न समय लाग्छ, धैर्य राखौँ।","Flowers take time to bloom; let us be patient."],
+["हिमाल जस्तै अटल, नदी जस्तै शीतल।","Steady like the Himalaya, cool like the river."],
+["हरियो वन, नेपालको धन।","Green forests are Nepal's wealth."],
+["रुखले छाया दिन्छ, फल दिन्छ, केही माग्दैन — आमा जस्तै।","A tree gives shade and fruit and asks for nothing, just like a mother."],
+["आमाको आशीर्वाद, सन्तानको शक्ति।","A mother's blessing is her children's strength."],
+["आमा, तपाईँ हाम्रो पहिलो गुरु हुनुहुन्छ।","Aama, you are our first teacher."],
+["आमाको हातको खाना संसारकै मीठो।","Food from Aama's hands is the tastiest in the world."],
+["परिवारको माया नै जीवनको सबैभन्दा ठूलो सम्पत्ति हो।","A family's love is life's greatest treasure."],
+["दिलमा माया भए घर नै स्वर्ग हुन्छ।","With love in the heart, home becomes heaven."],
+["माया गर्नेको मन कहिल्यै बूढो हुँदैन।","A loving heart never grows old."],
+["उमेर त अङ्क मात्र हो, मन सधैँ जवान।","Age is just a number; the heart stays young."],
+["बूढो हुनु भनेको अनुभवको खानी हुनु हो।","Growing older means becoming a treasure of experience."],
+["धन्यवाद भन्ने बानीले मन हलुका हुन्छ।","The habit of saying thank you makes the heart light."],
+["सानो खुसीमा पनि ठूलो आनन्द हुन्छ।","Small joys hold great happiness."],
+["राम्रो सोच, राम्रो दिन।","Good thoughts make a good day."],
+["जसको मन सफा, उसको जीवन सफल।","A clean heart makes a successful life."],
+["जसको भगवान्‌मा भरोसा, उसलाई केको डर?","What is there to fear for one who trusts in God?"],
+["ईश्वरमा भरोसा राख, आफ्नो कर्म गर।","Trust in God, and do your own part."],
+["मनमा भक्ति, शरीरमा शक्ति।","Devotion in the heart, strength in the body."],
+["हरेक सास एउटा प्रार्थना हो।","Every breath is a prayer."],
+["नयाँ दिन, नयाँ आशा, नयाँ उमङ्ग।","A new day, new hope, new joy."],
+["आज पनि तपाईँ बलियो हुनुहुन्छ।","Today, too, you are strong."],
+["एक पाइला आज, स्वस्थ भोलि।","One step today, a healthy tomorrow."],
+["तपाईँ नियमित हुनुहुन्छ, त्यसैले हामी ढुक्क छौँ।","You are regular, so we are at peace."],
+["धेरै हाँस्नुहोस्, थोरै चिन्ता गर्नुहोस्।","Laugh more, worry less."],
+["चिन्ता गर्नुभन्दा चिन्तन गर्नु राम्रो।","Better to reflect than to worry."],
+["पानी पिउँदा मुहान सम्झनू।","When you drink water, remember its source."],
+["मेहनतको रोटी मीठो हुन्छ।","Bread earned by hard work tastes sweet."],
+["राम्रो काम गर्न कहिल्यै ढिलो हुँदैन।","It is never too late to do good."],
+["धेरै बोल्नुभन्दा राम्रोसँग सुन्नु असल।","Listening well is better than talking much."],
+["ठूलाको आशीर्वाद, सानाको सुख।","The blessing of elders is the happiness of the young."],
+["उकालो चढ्दा बिस्तारै, तर रोकिनु हुँदैन।","Climb the hill slowly, but never stop."],
+["हिउँ पग्लिन्छ र नदी बन्छ, दुःख पनि सुख बन्छ।","Snow melts and becomes a river; sorrow too becomes joy."],
+["सानो काम पनि मन लगाएर गरे ठूलो हुन्छ।","Even a small task done with heart becomes great."],
+["जति बाँड्यो, उति बढ्छ — माया र ज्ञान।","The more you share love and knowledge, the more they grow."],
+["गुनासो गर्नुभन्दा एउटा दियो बाल्नु राम्रो।","Better to light one lamp than to complain about the dark."],
+["एकले थुके सुकिन्छ, सयले थुके नदी बग्छ।","Alone we are little; together we are a river."],
+["पानी बग्छ, ढुङ्गा रहन्छ।","Water flows on, the stone remains."],
+["आफ्नो हात जगन्नाथ।","Your own hands are your best help."],
+["पहिले आफू स्वस्थ, अनि संसार मस्त।","First be healthy yourself, and the world feels wonderful."],
+["बिहानको घाम र तातो पानी, दिनको सुरुवात राम्रो।","Morning sun and warm water make a good start to the day."],
+["आज पनि औषधि समयमा, स्याबास!","Medicines on time again today, well done!"],
+["तपाईँको हेरचाहले हामी सबैलाई बल दिन्छ।","Your care for yourself gives strength to all of us."],
+["दीर्घायु होस्, सधैँ स्वस्थ रहनुहोस्।","May you live long and always stay healthy."],
+["भगवान्‌ले तपाईँलाई सधैँ खुसी राखून्।","May God always keep you happy."],
+["तपाईँको हाँसोले घर सधैँ गुञ्जियोस्।","May your laughter always fill our home."],
+["चाँदनी रात जस्तै तपाईँको मन सधैँ उज्यालो रहोस्।","May your heart stay bright like a moonlit night."],
+["गुरु, आमा र भगवान्‌को आशीर्वाद सधैँ साथमा।","The blessings of teacher, mother and God are always with us."],
+["जीवन यात्रा हो, हरेक दिनको आनन्द लिनुहोस्।","Life is a journey; enjoy every day of it."],
+["अघि बढ्नुहोस्, पछि फर्केर चिन्ता नगर्नुहोस्।","Keep moving forward; don't look back in worry."],
+["सबैभन्दा मीठो पल त परिवारसँगको पल हो।","The sweetest moments are the ones with family."],
+["राम्रो निद्रा, आधा निरोगिता।","Good sleep is half of good health."],
+["पानी पिउनुहोस्, हाँस्नुहोस्, आराम गर्नुहोस्।","Drink water, laugh, and rest."],
+["तपाईँको आशीर्वादले नातिनातिनाहरू फुलिरहेका छन्।","With your blessings, the grandchildren are blossoming."],
+["आमा हुनु संसारकै सबैभन्दा ठूलो वरदान हो।","Being a mother is the greatest blessing in the world."],
+["सानो सानो पाइला, ठूलो ठूलो यात्रा।","Little steps make great journeys."],
+["जहाँ माया हुन्छ, त्यहाँ भगवान् बस्छन्।","Where there is love, God lives."],
+["हरेक साँझ धन्यवाद, हरेक बिहान नयाँ आशा।","Every evening, thanks; every morning, new hope."],
+["फूल जस्तै मुस्कुराउनुहोस्, घाम जस्तै चम्किनुहोस्।","Smile like a flower, shine like the sun."]
+];
+
+/* ===== helpers ===== */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad2=n=>String(n).padStart(2,"0");
+const DEV="०१२३४५६७८९";
+let PACK=null,LOG={days:{},undos:[]};
+const lang=()=>(PACK&&PACK.settings&&PACK.settings.lang)||"ne";
+const tt=(ne,en)=>lang()==="en"?en:ne;
+const nd=s=>lang()==="ne"?String(s).replace(/[0-9]/g,d=>DEV[d]):String(s);
+const PARTS={m:{ne:"बिहान",en:"Morning",ic:"🌅",c:"var(--m)"},a:{ne:"दिउँसो",en:"Afternoon",ic:"☀️",c:"var(--a)"},e:{ne:"बेलुका",en:"Evening",ic:"🌙",c:"var(--e)"}};
+const FOOD={before:{ne:"खाना खानुअघि",en:"Before food",ic:"⏳"},with:{ne:"खानासँगै",en:"With food",ic:"🍛"},after:{ne:"खाना खाएपछि",en:"After food",ic:"✅"}};
+const WD_NE=["आइतबार","सोमबार","मङ्गलबार","बुधबार","बिहीबार","शुक्रबार","शनिबार"];
+const WD_SHORT=["आइत","सोम","मङ्गल","बुध","बिही","शुक्र","शनि"];
+const WD_EN=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const MON_NE=["जनवरी","फेब्रुअरी","मार्च","अप्रिल","मे","जुन","जुलाई","अगस्ट","सेप्टेम्बर","अक्टोबर","नोभेम्बर","डिसेम्बर"];
+const MON_EN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const COLORS={white:{hex:"#F7F7F2",ne:"सेतो",en:"white"},red:{hex:"#E2512F",ne:"रातो",en:"red"},blue:{hex:"#2EC4D6",ne:"नीलो",en:"blue"},pink:{hex:"#F4A6B8",ne:"गुलाबी",en:"pink"},yellow:{hex:"#F6D04D",ne:"पहेँलो",en:"yellow"},green:{hex:"#7ACB7A",ne:"हरियो",en:"green"},orange:{hex:"#F59A3A",ne:"सुन्तला",en:"orange"},unknown:{hex:"#D7DADF",ne:"",en:""}};
+
+/* ===== storage ===== */
+function idb(){return new Promise((res,rej)=>{const r=indexedDB.open("aama",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});}
+async function idbGet(k){const db=await idb();return new Promise((res,rej)=>{const q=db.transaction("kv").objectStore("kv").get(k);q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error);});}
+async function idbSet(k,v){const db=await idb();return new Promise((res,rej)=>{const tx=db.transaction("kv","readwrite");tx.objectStore("kv").put(v,k);tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error);});}
+const LKEY="aama-log-v1";
+function loadLog(){try{const o=JSON.parse(localStorage.getItem(LKEY));if(o&&o.days)LOG=Object.assign({days:{},undos:[]},o);}catch(e){}}
+let logStr="";
+function saveLog(){try{const s=JSON.stringify(LOG);if(s!==logStr){localStorage.setItem(LKEY,s);logStr=s;idbSet("log",LOG).catch(()=>{});}}catch(e){toast(tt("सेभ हुन सकेन","Could not save"));}}
+let packTimer=0;
+function savePack(){clearTimeout(packTimer);packTimer=setTimeout(()=>{idbSet("pack",PACK).catch(()=>toast("Could not save settings"));},150);}
+
+/* ===== time ===== */
+const nowD=()=>new Date();
+function dkey(d){return d.getFullYear()+"-"+pad2(d.getMonth()+1)+"-"+pad2(d.getDate());}
+function todayKey(){return dkey(new Date(Date.now()-3*3600e3));}
+function keyDate(k){const a=k.split("-").map(Number);return new Date(a[0],a[1]-1,a[2],12);}
+function addDays(k,n){const d=keyDate(k);d.setDate(d.getDate()+n);return dkey(d);}
+function weekday(k){return keyDate(k).getDay();}
+function schedTs(k,hhmm){const a=k.split("-").map(Number),b=hhmm.split(":").map(Number);const d=new Date(a[0],a[1]-1,a[2],b[0],b[1]);if(b[0]<3)d.setDate(d.getDate()+1);return d.getTime();}
+function fmtTime(hhmm,withWord){const b=hhmm.split(":").map(Number),h=b[0],m=b[1];
+  if(lang()==="en"){const h12=((h+11)%12)+1;return h12+":"+pad2(m)+" "+(h<12?"am":"pm");}
+  const w=h<3?"राति":h<12?"बिहान":h<17?"दिउँसो":h<20?"बेलुका":"राति";const h12=((h+11)%12)+1;
+  return (withWord===false?"":w+" ")+nd(h12+":"+pad2(m));}
+function fmtTs(ts){const d=new Date(ts);return fmtTime(pad2(d.getHours())+":"+pad2(d.getMinutes()));}
+function dur(m){m=Math.abs(m);const h=Math.floor(m/60),mm=m%60;
+  if(lang()==="en")return (h?h+" hr ":"")+(mm||!h?mm+" min":"").trim();
+  return ((h?nd(h)+" घण्टा ":"")+(mm||!h?nd(mm)+" मिनेट":"")).trim();}
+function lateInfo(late){if(late>15)return {c:"late",t:tt(dur(late)+" ढिलो",dur(late)+" late")};
+  if(late<-30)return {c:"early",t:tt(dur(late)+" चाँडो",dur(late)+" early")};return {c:"ok",t:tt("समयमै","On time")};}
+function cnt(n){const w={0.5:["आधा चक्की","Half a tablet"],1:["१ चक्की","1 tablet"],1.5:["डेढ चक्की","1½ tablets"],2:["२ चक्की","2 tablets"],2.5:["अढाई चक्की","2½ tablets"],3:["३ चक्की","3 tablets"]};
+  if(w[n])return tt(w[n][0],w[n][1]);return tt(nd(n)+" चक्की",n+" tablets");}
+function cntSpeak(n){const w={0.5:"आधा",1:"एक",1.5:"डेढ",2:"दुई",2.5:"अढाई",3:"तीन",4:"चार"};return (w[n]||n)+" चक्की";}
+
+/* ===== plan ===== */
+const sortedSteps=()=>PACK.steps.slice().sort((a,b)=>{const x=a.time<"03:00"?"9"+a.time:a.time,y=b.time<"03:00"?"9"+b.time:b.time;return x<y?-1:x>y?1:0;});
+function planFor(k){const wd=weekday(k),out=[];
+  sortedSteps().forEach(s=>s.items.forEach(it=>{const n=it.days?Number(it.days[wd]):Number(it.n);if(!(n>0))return;const m=PACK.meds[it.med];if(!m)return;
+    out.push({k:s.id+":"+it.med,step:s.id,part:s.part,time:s.time,food:s.food||"",med:it.med,name:m.name,n});}));return out;}
+function dayRec(k){return LOG.days[k]||(LOG.days[k]={plan:[],taken:{}});}
+function syncToday(){const k=todayKey(),r=dayRec(k);r.plan=planFor(k);
+  const cut=addDays(k,-400);Object.keys(LOG.days).forEach(d=>{if(d<cut)delete LOG.days[d];});
+  if(LOG.undos.length>300)LOG.undos=LOG.undos.slice(-300);saveLog();return r;}
+function stepsOfDay(r){const m=new Map();r.plan.forEach(p=>{if(!m.has(p.step))m.set(p.step,{id:p.step,part:p.part,time:p.time,food:p.food,items:[]});m.get(p.step).items.push(p);});return [...m.values()];}
+const stepDone=(r,s)=>s.items.every(p=>r.taken[p.k]);
+function partState(r,part){const its=r.plan.filter(p=>p.part===part);return {n:its.length,done:its.filter(p=>r.taken[p.k]).length};}
+function dayStatus(k){const r=LOG.days[k];if(!r||!r.plan.length)return "none";const done=r.plan.filter(p=>r.taken[p.k]).length;return done===r.plan.length?"full":done?"part":"none";}
+function streak(){const t=todayKey();let k=dayStatus(t)==="full"?t:addDays(t,-1),n=0;while(dayStatus(k)==="full"&&n<2000){n++;k=addDays(k,-1);}return n;}
+function dailyUse(med){let wk=0;PACK.steps.forEach(s=>s.items.forEach(it=>{if(it.med!==med)return;wk+=it.days?it.days.reduce((a,b)=>a+Number(b),0):Number(it.n)*7;}));return wk/7;}
+function daysLeft(med){const m=PACK.meds[med];if(!m||m.stock==null)return null;const u=dailyUse(med);if(!u)return null;return Math.floor(m.stock/u+1e-9);}
+function adjustStock(med,d){const m=PACK.meds[med];if(m&&m.stock!=null){m.stock=Math.max(0,Math.round((m.stock+d)*2)/2);savePack();}}
+
+/* ===== actions ===== */
+let UNDO_UNTIL={};
+function take(k){
+  const d=todayKey(),r=dayRec(d);if(r.taken[k])return;const p=r.plan.find(x=>x.k===k);if(!p)return;
+  const t=Date.now(),late=Math.round((t-schedTs(d,p.time))/60000);
+  r.taken[k]={t,late,n:p.n,time:p.time,name:p.name};adjustStock(p.med,-p.n);UNDO_UNTIL[k]=t+120000;saveLog();
+  buzz([25,40,25]);chime(1);
+  const s=stepsOfDay(r).find(x=>x.id===p.step),ps=partState(r,p.part),all=r.plan.every(x=>r.taken[x.k]);
+  render();
+  if(all){setTimeout(()=>celebrate("day"),350);}
+  else if(ps.done===ps.n){setTimeout(()=>celebrate("part"),350);}
+  else if(s&&stepDone(r,s)){toast(tt("स्याबास! ✓","Well done! ✓"));burst(50);}
+}
+function undo(k,by,day){const d=day||todayKey(),r=dayRec(d),old=r.taken[k];if(!old)return;
+  delete r.taken[k];const p=(r.plan.find(x=>x.k===k)||{});if(d===todayKey()&&p.med)adjustStock(p.med,old.n);
+  LOG.undos.push({d,k,name:old.name,t:old.t,at:Date.now(),by:by||"aama"});delete UNDO_UNTIL[k];saveLog();render();}
+
+/* ===== sound, voice, buzz ===== */
+let AC=null;
+function audio(){try{if(!AC)AC=new (window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume();}catch(e){}return AC;}
+document.addEventListener("pointerdown",audio,{once:true});
+function chime(times){if(!PACK||PACK.settings.sound===false)return;const ac=audio();if(!ac)return;const notes=[784,988,1175,1568];
+  for(let r=0;r<(times||1);r++)notes.forEach((f,i)=>{const t=ac.currentTime+r*0.9+i*0.13,o=ac.createOscillator(),g=ac.createGain();o.type="sine";o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(0.25,t+0.02);g.gain.exponentialRampToValueAtTime(0.001,t+0.6);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+0.65);});}
+function buzz(p){try{navigator.vibrate&&navigator.vibrate(p);}catch(e){}}
+function speak(text){try{const ss=window.speechSynthesis;if(!ss)return toast(tt("यो ट्याब्लेटमा आवाज छैन","No voice on this tablet"));ss.cancel();const u=new SpeechSynthesisUtterance(text);const vs=ss.getVoices();
+  const want=lang()==="en"?["en-IN","en"]:["ne-NP","ne","hi-IN","hi"];let v=null;for(const w of want){v=vs.find(x=>x.lang&&x.lang.replace("_","-").toLowerCase().startsWith(w.toLowerCase()));if(v)break;}
+  if(v){u.voice=v;u.lang=v.lang;}else u.lang=lang()==="en"?"en-IN":"hi-IN";u.rate=0.85;ss.speak(u);}catch(e){}}
+function speakStep(sid){const r=dayRec(todayKey()),s=stepsOfDay(r).find(x=>x.id===sid);if(!s)return;
+  let t=lang()==="en"?PARTS[s.part].en+", "+(s.food?FOOD[s.food].en+". ":""):PARTS[s.part].ne+", "+(s.food?FOOD[s.food].ne+"। ":"");
+  s.items.forEach(p=>{const m=PACK.meds[p.med];t+=lang()==="en"?m.name+", "+cnt(p.n)+". ":(m.ne||m.name)+", "+cntSpeak(p.n)+"। ";});speak(t);}
+
+/* ===== confetti + toast ===== */
+let bits=[],fxOn=false;
+function burst(n){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;const c=$("#fx");if(!c||!c.getContext)return;const ctx=c.getContext("2d");if(!ctx)return;
+  const dpr=window.devicePixelRatio||1,W=c.width=innerWidth*dpr,H=c.height=innerHeight*dpr,cols=["#D7263D","#FFB020","#15803D","#2B8FD6","#F28C0F","#FFFFFF"];
+  for(let i=0;i<n;i++)bits.push({x:W/2+(Math.random()-.5)*W*.5,y:H*.3,vx:(Math.random()-.5)*24*dpr,vy:(-Math.random()*20-8)*dpr,r:(5+Math.random()*7)*dpr,a:Math.random()*6,va:(Math.random()-.5)*.4,c:cols[i%cols.length],l:0});
+  if(fxOn)return;fxOn=true;(function step(){ctx.clearRect(0,0,W,H);bits=bits.filter(p=>p.l<170&&p.y<H+50);bits.forEach(p=>{p.l++;p.vy+=.85*dpr;p.vx*=.985;p.x+=p.vx;p.y+=p.vy;p.a+=p.va;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.a);ctx.fillStyle=p.c;ctx.globalAlpha=Math.max(0,1-p.l/170);ctx.fillRect(-p.r,-p.r*.45,p.r*2,p.r*.9);ctx.restore();});if(bits.length)requestAnimationFrame(step);else{fxOn=false;ctx.clearRect(0,0,W,H);}})();}
+let toastT=0;
+function toast(t){let el=$("#toast");if(!el){el=document.createElement("div");el.id="toast";el.style.cssText="position:fixed;left:0;right:0;top:calc(1rem + env(safe-area-inset-top,0px));display:flex;justify-content:center;z-index:45;pointer-events:none";document.body.appendChild(el);}
+  el.innerHTML='<div style="padding:.8rem 1.4rem;border-radius:999px;background:#15803D;color:#fff;font-family:var(--display);font-weight:800;font-size:1.4rem;box-shadow:0 14px 30px -12px rgba(0,0,0,.5);animation:pop .5s var(--spring)">'+esc(t)+'</div>';clearTimeout(toastT);toastT=setTimeout(()=>{el.innerHTML="";},2600);}
+
+/* ===== character ===== */
+function sunSVG(){return `<svg viewBox="0 0 200 200" role="img" aria-label="${esc(tt("मुस्कुराउँदै गरेको घाम","Smiling sun"))}">
+<defs><radialGradient id="sg" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#FFE680"/><stop offset=".7" stop-color="#FFB020"/><stop offset="1" stop-color="#F28C0F"/></radialGradient></defs>
+<g class="rays">${Array.from({length:12},(_,i)=>`<path d="M100 6 L110 34 L90 34 Z" fill="${i%2?"#FFB020":"#FF7A2F"}" transform="rotate(${i*30} 100 100)"/>`).join("")}</g>
+<circle cx="100" cy="100" r="62" fill="url(#sg)"/>
+<circle cx="100" cy="64" r="4.5" fill="#D7263D"/>
+<g class="eye"><ellipse cx="78" cy="92" rx="7" ry="9" fill="#3A2210"/><circle cx="80" cy="89" r="2.4" fill="#fff"/></g>
+<g class="eye"><ellipse cx="122" cy="92" rx="7" ry="9" fill="#3A2210"/><circle cx="124" cy="89" r="2.4" fill="#fff"/></g>
+<circle cx="66" cy="114" r="9" fill="#FF7A8A" opacity=".55"/><circle cx="134" cy="114" r="9" fill="#FF7A8A" opacity=".55"/>
+<path d="M76 116 Q100 142 124 116 Q100 128 76 116 Z" fill="#8A2A12"/><path d="M86 125 Q100 133 114 125 Q100 129 86 125Z" fill="#FF8A7A"/>
+</svg>`;}
+
+/* ===== pills ===== */
+function pillSVG(color,shape,half){const c=(COLORS[color]||COLORS.unknown).hex,w=shape==="oval"?44:30,h=30;
+  const body=shape==="oval"?`<rect x="1.5" y="1.5" width="${w-3}" height="${h-3}" rx="13.5" fill="${c}" stroke="#7A6F66" stroke-width="2"/>`:`<circle cx="15" cy="15" r="13.5" fill="${c}" stroke="#7A6F66" stroke-width="2"/>`;
+  if(!half)return `<svg width="${w*1.3}" height="${h*1.3}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${body}</svg>`;
+  return `<svg width="${w*1.3}" height="${h*1.3}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><defs><clipPath id="hc${w}"><rect x="0" y="0" width="${w/2}" height="${h}"/></clipPath></defs><g opacity=".22">${body}</g><g clip-path="url(#hc${w})">${body}</g><line x1="${w/2}" y1="1" x2="${w/2}" y2="${h-1}" stroke="#7A6F66" stroke-width="2" stroke-dasharray="3 2"/></svg>`;}
+function pills(m,n){let h="";const whole=Math.floor(n),half=n-whole>=0.5;for(let i=0;i<whole;i++)h+=pillSVG(m.color,m.shape);if(half)h+=pillSVG(m.color,m.shape,true);return h;}
+
+/* ===== views: home ===== */
+function img(key){return (PACK.images&&PACK.images[key])||"";}
+function curPartDefault(r){const h=nowD().getHours(),p=(h>=3&&h<12)?"m":(h>=12&&h<17)?"a":"e";const have=["m","a","e"].filter(x=>r.plan.some(q=>q.part===x));return have.indexOf(p)>-1?p:(have[0]||"m");}
+let UI={dirty:false,part:null,ov:null,cg:null,cgTab:"history",pin:"",pinMode:null,pin1:"",pinErr:"",openDay:null,draft:null,confirm:null,famIdx:0};
+function quoteToday(){const k=todayKey(),days=Math.round(keyDate(k).getTime()/864e5);return QUOTES[((days%QUOTES.length)+QUOTES.length)%QUOTES.length];}
+function viewHome(){
+  const k=todayKey(),r=syncToday(),d=keyDate(k),h=nowD().getHours();
+  if(!UI.part)UI.part=curPartDefault(r);
+  const greet=h>=3&&h<12?tt("शुभ प्रभात 🌅","Good morning 🌅"):h>=12&&h<17?tt("शुभ दिउँसो ☀️","Good afternoon ☀️"):tt("शुभ साँझ 🌙","Good evening 🌙");
+  const nm=lang()==="en"?(PACK.name||""):(PACK.nameNe||PACK.name||"");
+  const date=lang()==="en"?WD_EN[d.getDay()]+", "+d.getDate()+" "+MON_EN[d.getMonth()]:WD_NE[d.getDay()]+", "+nd(d.getDate())+" "+MON_NE[d.getMonth()];
+  const t=nowD(),clock=fmtTime(pad2(t.getHours())+":"+pad2(t.getMinutes()));
+  let o=`<div class="toprow"><span class="clock" id="clock">${esc(clock)}</span><span style="flex:1"></span><div class="langbtn" role="group" aria-label="Language"><button data-act="lang" data-l="ne" aria-pressed="${lang()==="ne"}">नेपाली</button><button data-act="lang" data-l="en" aria-pressed="${lang()==="en"}">English</button></div></div>`;
+  o+=`<section class="hero"><div class="sunwrap" id="sun">${sunSVG()}</div><div class="bubble"><h1>${esc(tt("नमस्ते","Hello"))}${nm?", "+esc(nm):""}! 🙏</h1><div class="greet">${greet}</div><div class="date">${esc(date)}</div></div></section>`;
+  const q=quoteToday();
+  o+=`<div class="quote"><small>${esc(tt("आजको सुविचार","Today's thought"))}</small><p>${esc(q[0])}</p>${lang()==="en"?`<p class="en">${esc(q[1])}</p>`:""}</div>`;
+  o+=banners(r,k);
+  const have=["m","a","e"].filter(x=>r.plan.some(p=>p.part===x));
+  if(!have.length)return o+`<div class="empty">${esc(tt("आज कुनै औषधि छैन।","No medicines today."))}</div>`+garden();
+  o+=`<nav class="parts" style="--n:${have.length}">`+have.map(p=>{const s=partState(r,p),done=s.done===s.n,past=isPastPart(r,p);
+    return `<button class="part${done?" done":""}" style="--pc:${PARTS[p].c}" data-act="part" data-p="${p}" aria-pressed="${UI.part===p}">${done?`<span class="flag ok">✓</span>`:past?`<span class="flag left">${esc(tt("बाँकी","Left"))}</span>`:""}<span class="pi">${PARTS[p].ic}</span><b>${esc(tt(PARTS[p].ne,PARTS[p].en))}</b><span>${nd(s.done)}/${nd(s.n)}</span></button>`;}).join("")+`</nav>`;
+  const steps=stepsOfDay(r).filter(s=>s.part===UI.part),nowTs=Date.now();
+  const firstOpen=steps.find(s=>!stepDone(r,s));
+  steps.forEach(s=>{const done=stepDone(r,s),due=!done&&schedTs(k,s.time)<=nowTs+10*60000&&s===firstOpen;
+    o+=`<section class="step${done?" complete":due?" now":""}" id="step-${esc(s.id)}"><div class="sthead"><span class="time">${esc(fmtTime(s.time))}</span>`+
+      (s.food?`<span class="food ${s.food}">${FOOD[s.food].ic} ${esc(tt(FOOD[s.food].ne,FOOD[s.food].en))}</span>`:"")+
+      (done?`<span class="oktag">✓ ${esc(tt("सकियो","Done"))}</span>`:due?`<span class="nowtag">${esc(tt("अहिले खाने","Take now"))}</span>`:"")+
+      `<button class="speak" data-act="speak" data-s="${esc(s.id)}">🔊 ${esc(tt("सुन्नुहोस्","Listen"))}</button></div>`;
+    const mgItems=s.items.filter(p=>PACK.meds[p.med].mg);
+    if(mgItems.length>1||mgItems.some(p=>p.n!==1)){const tot=mgItems.reduce((a,p)=>a+p.n*PACK.meds[p.med].mg,0),wd=weekday(k);
+      o+=`<div class="total">${esc(tt("आज "+WD_NE[wd]+": जम्मा "+nd(tot)+" mg","Today, "+WD_EN[wd]+": total "+tot+" mg"))} = ${mgItems.map(p=>esc(nd(p.n))+" × "+esc(PACK.meds[p.med].name)).join(" + ")}</div>`;}
+    o+=`<div class="grid">`+s.items.map(p=>medCard(p,r.taken[p.k])).join("")+`</div></section>`;});
+  return o+garden();
+}
+function isPastPart(r,part){const s=partState(r,part);if(s.done===s.n)return false;const last=r.plan.filter(p=>p.part===part).map(p=>p.time).sort().pop();return last&&Date.now()>schedTs(todayKey(),last)+60*60000;}
+function medCard(p,tk){const m=PACK.meds[p.med],ph=(m.photos||[]).filter(img),col=COLORS[m.color]||COLORS.unknown;
+  let h=`<article class="med${tk?" taken":""}">`;
+  if(ph.length)h+=`<button class="photos${ph.length===1?" one":""}" data-act="zoom" data-m="${esc(p.med)}" aria-label="${esc(tt("फोटो ठूलो गर्नुहोस्","Enlarge photos"))}">${ph.map(x=>`<img src="${img(x)}" alt="">`).join("")}</button>`;
+  h+=`<div class="mbody"><div class="mname">${esc(m.name)}</div>${m.ne&&lang()==="ne"?`<div class="mne">${esc(m.ne)}</div>`:""}`;
+  h+=`<div class="count"><span class="pills">${pills(m,p.n)}</span><b>${esc(cnt(p.n))}</b></div>`;
+  if(col.ne&&m.color!=="white")h+=`<div class="colornote">${esc(tt(col.ne+" रङको चक्की","The "+col.en+" tablet"))}</div>`;
+  if(tk){const li=lateInfo(tk.late);h+=`<div class="donebox"><b>✓ ${esc(tt(fmtTs(tk.t)+" मा खानुभयो","Taken at "+fmtTs(tk.t)))}</b><span class="chipst ${li.c}">${esc(li.t)}</span>`+
+      ((UNDO_UNTIL[p.k]||0)>Date.now()?`<button class="undo" data-act="undo" data-k="${esc(p.k)}">↩ ${esc(tt("गल्तीले थिचेँ, फिर्ता","Pressed by mistake, undo"))}</button>`:"")+`</div>`;}
+  else h+=`<button class="takebtn" data-act="take" data-k="${esc(p.k)}">✓ ${esc(tt("खाएँ","I took it"))}</button>`;
+  return h+`</div></article>`;}
+function banners(r,k){let o="";
+  const due=stepsOfDay(r).filter(s=>!stepDone(r,s)&&schedTs(k,s.time)<=Date.now()&&Date.now()-schedTs(k,s.time)<3*3600e3);
+  if(due.length&&due[0].part!==UI.part)o+=`<button class="banner due" style="width:100%;text-align:left" data-act="part" data-p="${due[0].part}"><span class="ic">⏰</span><span>${esc(tt(PARTS[due[0].part].ne+" "+fmtTime(due[0].time,false)+" को औषधि खाने बेला भयो — यहाँ थिच्नुहोस्","Time for the "+fmtTime(due[0].time)+" medicines — tap here"))}</span></button>`;
+  Object.keys(PACK.meds).forEach(id=>{if(!r.plan.length)return;const dl=daysLeft(id);if(dl!=null&&dl<=(PACK.settings.lowDays||5)&&dailyUse(id)>0){const m=PACK.meds[id];
+    o+=`<div class="banner warn"><span class="ic">💊</span><span>${esc(tt(m.name+" अब "+nd(dl)+" दिनलाई मात्र बाँकी छ — "+(PACK.helperNe||"छोरा")+"लाई भन्नुहोस्।",m.name+" will last only "+dl+" more day"+(dl===1?"":"s")+" — tell "+(PACK.helperEn||"your son")+"."))}</span></div>`;}});
+  const inr=PACK.settings.inr;if(inr){const diff=Math.round((keyDate(inr)-keyDate(k))/864e5);if(diff>=0&&diff<=3)o+=`<div class="banner info"><span class="ic">🩸</span><span>${esc(diff===0?tt("आज INR रगत जाँच छ।","INR blood test today."):diff===1?tt("भोलि INR रगत जाँच छ।","INR blood test tomorrow."):tt(nd(diff)+" दिनपछि INR रगत जाँच छ।","INR blood test in "+diff+" days."))}</span></div>`;}
+  return o;}
+function garden(){const t=todayKey();let o=`<section class="garden"><h3>🌺 ${esc(tt("मेरो बगैँचा","My garden"))}</h3><div class="flowers">`;
+  for(let i=13;i>=0;i--){const k=addDays(t,-i),s=dayStatus(k),d=keyDate(k);o+=`<div class="fl${i===0?" today":""}">${s==="full"?"🌺":s==="part"?"🌱":`<span class="dot"></span>`}<small>${esc(lang()==="en"?WD_EN[d.getDay()].slice(0,3):WD_SHORT[d.getDay()])}</small></div>`;}
+  const st=streak();return o+`</div><p class="streak">${st?esc(tt("लगातार "+nd(st)+" दिन सबै औषधि पूरा! 🎉","All medicines done "+st+" day"+(st>1?"s":"")+" in a row! 🎉")):esc(tt("आजका सबै औषधि खाएपछि एउटा फूल फुल्छ।","A flower blooms when today's medicines are all done."))}</p></section><p class="credit">Crafted by Paras Kharel</p>`;}
+
+/* ===== overlays ===== */
+function celebrate(kind){const fam=(PACK.family||[]).filter(img);chime(2);buzz([40,60,40,60,120]);burst(kind==="day"?200:120);const sun=$("#sun");if(sun){sun.classList.remove("jump");void sun.offsetWidth;sun.classList.add("jump");}
+  let h=`<div class="celebrate">`;
+  if(kind==="day"){h+=fam.length?`<div class="fam">${fam.map(f=>`<img src="${img(f)}" alt="">`).join("")}</div>`:`<div style="width:12rem;margin:auto">${sunSVG()}</div>`;
+    h+=`<h1>Well done, Aama! 🎉</h1><h2>स्याबास आमा!</h2><p>${esc(tt("आजका सबै औषधि पूरा भयो। बगैँचामा नयाँ फूल फुल्यो! 🌺","All of today's medicines are done. A new flower bloomed in your garden! 🌺"))}</p>`;}
+  else{const f=fam.length?fam[UI.famIdx++%fam.length]:null;h+=f?`<img class="photo" src="${img(f)}" alt="">`:`<div style="width:12rem;margin:auto">${sunSVG()}</div>`;
+    h+=`<h1>Well done, Aama! 🎉</h1><h2>स्याबास आमा!</h2>`;}
+  showOv(h+`</div><button class="close" data-act="closeov">${esc(tt("धन्यवाद! 🙏","Thank you! 🙏"))}</button>`,kind==="day"?12000:9000);}
+let ovT=0;
+function showOv(inner,auto){$("#ov").innerHTML=`<div class="ov" data-act="closeov"><div class="ovp" role="dialog" aria-modal="true">${inner}</div></div>`;clearTimeout(ovT);if(auto)ovT=setTimeout(closeOv,auto);}
+function closeOv(){clearTimeout(ovT);$("#ov").innerHTML="";}
+function zoom(id){const m=PACK.meds[id],ph=(m.photos||[]).filter(img);showOv(`<h2 style="font-size:2rem">${esc(m.name)}</h2>${m.ne?`<p style="margin:.1rem 0 .6rem;font-weight:700;font-size:1.2rem">${esc(m.ne)}</p>`:""}<div class="zoomimgs">${ph.map(x=>`<img src="${img(x)}" alt="">`).join("")}</div><button class="close" data-act="closeov">${esc(tt("बन्द गर्नुहोस्","Close"))}</button>`);}
+
+/* ===== due alerts ===== */
+const ALERTED={};
+function checkDue(){if(!PACK||UI.cg)return;const k=todayKey(),r=dayRec(k),t=Date.now();
+  let fresh=false;const due=stepsOfDay(r).filter(s=>{const st=schedTs(k,s.time);return !stepDone(r,s)&&st<=t&&t-st<90*60000;});
+  due.forEach(s=>{if(!ALERTED[k+s.id]){ALERTED[k+s.id]=1;fresh=true;}});if(!fresh)return;
+  const first=due[0];UI.part=first.part;if(document.querySelector(".ov"))return;render();chime(3);buzz([300,150,300]);
+  const el=document.getElementById("step-"+first.id);if(el)el.scrollIntoView({behavior:"smooth",block:"start"});const sun=$("#sun");if(sun){sun.classList.remove("jump");void sun.offsetWidth;sun.classList.add("jump");}}
+
+/* ===== caregiver ===== */
+function viewPin(){const mode=UI.pinMode,title=mode==="set1"?"Create a 4-digit PIN for the family settings":mode==="set2"?"Type the same PIN again":"Family settings — enter PIN";
+  return `<section class="pin cg"><h2>🔒 ${title}</h2><div class="dots">${[0,1,2,3].map(i=>`<i class="${i<UI.pin.length?"on":""}"></i>`).join("")}</div><p class="err">${esc(UI.pinErr)}</p>
+  <div class="keys">${[1,2,3,4,5,6,7,8,9].map(n=>`<button data-act="pk" data-n="${n}">${n}</button>`).join("")}<button data-act="cgexit" style="font-size:1rem">Cancel</button><button data-act="pk" data-n="0">0</button><button data-act="pk" data-n="del">⌫</button></div>
+  ${mode==="enter"?`<p class="note">Forgot the PIN? Load her medicine file or a backup again (Family settings are reached from the setup screen only if no file is loaded). As a last resort, clear the app's data in Android settings and load your latest backup.</p>`:""}</section>`;}
+function pinKey(n){if(n==="del"){UI.pin=UI.pin.slice(0,-1);return;}if(UI.pin.length>=4)return;UI.pin+=n;UI.pinErr="";
+  if(UI.pin.length<4)return;
+  if(UI.pinMode==="set1"){UI.pin1=UI.pin;UI.pin="";UI.pinMode="set2";}
+  else if(UI.pinMode==="set2"){if(UI.pin===UI.pin1){PACK.settings.pin=UI.pin;savePack();UI.pinMode=null;UI.cg=true;UI.pin="";}else{UI.pinErr="The two PINs didn't match. Start again.";UI.pin="";UI.pin1="";UI.pinMode="set1";}}
+  else{if(UI.pin===PACK.settings.pin){UI.pinMode=null;UI.cg=true;}else{UI.pinErr="Wrong PIN";buzz([60,40,60]);}UI.pin="";}}
+function statusOf(day,p,tk){if(tk){const li=lateInfo(tk.late);return `<span class="${li.c==="ok"?"st-ok":"st-late"}">${esc(fmtTsEn(tk.t))} · ${li.c==="ok"?"on time":li.c==="late"?durEn(tk.late)+" late":durEn(tk.late)+" early"}</span>`;}
+  if(day===todayKey()&&Date.now()<schedTs(day,p.time))return `<span class="note">Not yet due</span>`;return `<span class="st-miss">${day===todayKey()?"Not taken yet":"Not taken"}</span>`;}
+function fmtTsEn(ts){const d=new Date(ts),h=d.getHours();return (((h+11)%12)+1)+":"+pad2(d.getMinutes())+" "+(h<12?"am":"pm");}
+function durEn(m){m=Math.abs(m);const h=Math.floor(m/60),mm=m%60;return ((h?h+" hr ":"")+(mm||!h?mm+" min":"")).trim();}
+function t12(hhmm){const b=hhmm.split(":").map(Number);return (((b[0]+11)%12)+1)+":"+pad2(b[1])+" "+(b[0]<12?"am":"pm");}
+function viewCG(){const tabs=[["history","History"],["plan","Medicines & times"],["stock","Stock"],["settings","Settings & backup"],["alarms","Alarm list"]];
+  let o=`<section class="cg"><div class="row" style="justify-content:space-between"><h2>Family settings</h2><button class="btn small" data-act="cgexit">✕ Back to Aama's screen</button></div><div class="tabs">${tabs.map(t=>`<button data-act="cgtab" data-t="${t[0]}" aria-pressed="${UI.cgTab===t[0]}">${t[1]}</button>`).join("")}</div>`;
+  o+=UI.cgTab==="history"?cgHistory():UI.cgTab==="plan"?cgPlan():UI.cgTab==="stock"?cgStock():UI.cgTab==="alarms"?cgAlarms():cgSettings();
+  return o+`</section>`;}
+function cgHistory(){const t=todayKey();let o=`<p class="note">"On time" means within 15 minutes after the planned time. Every tick records the exact time and how late it was.</p>`;
+  let sum={tot:0,ok:0,late:0,miss:0};
+  for(let i=0;i<30;i++){const k=addDays(t,-i),r=LOG.days[k];if(!r)continue;r.plan.forEach(p=>{if(k===t&&Date.now()<schedTs(k,p.time)&&!r.taken[p.k])return;sum.tot++;const tk=r.taken[p.k];if(!tk)sum.miss++;else if(tk.late>15)sum.late++;else sum.ok++;});}
+  o+=`<div class="box"><b>Last 30 days:</b> ${sum.tot} doses due · <span class="st-ok">${sum.ok} on time</span> · <span class="st-late">${sum.late} late</span> · <span class="st-miss">${sum.miss} not taken</span></div>`;
+  for(let i=0;i<30;i++){const k=addDays(t,-i),r=LOG.days[k],d=keyDate(k);const label=(i===0?"Today, ":i===1?"Yesterday, ":"")+WD_EN[d.getDay()]+" "+d.getDate()+" "+MON_EN[d.getMonth()];
+    if(!r||!r.plan.length){o+=`<div class="box dayrow"><span>${label}</span><span class="note">${r?"No medicines":"App not opened"}</span></div>`;continue;}
+    const due=r.plan.filter(p=>!(k===t&&Date.now()<schedTs(k,p.time))),taken=due.filter(p=>r.taken[p.k]),lates=taken.filter(p=>r.taken[p.k].late>15).length,miss=due.length-taken.length;
+    const open=UI.openDay===k||(UI.openDay==null&&i===0);
+    o+=`<div class="box"><button class="dayrow" data-act="openday" data-d="${k}"><span>${label}</span><span>${taken.length}/${due.length} taken${lates?` · <span class="st-late">${lates} late</span>`:""}${miss?` · <span class="st-miss">${miss} ${k===t?"not taken yet":"missed"}</span>`:""} ${open?"▾":"▸"}</span></button>`;
+    if(open){o+=`<table><tr><th>Planned</th><th>Medicine</th><th>Dose</th><th>Taken</th><th></th></tr>`+r.plan.map(p=>{const tk=r.taken[p.k];return `<tr><td>${t12(p.time)}</td><td>${esc(p.name)}</td><td>${p.n}</td><td>${statusOf(k,p,tk)}</td><td>${tk&&k===t?`<button class="btn small" data-act="cgundo" data-k="${esc(p.k)}">${UI.confirm==="u"+p.k?"Tap to confirm undo":"Undo"}</button>`:""}</td></tr>`;}).join("");
+      Object.keys(r.taken).filter(x=>!r.plan.some(p=>p.k===x)).forEach(x=>{const tk=r.taken[x];o+=`<tr><td>${t12(tk.time)}</td><td>${esc(tk.name)} <span class="note">(no longer in plan)</span></td><td>${tk.n}</td><td class="st-ok">${fmtTsEn(tk.t)}</td><td></td></tr>`;});
+      o+=`</table>`;const us=LOG.undos.filter(u=>u.d===k);if(us.length)o+=`<p class="note">Undone ticks: ${us.map(u=>esc(u.name)+" (ticked "+fmtTsEn(u.t)+", undone "+fmtTsEn(u.at)+" by "+(u.by==="family"?"family":"Aama")+")").join("; ")}</p>`;}
+    o+=`</div>`;}
+  return o;}
+function draft(){if(!UI.draft)UI.draft=JSON.parse(JSON.stringify({steps:PACK.steps,meds:Object.fromEntries(Object.entries(PACK.meds).map(([k,v])=>[k,Object.assign({},v)])),newImages:{}}));return UI.draft;}
+function stepper(act,attrs,val){return `<span class="stepr"><button data-act="${act}" ${attrs} data-d="-0.5" aria-label="less">−</button><span>${val}</span><button data-act="${act}" ${attrs} data-d="0.5" aria-label="more">+</button></span>`;}
+function cgPlan(){const D=draft();const meds=Object.entries(D.meds).sort((a,b)=>a[1].name.localeCompare(b[1].name));
+  let o=`<p class="note">Changes apply from now on. Past days keep what was planned on those days. Times are when the tablet should be taken; "on time" allows 15 minutes after.</p>`;
+  D.steps.slice().sort((a,b)=>a.time<b.time?-1:1).forEach(s=>{
+    o+=`<div class="box"><div class="row"><label>Part of day<select data-f="part" data-s="${s.id}">${["m","a","e"].map(p=>`<option value="${p}"${s.part===p?" selected":""}>${PARTS[p].en}</option>`).join("")}</select></label>
+      <label>Time<input type="time" data-f="time" data-s="${s.id}" value="${s.time}"></label>
+      <label>Food<select data-f="food" data-s="${s.id}">${[["","No food note"],["before","Before food"],["with","With food"],["after","After food"]].map(f=>`<option value="${f[0]}"${(s.food||"")===f[0]?" selected":""}>${f[1]}</option>`).join("")}</select></label>
+      <button class="btn small red" data-act="delstep" data-s="${s.id}">${UI.confirm==="ds"+s.id?"Tap again to delete":"Delete this time"}</button></div>`;
+    s.items.forEach((it,i)=>{const m=D.meds[it.med]||{name:it.med};
+      o+=`<div class="row" style="margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line)"><b style="min-width:9rem">${esc(m.name)}</b>`;
+      if(it.days)o+=`<div class="wk">${WD_EN.map((w,di)=>`<div>${w.slice(0,3)}${stepper("wkn",`data-s="${s.id}" data-i="${i}" data-w="${di}"`,it.days[di])}</div>`).join("")}</div>`;
+      else o+=stepper("itn",`data-s="${s.id}" data-i="${i}"`,it.n)+` <span class="note">tablets</span>`;
+      o+=`<label class="note" style="flex-direction:row;align-items:center;gap:.3rem"><input type="checkbox" data-f="byday" data-s="${s.id}" data-i="${i}"${it.days?" checked":""}> different on each weekday</label><button class="btn small soft" data-act="delitem" data-s="${s.id}" data-i="${i}">Remove</button></div>`;});
+    o+=`<div class="row" style="margin-top:.6rem"><select id="add-${s.id}">${meds.map(([k,m])=>`<option value="${k}">${esc(m.name)}</option>`).join("")}</select><button class="btn small" data-act="additem" data-s="${s.id}">+ Add medicine here</button></div></div>`;});
+  o+=`<button class="btn soft" data-act="addstep">+ Add another time</button>`;
+  o+=`<h3>Medicine library</h3>`+meds.map(([k,m])=>`<div class="box"><div class="row">
+    <label>Name on strip<input data-mf="name" data-m="${k}" value="${esc(m.name)}"></label><label>Nepali name<input data-mf="ne" data-m="${k}" value="${esc(m.ne||"")}"></label>
+    <label>What's in it<input data-mf="generic" data-m="${k}" value="${esc(m.generic||"")}"></label>
+    <label>Tablet colour<select data-mf="color" data-m="${k}">${Object.keys(COLORS).map(c=>`<option value="${c}"${m.color===c?" selected":""}>${c==="unknown"?"Can't see / hidden":c}</option>`).join("")}</select></label>
+    <label>Shape<select data-mf="shape" data-m="${k}"><option value="round"${m.shape!=="oval"?" selected":""}>Round</option><option value="oval"${m.shape==="oval"?" selected":""}>Oval</option></select></label>
+    <label>mg per tablet (for daily total)<input type="number" step="0.5" min="0" data-mf="mg" data-m="${k}" value="${m.mg||""}" style="width:6rem"></label>
+    <label>Tablets per strip<input type="number" min="1" data-mf="strip" data-m="${k}" value="${m.strip||10}" style="width:5rem"></label></div>
+    <div class="row" style="margin-top:.5rem"><div class="thumbs">${(m.photos||[]).map(p=>`<img src="${D.newImages[p]||img(p)}" alt="">`).join("")}</div>
+    <label class="btn small soft">Replace photos<input type="file" accept="image/*" multiple hidden data-photo="${k}"></label></div></div>`).join("");
+  o+=`<button class="btn soft" data-act="addmed">+ Add a new medicine to the library</button>`;
+  o+=`<div style="position:sticky;bottom:.6rem;margin-top:1rem"><button class="btn green" data-act="saveplan">${UI.confirm==="save"?"Tap again to confirm: Aama's screen will change now":"Save changes"}</button><button class="btn soft" data-act="cancelplan">Discard changes</button></div>`;
+  return o;}
+function cgStock(){let o=`<p class="note">Tablets left goes down by itself with each tick (and back up on undo). Aama's screen warns when a medicine will run out within ${PACK.settings.lowDays||5} days.</p>`;
+  Object.entries(PACK.meds).sort((a,b)=>a[1].name.localeCompare(b[1].name)).forEach(([k,m])=>{const u=dailyUse(k),dl=daysLeft(k);if(!u&&m.stock==null)return;
+    o+=`<div class="box"><div class="row" style="justify-content:space-between"><b>${esc(m.name)}</b><span>${u?`uses ${Math.round(u*100)/100} a day`:"not in plan"}</span></div><div class="row" style="margin-top:.4rem">
+    <label>Tablets left<input type="number" step="0.5" min="0" data-stock="${k}" value="${m.stock==null?"":m.stock}" placeholder="not counted" style="width:7rem"></label>
+    <button class="btn small soft" data-act="addstrip" data-m="${k}">+ 1 strip (${m.strip||10})</button>
+    <span class="${dl!=null&&dl<=(PACK.settings.lowDays||5)?"st-miss":"note"}">${dl==null?"Enter a count to track":dl+" days left"}</span></div></div>`;});
+  return o;}
+function cgAlarms(){const times=[...new Set(PACK.steps.map(s=>s.time))].sort();
+  return `<p class="note">The app rings and shows a red reminder only while it is open on the screen. So that Aama is reminded even when the tablet is asleep, set these as repeating daily alarms in the tablet's Clock app, with the label shown.</p><div class="box"><table><tr><th>Alarm</th><th>Label</th><th>Medicines</th></tr>`+
+    times.map(t=>{const ss=PACK.steps.filter(s=>s.time===t),labels=ss.map(s=>PARTS[s.part].ne+" "+(s.food?FOOD[s.food].ne:"")).join(", ");
+      return `<tr><td><b>${t12(t)}</b></td><td>औषधि — ${esc(labels)}</td><td>${ss.map(s=>s.items.map(it=>esc((PACK.meds[it.med]||{}).name||it.med)+(it.days?" (by weekday)":" × "+it.n)).join(", ")).join("; ")}</td></tr>`;}).join("")+`</table></div>`;}
+function cgSettings(){const s=PACK.settings;
+  return `<div class="box"><div class="row"><label>Her name (English)<input data-set="name" value="${esc(PACK.name||"")}"></label><label>Her name (Nepali)<input data-set="nameNe" value="${esc(PACK.nameNe||"")}"></label>
+    <label>Who to tell about refills (Nepali)<input data-set="helperNe" value="${esc(PACK.helperNe||"छोरा")}"></label><label>Who to tell (English)<input data-set="helperEn" value="${esc(PACK.helperEn||"your son")}"></label></div></div>
+  <div class="box"><div class="row"><label>Next INR blood test<input type="date" data-set="inr" value="${esc(s.inr||"")}"></label><label>Warn when tablets last fewer than (days)<input type="number" min="1" max="30" data-set="lowDays" value="${s.lowDays||5}" style="width:5rem"></label>
+    <label>Screen language<select data-set="lang"><option value="ne"${lang()==="ne"?" selected":""}>नेपाली</option><option value="en"${lang()==="en"?" selected":""}>English</option></select></label></div>
+    <div class="row" style="margin-top:.6rem"><label style="flex-direction:row;align-items:center;gap:.4rem"><input type="checkbox" data-set="sound"${s.sound!==false?" checked":""}> Chime sounds</label>
+    <label style="flex-direction:row;align-items:center;gap:.4rem"><input type="checkbox" data-set="keepOn"${s.keepOn?" checked":""}> Keep the screen on while the app is open</label></div></div>
+  <div class="box"><h3 style="margin-top:0">Backup</h3><p class="note">Everything (her medicines, photos and full history) lives only on this tablet. Save a backup now and then, especially before changing the tablet or clearing its data.</p>
+    <button class="btn small" data-act="backup">Save a backup file</button><label class="btn small soft">Load a backup or medicine file<input type="file" accept=".json,application/json,text/plain" hidden data-load></label>
+    <p class="note">Loading a medicine file replaces the medicines and settings but keeps the history. Loading a backup replaces everything with the backup.</p></div>
+  <div class="box"><button class="btn small soft" data-act="newpin">Change PIN</button></div>`;}
+function saveDraft(){const D=UI.draft;if(!D)return;
+  for(const s of D.steps){if(!/^\d\d:\d\d$/.test(s.time)){toast("Every time needs a value");return false;}}
+  Object.assign(PACK.images,D.newImages);PACK.steps=D.steps.filter(s=>s.items.length);PACK.meds=D.meds;UI.draft=null;UI.dirty=false;savePack();syncToday();toast("Saved ✓");return true;}
+function resizeImage(file){return new Promise((res,rej)=>{const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const sc=Math.min(1,780/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*sc);c.height=Math.round(im.height*sc);c.getContext("2d").drawImage(im,0,0,c.width,c.height);res(c.toDataURL("image/jpeg",0.7));};im.onerror=rej;im.src=fr.result;};fr.onerror=rej;fr.readAsDataURL(file);});}
+function download(name,obj){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(obj)],{type:"application/json"}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},2000);}
+function validPack(p){return p&&p.app==="aama-pack"&&p.meds&&Array.isArray(p.steps)&&p.steps.every(s=>s.id&&/^\d\d:\d\d$/.test(s.time)&&Array.isArray(s.items));}
+async function loadFile(file){try{const o=JSON.parse(await file.text());
+    if(o.app==="aama-backup"&&validPack(o.pack)&&o.log&&o.log.days){PACK=o.pack;LOG=Object.assign({days:{},undos:[]},o.log);await idbSet("pack",PACK);saveLog();toast("Backup loaded ✓");}
+    else if(validPack(o)){const pin=PACK&&PACK.settings&&PACK.settings.pin;PACK=o;PACK.settings=PACK.settings||{};if(pin&&!PACK.settings.pin)PACK.settings.pin=pin;PACK.images=PACK.images||{};await idbSet("pack",PACK);toast("Medicine file loaded ✓");}
+    else throw 0;
+    UI.part=null;UI.draft=null;render();}catch(e){toast("That file isn't an Aama medicine file or backup");}}
+
+/* ===== setup ===== */
+function viewSetup(){return `<section class="setup"><div style="width:11rem;margin:auto">${sunSVG()}</div><h1>आमाको औषधि</h1><p style="font-size:1.2rem;font-weight:600">To start, load Aama's medicine file. It holds her medicines, photos and name, and stays only on this tablet.</p>
+  <label class="btn green">Load the medicine file<input type="file" accept=".json,application/json,text/plain" hidden data-load></label>
+  <p class="note">The file is the one sent to this tablet (for example on WhatsApp). After loading, set a family PIN from the small ⚙ button at the bottom left.</p><p class="credit">Crafted by Paras Kharel</p></section>`;}
+
+/* ===== render ===== */
+function render(){const app=$("#app");document.documentElement.lang=lang();
+  if(!PACK){app.innerHTML=viewSetup();return;}
+  if(UI.pinMode){app.innerHTML=viewPin();return;}
+  if(UI.cg){app.innerHTML=viewCG();return;}
+  app.innerHTML=viewHome()+`<button class="lock" data-act="cg" aria-label="Family settings">⚙</button>`;wake();}
+
+/* ===== events ===== */
+document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
+  if(a==="closeov"){if(e.target.closest(".ovp")&&b.classList.contains("ov"))return;closeOv();return;}
+  if(a!=="saveplan"&&a!=="delstep"&&a!=="cgundo")UI.confirm=null;
+  const D=UI.draft;
+  switch(a){
+    case "take":take(b.dataset.k);return;
+    case "undo":undo(b.dataset.k,"aama");return;
+    case "part":UI.part=b.dataset.p;buzz(10);render();window.scrollTo({top:document.querySelector(".parts").offsetTop-10,behavior:"smooth"});return;
+    case "zoom":zoom(b.dataset.m);return;
+    case "speak":speakStep(b.dataset.s);return;
+    case "lang":PACK.settings.lang=b.dataset.l;savePack();buzz(10);break;
+    case "cg":UI.pin="";UI.pinErr="";UI.pinMode=PACK.settings.pin?"enter":"set1";break;
+    case "cgexit":if(UI.dirty){toast("Save or discard your changes first");return;}UI.cg=null;UI.pinMode=null;UI.draft=null;UI.pin="";window.scrollTo(0,0);break;
+    case "pk":pinKey(b.dataset.n);break;
+    case "newpin":UI.pinMode="set1";UI.pin="";UI.pin1="";UI.cg=null;break;
+    case "cgtab":if(UI.dirty&&b.dataset.t!=="plan"){toast("Save or discard your changes first");return;}UI.cgTab=b.dataset.t;break;
+    case "openday":UI.openDay=UI.openDay===b.dataset.d?"":b.dataset.d;break;
+    case "cgundo":if(UI.confirm==="u"+b.dataset.k){UI.confirm=null;undo(b.dataset.k,"family");return;}UI.confirm="u"+b.dataset.k;break;
+    case "itn":{UI.dirty=true;const it=D.steps.find(s=>s.id===b.dataset.s).items[+b.dataset.i];it.n=Math.max(0.5,Math.min(10,Number(it.n)+Number(b.dataset.d)));break;}
+    case "wkn":{UI.dirty=true;const it=draft().steps.find(s=>s.id===b.dataset.s).items[+b.dataset.i];it.days[+b.dataset.w]=Math.max(0,Math.min(10,Number(it.days[+b.dataset.w])+Number(b.dataset.d)));break;}
+    case "delitem":UI.dirty=true;draft().steps.find(s=>s.id===b.dataset.s).items.splice(+b.dataset.i,1);break;
+    case "additem":{UI.dirty=true;const s=draft().steps.find(x=>x.id===b.dataset.s),sel=document.getElementById("add-"+b.dataset.s);if(!sel)return;if(s.items.some(i=>i.med===sel.value)){toast("Already at this time");return;}s.items.push({med:sel.value,n:1});break;}
+    case "delstep":if(UI.confirm==="ds"+b.dataset.s){UI.dirty=true;draft().steps=draft().steps.filter(s=>s.id!==b.dataset.s);UI.confirm=null;}else UI.confirm="ds"+b.dataset.s;break;
+    case "addstep":UI.dirty=true;draft().steps.push({id:"s"+Date.now().toString(36),part:"m",time:"08:00",food:"",items:[]});break;
+    case "addmed":{UI.dirty=true;const id="med"+Date.now().toString(36);draft().meds[id]={name:"New medicine",ne:"",generic:"",color:"white",shape:"round",strip:10,photos:[],stock:null};break;}
+    case "saveplan":if(!UI.dirty){toast("No changes to save");return;}if(UI.confirm==="save"){UI.confirm=null;saveDraft();}else UI.confirm="save";break;
+    case "cancelplan":UI.draft=null;UI.dirty=false;break;
+    case "addstrip":{const m=PACK.meds[b.dataset.m];m.stock=(m.stock||0)+(m.strip||10);savePack();break;}
+    case "backup":download("Aama-backup-"+todayKey()+".json",{app:"aama-backup",v:1,saved:new Date().toISOString(),pack:PACK,log:LOG});toast("Backup saved to Downloads");return;
+    default:return;
+  }
+  render();
+});
+document.addEventListener("change",async e=>{const t=e.target;
+  if(t.matches("[data-load]")&&t.files&&t.files[0]){await loadFile(t.files[0]);t.value="";return;}
+  if(t.matches("[data-f]")){UI.dirty=true;const D=draft(),s=D.steps.find(x=>x.id===t.dataset.s);if(!s)return;const f=t.dataset.f;
+    if(f==="byday"){const it=s.items[+t.dataset.i];if(t.checked){it.days=Array(7).fill(Number(it.n)||1);delete it.n;}else{it.n=Math.max(0.5,Number(it.days[0])||1);delete it.days;}render();return;}
+    s[f]=t.value;if(f==="part"||f==="time")render();return;}
+  if(t.matches("[data-mf]")){UI.dirty=true;const m=draft().meds[t.dataset.m],f=t.dataset.mf;m[f]=(f==="mg"||f==="strip")?(t.value===""?undefined:Number(t.value)):t.value;return;}
+  if(t.matches("[data-photo]")&&t.files&&t.files.length){const D=draft(),m=D.meds[t.dataset.photo];const keys=[];
+    for(const f of [...t.files].slice(0,2)){try{const url=await resizeImage(f),k="ph"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);D.newImages[k]=url;keys.push(k);}catch(err){toast("Couldn't read that photo");}}
+    if(keys.length){m.photos=keys;UI.dirty=true;}render();return;}
+  if(t.matches("[data-stock]")){const m=PACK.meds[t.dataset.stock];m.stock=t.value===""?null:Math.max(0,Math.round(Number(t.value)*2)/2);savePack();render();return;}
+  if(t.matches("[data-set]")){const k=t.dataset.set;
+    if(["name","nameNe","helperNe","helperEn"].includes(k))PACK[k]=t.value.trim();
+    else if(k==="inr")PACK.settings.inr=t.value||null;else if(k==="lowDays")PACK.settings.lowDays=Math.max(1,Number(t.value)||5);
+    else if(k==="sound"||k==="keepOn")PACK.settings[k]=t.checked;else if(k==="lang")PACK.settings.lang=t.value;
+    savePack();if(k==="lang")render();}
+});
+
+/* ===== wake lock, clock, offline ===== */
+let wl=null;
+async function wake(){try{if(PACK&&PACK.settings.keepOn&&!wl&&navigator.wakeLock&&document.visibilityState==="visible"){wl=await navigator.wakeLock.request("screen");wl.addEventListener("release",()=>{wl=null;});}else if(PACK&&!PACK.settings.keepOn&&wl){wl.release();wl=null;}}catch(e){}}
+let lastDay=null,lastMin=-1;
+setInterval(()=>{if(!PACK)return;const k=todayKey();if(k!==lastDay){lastDay=k;UI.part=null;if(!UI.cg&&!UI.pinMode)render();}
+  const t=nowD();if(t.getMinutes()!==lastMin){lastMin=t.getMinutes();const c=$("#clock");if(c)c.textContent=fmtTime(pad2(t.getHours())+":"+pad2(t.getMinutes()));
+    if(!UI.cg&&!UI.pinMode&&!document.querySelector(".ov")&&!(document.activeElement&&document.activeElement.matches("input,select"))){const y=window.scrollY;render();window.scrollTo(0,y);}}
+  checkDue();},5000);
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&PACK){if(!UI.cg&&!UI.pinMode)render();checkDue();}});
+if("serviceWorker" in navigator&&location.protocol==="https:")window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+
+/* ===== start ===== */
+(async function(){loadLog();logStr=JSON.stringify(LOG);
+  try{PACK=await idbGet("pack")||null;if(PACK){PACK.settings=PACK.settings||{};PACK.images=PACK.images||{};}}catch(e){PACK=null;}
+  if(!Object.keys(LOG.days).length){try{const l=await idbGet("log");if(l&&l.days){LOG=Object.assign({days:{},undos:[]},l);saveLog();}}catch(e){}}
+  try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();}catch(e){}
+  lastDay=todayKey();render();setTimeout(checkDue,1500);})();
+</script>
+</body>
+</html>
