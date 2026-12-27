@@ -1,10 +1,11 @@
 <!doctype html>
-<html lang="ne">
+<html lang="ne" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFF4DC">
 <meta name="robots" content="noindex">
+<meta name="google" content="notranslate">
 <title>आमाको औषधि</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
@@ -106,6 +107,8 @@ h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0}
 .mbody{padding:.8rem .9rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
 .mname{font-family:var(--display);font-weight:800;font-size:1.55rem;line-height:1.1}
 .mne{font-weight:700;color:var(--soft);font-size:1.05rem}
+.mtag{align-self:flex-start;padding:.2rem .75rem;border-radius:999px;background:#FFE1EA;color:#8A1040;font-weight:800;font-size:1.1rem}
+.walk{font-family:var(--display);font-weight:800;font-size:1.3rem;color:var(--green)}
 .count{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
 .count .pills{display:flex;gap:.3rem;align-items:center}
 .count b{font-family:var(--display);font-size:1.6rem;color:var(--sky)}
@@ -404,7 +407,7 @@ function take(k){
   render();
   if(all){setTimeout(()=>celebrate("day"),350);}
   else if(ps.done===ps.n){setTimeout(()=>celebrate("part"),350);}
-  else if(s&&stepDone(r,s)){toast(tt("स्याबास! ✓","Well done! ✓"));burst(50);}
+  else if(s&&stepDone(r,s)){toast(tt("स्याबास! ✓","Well done! ✓"),1500);burst(50);}
 }
 function undo(k,by,day){const d=day||todayKey(),r=dayRec(d),old=r.taken[k];if(!old)return;
   delete r.taken[k];const p=(r.plan.find(x=>x.k===k)||{});if(d===todayKey()&&p.med)adjustStock(p.med,old.n);
@@ -416,13 +419,13 @@ function audio(){try{if(!AC)AC=new (window.AudioContext||window.webkitAudioConte
 document.addEventListener("pointerdown",audio,{once:true});
 function chime(times){if(!PACK||PACK.settings.sound===false)return;const ac=audio();if(!ac)return;const notes=[784,988,1175,1568];
   for(let r=0;r<(times||1);r++)notes.forEach((f,i)=>{const t=ac.currentTime+r*0.9+i*0.13,o=ac.createOscillator(),g=ac.createGain();o.type="sine";o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(0.25,t+0.02);g.gain.exponentialRampToValueAtTime(0.001,t+0.6);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+0.65);});}
-function buzz(p){try{navigator.vibrate&&navigator.vibrate(p);}catch(e){}}
+function buzz(p){try{if(PACK&&PACK.settings&&PACK.settings.vibrate===false)return;navigator.vibrate&&navigator.vibrate(p);}catch(e){}}
 function speak(text){try{const ss=window.speechSynthesis;if(!ss)return toast(tt("यो ट्याब्लेटमा आवाज छैन","No voice on this tablet"));ss.cancel();const u=new SpeechSynthesisUtterance(text);const vs=ss.getVoices();
   const want=lang()==="en"?["en-IN","en"]:["ne-NP","ne","hi-IN","hi"];let v=null;for(const w of want){v=vs.find(x=>x.lang&&x.lang.replace("_","-").toLowerCase().startsWith(w.toLowerCase()));if(v)break;}
   if(v){u.voice=v;u.lang=v.lang;}else u.lang=lang()==="en"?"en-IN":"hi-IN";u.rate=0.85;ss.speak(u);}catch(e){}}
 function speakStep(sid){const r=dayRec(todayKey()),s=stepsOfDay(r).find(x=>x.id===sid);if(!s)return;
   let t=lang()==="en"?PARTS[s.part].en+", "+(s.food?FOOD[s.food].en+". ":""):PARTS[s.part].ne+", "+(s.food?FOOD[s.food].ne+"। ":"");
-  s.items.forEach(p=>{const m=PACK.meds[p.med];t+=lang()==="en"?m.name+", "+cnt(p.n)+". ":(m.ne||m.name)+", "+cntSpeak(p.n)+"। ";});speak(t);}
+  s.items.forEach(p=>{const m=PACK.meds[p.med];t+=lang()==="en"?m.name+", "+(m.tagEn?m.tagEn+", ":"")+cnt(p.n)+". ":(m.ne||m.name)+", "+(m.tag?m.tag+", ":"")+cntSpeak(p.n)+"। ";});speak(t);}
 
 /* ===== confetti + toast ===== */
 let bits=[],fxOn=false;
@@ -431,8 +434,8 @@ function burst(n){if(matchMedia("(prefers-reduced-motion: reduce)").matches)retu
   for(let i=0;i<n;i++)bits.push({x:W/2+(Math.random()-.5)*W*.5,y:H*.3,vx:(Math.random()-.5)*24*dpr,vy:(-Math.random()*20-8)*dpr,r:(5+Math.random()*7)*dpr,a:Math.random()*6,va:(Math.random()-.5)*.4,c:cols[i%cols.length],l:0});
   if(fxOn)return;fxOn=true;(function step(){ctx.clearRect(0,0,W,H);bits=bits.filter(p=>p.l<170&&p.y<H+50);bits.forEach(p=>{p.l++;p.vy+=.85*dpr;p.vx*=.985;p.x+=p.vx;p.y+=p.vy;p.a+=p.va;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.a);ctx.fillStyle=p.c;ctx.globalAlpha=Math.max(0,1-p.l/170);ctx.fillRect(-p.r,-p.r*.45,p.r*2,p.r*.9);ctx.restore();});if(bits.length)requestAnimationFrame(step);else{fxOn=false;ctx.clearRect(0,0,W,H);}})();}
 let toastT=0;
-function toast(t){let el=$("#toast");if(!el){el=document.createElement("div");el.id="toast";el.style.cssText="position:fixed;left:0;right:0;top:calc(1rem + env(safe-area-inset-top,0px));display:flex;justify-content:center;z-index:45;pointer-events:none";document.body.appendChild(el);}
-  el.innerHTML='<div style="padding:.8rem 1.4rem;border-radius:999px;background:#15803D;color:#fff;font-family:var(--display);font-weight:800;font-size:1.4rem;box-shadow:0 14px 30px -12px rgba(0,0,0,.5);animation:pop .5s var(--spring)">'+esc(t)+'</div>';clearTimeout(toastT);toastT=setTimeout(()=>{el.innerHTML="";},2600);}
+function toast(t,ms){let el=$("#toast");if(!el){el=document.createElement("div");el.id="toast";el.style.cssText="position:fixed;left:0;right:0;top:calc(1rem + env(safe-area-inset-top,0px));display:flex;justify-content:center;z-index:45;pointer-events:none";document.body.appendChild(el);}
+  el.innerHTML='<div style="padding:.8rem 1.4rem;border-radius:999px;background:#15803D;color:#fff;font-family:var(--display);font-weight:800;font-size:1.4rem;box-shadow:0 14px 30px -12px rgba(0,0,0,.5);animation:pop .5s var(--spring)">'+esc(t)+'</div>';clearTimeout(toastT);toastT=setTimeout(()=>{el.innerHTML="";},ms||2600);}
 
 /* ===== character ===== */
 function sunSVG(){return `<svg viewBox="0 0 200 200" role="img" aria-label="${esc(tt("मुस्कुराउँदै गरेको घाम","Smiling sun"))}">
@@ -466,7 +469,7 @@ function viewHome(){
   const date=lang()==="en"?WD_EN[d.getDay()]+", "+d.getDate()+" "+MON_EN[d.getMonth()]:WD_NE[d.getDay()]+", "+nd(d.getDate())+" "+MON_NE[d.getMonth()];
   const t=nowD(),clock=fmtTime(pad2(t.getHours())+":"+pad2(t.getMinutes()));
   let o=`<div class="toprow"><span class="clock" id="clock">${esc(clock)}</span><span style="flex:1"></span><div class="langbtn" role="group" aria-label="Language"><button data-act="lang" data-l="ne" aria-pressed="${lang()==="ne"}">नेपाली</button><button data-act="lang" data-l="en" aria-pressed="${lang()==="en"}">English</button></div></div>`;
-  o+=`<section class="hero"><div class="sunwrap" id="sun">${sunSVG()}</div><div class="bubble"><h1>${esc(tt("नमस्ते","Hello"))}${nm?", "+esc(nm):""}! 🙏</h1><div class="greet">${greet}</div><div class="date">${esc(date)}</div></div></section>`;
+  o+=`<section class="hero"><div class="sunwrap" id="sun">${sunSVG()}</div><div class="bubble"><h1>${esc(tt("नमस्ते","Hello"))}${nm?", "+esc(nm):""}! 🙏</h1><div class="walk">🚶‍♀️ ${esc(tt("हिँडडुल गरिरहनुहोस्, सक्रिय रहनुहोस्!","Keep walking and stay active!"))}</div><div class="greet">${greet}</div><div class="date">${esc(date)}</div></div></section>`;
   const q=quoteToday();
   o+=`<div class="quote"><small>${esc(tt("आजको सुविचार","Today's thought"))}</small><p>${esc(q[0])}</p>${lang()==="en"?`<p class="en">${esc(q[1])}</p>`:""}</div>`;
   o+=banners(r,k);
@@ -491,7 +494,7 @@ function isPastPart(r,part){const s=partState(r,part);if(s.done===s.n)return fal
 function medCard(p,tk){const m=PACK.meds[p.med],ph=(m.photos||[]).filter(img),col=COLORS[m.color]||COLORS.unknown;
   let h=`<article class="med${tk?" taken":""}">`;
   if(ph.length)h+=`<button class="photos${ph.length===1?" one":""}" data-act="zoom" data-m="${esc(p.med)}" aria-label="${esc(tt("फोटो ठूलो गर्नुहोस्","Enlarge photos"))}">${ph.map(x=>`<img src="${img(x)}" alt="">`).join("")}</button>`;
-  h+=`<div class="mbody"><div class="mname">${esc(m.name)}</div>${m.ne&&lang()==="ne"?`<div class="mne">${esc(m.ne)}</div>`:""}`;
+  h+=`<div class="mbody"><div class="mname">${esc(m.name)}</div>${m.ne&&lang()==="ne"?`<div class="mne">${esc(m.ne)}</div>`:""}${m.tag?`<div class="mtag">${esc(m.tag)}${lang()==="en"&&m.tagEn?" · "+esc(m.tagEn):""}</div>`:""}`;
   h+=`<div class="count"><span class="pills">${pills(m,p.n)}</span><b>${esc(cnt(p.n))}</b></div>`;
   if(col.ne&&m.color!=="white")h+=`<div class="colornote">${esc(tt(col.ne+" रङको चक्की","The "+col.en+" tablet"))}</div>`;
   if(tk){const li=lateInfo(tk.late);h+=`<div class="donebox"><b>✓ ${esc(tt(fmtTs(tk.t)+" मा खानुभयो","Taken at "+fmtTs(tk.t)))}</b><span class="chipst ${li.c}">${esc(li.t)}</span>`+
@@ -516,7 +519,7 @@ function celebrate(kind){const fam=(PACK.family||[]).filter(img);chime(2);buzz([
     h+=`<h1>Well done, Aama! 🎉</h1><h2>स्याबास आमा!</h2><p>${esc(tt("आजका सबै औषधि पूरा भयो। बगैँचामा नयाँ फूल फुल्यो! 🌺","All of today's medicines are done. A new flower bloomed in your garden! 🌺"))}</p>`;}
   else{const f=fam.length?fam[UI.famIdx++%fam.length]:null;h+=f?`<img class="photo" src="${img(f)}" alt="">`:`<div style="width:12rem;margin:auto">${sunSVG()}</div>`;
     h+=`<h1>Well done, Aama! 🎉</h1><h2>स्याबास आमा!</h2>`;}
-  showOv(h+`</div><button class="close" data-act="closeov">${esc(tt("धन्यवाद! 🙏","Thank you! 🙏"))}</button>`,kind==="day"?12000:9000);}
+  showOv(h+`</div><button class="close" data-act="closeov">${esc(tt("धन्यवाद! 🙏","Thank you! 🙏"))}</button>`,1500);}
 let ovT=0;
 function showOv(inner,auto){$("#ov").innerHTML=`<div class="ov" data-act="closeov"><div class="ovp" role="dialog" aria-modal="true">${inner}</div></div>`;clearTimeout(ovT);if(auto)ovT=setTimeout(closeOv,auto);}
 function closeOv(){clearTimeout(ovT);$("#ov").innerHTML="";}
@@ -575,13 +578,15 @@ function cgPlan(){const D=draft();const meds=Object.entries(D.meds).sort((a,b)=>
     s.items.forEach((it,i)=>{const m=D.meds[it.med]||{name:it.med};
       o+=`<div class="row" style="margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line)"><b style="min-width:9rem">${esc(m.name)}</b>`;
       if(it.days)o+=`<div class="wk">${WD_EN.map((w,di)=>`<div>${w.slice(0,3)}${stepper("wkn",`data-s="${s.id}" data-i="${i}" data-w="${di}"`,it.days[di])}</div>`).join("")}</div>`;
-      else o+=stepper("itn",`data-s="${s.id}" data-i="${i}"`,it.n)+` <span class="note">tablets</span>`;
+      else o+=[0.5,1,1.5,2].map(v=>`<button class="btn small${Number(it.n)===v?"":" soft"}" data-act="setn" data-s="${s.id}" data-i="${i}" data-v="${v}">${v===0.5?"½":v===1.5?"1½":v}</button>`).join("")+stepper("itn",`data-s="${s.id}" data-i="${i}"`,it.n)+` <span class="note">tablets</span>`;
+      o+=`<label class="note">Move to another time<select data-move data-s="${s.id}" data-i="${i}"><option value="">—</option>${D.steps.filter(x=>x.id!==s.id).slice().sort((a,b)=>a.time<b.time?-1:1).map(x=>`<option value="${x.id}">${t12(x.time)} · ${PARTS[x.part].en}${x.food?" · "+FOOD[x.food].en:""}</option>`).join("")}<option value="__new">A new time…</option></select></label>`;
       o+=`<label class="note" style="flex-direction:row;align-items:center;gap:.3rem"><input type="checkbox" data-f="byday" data-s="${s.id}" data-i="${i}"${it.days?" checked":""}> different on each weekday</label><button class="btn small soft" data-act="delitem" data-s="${s.id}" data-i="${i}">Remove</button></div>`;});
     o+=`<div class="row" style="margin-top:.6rem"><select id="add-${s.id}">${meds.map(([k,m])=>`<option value="${k}">${esc(m.name)}</option>`).join("")}</select><button class="btn small" data-act="additem" data-s="${s.id}">+ Add medicine here</button></div></div>`;});
   o+=`<button class="btn soft" data-act="addstep">+ Add another time</button>`;
   o+=`<h3>Medicine library</h3>`+meds.map(([k,m])=>`<div class="box"><div class="row">
     <label>Name on strip<input data-mf="name" data-m="${k}" value="${esc(m.name)}"></label><label>Nepali name<input data-mf="ne" data-m="${k}" value="${esc(m.ne||"")}"></label>
     <label>What's in it<input data-mf="generic" data-m="${k}" value="${esc(m.generic||"")}"></label>
+    <label>Label (Nepali)<input data-mf="tag" data-m="${k}" value="${esc(m.tag||"")}" placeholder="e.g. सुगरको औषधि"></label><label>Label (English)<input data-mf="tagEn" data-m="${k}" value="${esc(m.tagEn||"")}" placeholder="e.g. Sugar medicine"></label>
     <label>Tablet colour<select data-mf="color" data-m="${k}">${Object.keys(COLORS).map(c=>`<option value="${c}"${m.color===c?" selected":""}>${c==="unknown"?"Can't see / hidden":c}</option>`).join("")}</select></label>
     <label>Shape<select data-mf="shape" data-m="${k}"><option value="round"${m.shape!=="oval"?" selected":""}>Round</option><option value="oval"${m.shape==="oval"?" selected":""}>Oval</option></select></label>
     <label>mg per tablet (for daily total)<input type="number" step="0.5" min="0" data-mf="mg" data-m="${k}" value="${m.mg||""}" style="width:6rem"></label>
@@ -608,10 +613,11 @@ function cgSettings(){const s=PACK.settings;
   <div class="box"><div class="row"><label>Next INR blood test<input type="date" data-set="inr" value="${esc(s.inr||"")}"></label><label>Warn when tablets last fewer than (days)<input type="number" min="1" max="30" data-set="lowDays" value="${s.lowDays||5}" style="width:5rem"></label>
     <label>Screen language<select data-set="lang"><option value="ne"${lang()==="ne"?" selected":""}>नेपाली</option><option value="en"${lang()==="en"?" selected":""}>English</option></select></label></div>
     <div class="row" style="margin-top:.6rem"><label style="flex-direction:row;align-items:center;gap:.4rem"><input type="checkbox" data-set="sound"${s.sound!==false?" checked":""}> Chime sounds</label>
+    <label style="flex-direction:row;align-items:center;gap:.4rem"><input type="checkbox" data-set="vibrate"${s.vibrate!==false?" checked":""}> Vibration</label>
     <label style="flex-direction:row;align-items:center;gap:.4rem"><input type="checkbox" data-set="keepOn"${s.keepOn?" checked":""}> Keep the screen on while the app is open</label></div></div>
   <div class="box"><h3 style="margin-top:0">Backup</h3><p class="note">Everything (her medicines, photos and full history) lives only on this tablet. Save a backup now and then, especially before changing the tablet or clearing its data.</p>
     <button class="btn small" data-act="backup">Save a backup file</button><label class="btn small soft">Load a backup or medicine file<input type="file" accept=".json,application/json,text/plain" hidden data-load></label>
-    <p class="note">Loading a medicine file replaces the medicines and settings but keeps the history. Loading a backup replaces everything with the backup.</p></div>
+    <p class="note">Loading a medicine file replaces the medicines and times but keeps the history, PIN, INR date and tablet counts. Loading a backup replaces everything with the backup.</p></div>
   <div class="box"><button class="btn small soft" data-act="newpin">Change PIN</button></div>`;}
 function saveDraft(){const D=UI.draft;if(!D)return;
   for(const s of D.steps){if(!/^\d\d:\d\d$/.test(s.time)){toast("Every time needs a value");return false;}}
@@ -621,7 +627,10 @@ function download(name,obj){const a=document.createElement("a");a.href=URL.creat
 function validPack(p){return p&&p.app==="aama-pack"&&p.meds&&Array.isArray(p.steps)&&p.steps.every(s=>s.id&&/^\d\d:\d\d$/.test(s.time)&&Array.isArray(s.items));}
 async function loadFile(file){try{const o=JSON.parse(await file.text());
     if(o.app==="aama-backup"&&validPack(o.pack)&&o.log&&o.log.days){PACK=o.pack;LOG=Object.assign({days:{},undos:[]},o.log);await idbSet("pack",PACK);saveLog();toast("Backup loaded ✓");}
-    else if(validPack(o)){const pin=PACK&&PACK.settings&&PACK.settings.pin;PACK=o;PACK.settings=PACK.settings||{};if(pin&&!PACK.settings.pin)PACK.settings.pin=pin;PACK.images=PACK.images||{};await idbSet("pack",PACK);toast("Medicine file loaded ✓");}
+    else if(validPack(o)){const old=PACK;PACK=o;PACK.settings=Object.assign({},o.settings||{});PACK.images=PACK.images||{};
+      if(old&&old.settings){["pin","inr","lowDays","sound","keepOn","vibrate","lang"].forEach(k=>{if(old.settings[k]!=null)PACK.settings[k]=old.settings[k];});
+        Object.keys(PACK.meds).forEach(id=>{if(PACK.meds[id].stock==null&&old.meds&&old.meds[id]&&old.meds[id].stock!=null)PACK.meds[id].stock=old.meds[id].stock;});}
+      await idbSet("pack",PACK);toast("Medicine file loaded ✓");}
     else throw 0;
     UI.part=null;UI.draft=null;render();}catch(e){toast("That file isn't an Aama medicine file or backup");}}
 
@@ -638,7 +647,7 @@ function render(){const app=$("#app");document.documentElement.lang=lang();
   app.innerHTML=viewHome()+`<button class="lock" data-act="cg" aria-label="Family settings">⚙</button>`;wake();}
 
 /* ===== events ===== */
-document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
+document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;if(a!=="take"&&a!=="pk")buzz(15);if(a==="pk")buzz(10);
   if(a==="closeov"){if(e.target.closest(".ovp")&&b.classList.contains("ov"))return;closeOv();return;}
   if(a!=="saveplan"&&a!=="delstep"&&a!=="cgundo")UI.confirm=null;
   const D=UI.draft;
@@ -656,6 +665,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(
     case "cgtab":if(UI.dirty&&b.dataset.t!=="plan"){toast("Save or discard your changes first");return;}UI.cgTab=b.dataset.t;break;
     case "openday":UI.openDay=UI.openDay===b.dataset.d?"":b.dataset.d;break;
     case "cgundo":if(UI.confirm==="u"+b.dataset.k){UI.confirm=null;undo(b.dataset.k,"family");return;}UI.confirm="u"+b.dataset.k;break;
+    case "setn":{UI.dirty=true;const it=D.steps.find(s=>s.id===b.dataset.s).items[+b.dataset.i];it.n=Number(b.dataset.v);break;}
     case "itn":{UI.dirty=true;const it=D.steps.find(s=>s.id===b.dataset.s).items[+b.dataset.i];it.n=Math.max(0.5,Math.min(10,Number(it.n)+Number(b.dataset.d)));break;}
     case "wkn":{UI.dirty=true;const it=draft().steps.find(s=>s.id===b.dataset.s).items[+b.dataset.i];it.days[+b.dataset.w]=Math.max(0,Math.min(10,Number(it.days[+b.dataset.w])+Number(b.dataset.d)));break;}
     case "delitem":UI.dirty=true;draft().steps.find(s=>s.id===b.dataset.s).items.splice(+b.dataset.i,1);break;
@@ -676,6 +686,11 @@ document.addEventListener("change",async e=>{const t=e.target;
   if(t.matches("[data-f]")){UI.dirty=true;const D=draft(),s=D.steps.find(x=>x.id===t.dataset.s);if(!s)return;const f=t.dataset.f;
     if(f==="byday"){const it=s.items[+t.dataset.i];if(t.checked){it.days=Array(7).fill(Number(it.n)||1);delete it.n;}else{it.n=Math.max(0.5,Number(it.days[0])||1);delete it.days;}render();return;}
     s[f]=t.value;if(f==="part"||f==="time")render();return;}
+  if(t.matches("[data-move]")&&t.value){UI.dirty=true;const D=draft(),s=D.steps.find(x=>x.id===t.dataset.s),it=s.items[+t.dataset.i];let dest;
+    if(t.value==="__new"){dest={id:"s"+Date.now().toString(36),part:s.part,time:s.time,food:"",items:[]};D.steps.push(dest);toast("New time added: set its time");}
+    else dest=D.steps.find(x=>x.id===t.value);
+    if(!dest||dest.items.some(x=>x.med===it.med)){toast("That medicine is already at that time");render();return;}
+    s.items.splice(+t.dataset.i,1);dest.items.push(it);render();return;}
   if(t.matches("[data-mf]")){UI.dirty=true;const m=draft().meds[t.dataset.m],f=t.dataset.mf;m[f]=(f==="mg"||f==="strip")?(t.value===""?undefined:Number(t.value)):t.value;return;}
   if(t.matches("[data-photo]")&&t.files&&t.files.length){const D=draft(),m=D.meds[t.dataset.photo];const keys=[];
     for(const f of [...t.files].slice(0,2)){try{const url=await resizeImage(f),k="ph"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);D.newImages[k]=url;keys.push(k);}catch(err){toast("Couldn't read that photo");}}
@@ -684,7 +699,7 @@ document.addEventListener("change",async e=>{const t=e.target;
   if(t.matches("[data-set]")){const k=t.dataset.set;
     if(["name","nameNe","helperNe","helperEn"].includes(k))PACK[k]=t.value.trim();
     else if(k==="inr")PACK.settings.inr=t.value||null;else if(k==="lowDays")PACK.settings.lowDays=Math.max(1,Number(t.value)||5);
-    else if(k==="sound"||k==="keepOn")PACK.settings[k]=t.checked;else if(k==="lang")PACK.settings.lang=t.value;
+    else if(k==="sound"||k==="keepOn"||k==="vibrate"){PACK.settings[k]=t.checked;if(k==="vibrate"&&t.checked)buzz(80);}else if(k==="lang")PACK.settings.lang=t.value;
     savePack();if(k==="lang")render();}
 });
 
