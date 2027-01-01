@@ -1,0 +1,2037 @@
+{
+"id": 6,
+"title": "Security",
+"intro": "Judge the property: its value, its type, its location, and who else stands behind the loan.",
+"chapters": [
+{
+"id": "6-1",
+"title": "How valuations work",
+"topic": "valuation",
+"mins": 75,
+"goal": "Read a valuation, and know what it means for the loan.",
+"lesson": [
+{
+"h": "Who and why",
+"p": [
+"The lender orders a **valuation** to answer one question: what could we get for this if we had to sell it? It is careful by nature. It is not a guess at the best price on the best day."
+]
+},
+{
+"h": "Four kinds",
+"p": [
+"**AVM:** a computer estimate. **Desktop:** a valuer uses data, without visiting. **Kerbside:** they look from the street. **Full:** they go inside. The higher the risk, the fuller the valuation."
+]
+},
+{
+"h": "Comparable sales",
+"p": [
+"Valuers compare the home with similar ones that sold nearby and recently. If there are few, the value is less certain, and lenders become careful."
+]
+},
+{
+"h": "Risk ratings and comments",
+"p": [
+"Most reports rate things such as location, market and condition from **1 (low) to 5 (high)**. A **4 or 5** can mean a lower maximum LVR or a decline, even when the value is fine. So always read the comments."
+]
+}
+],
+"example": {
+"h": "Value fine, rating not",
+"p": [
+"Price $560,000. Valuation **$560,000**. Market risk **4**. Comment: ‘Limited sales in the last 12 months.’",
+"The loan is $504,000, a **90%** LVR. The lender’s rule: if any rating is 4, the maximum LVR is **80%**.",
+"Largest loan: $560,000 × 80% = **$448,000**. The buyer needs **$56,000** more cash, or another lender."
+],
+"check": "A value that matches the price is only half the report. Read the ratings before you relax."
+},
+"glossary": [
+[
+"AVM",
+"Automated valuation model: a computer estimate."
+],
+[
+"Desktop valuation",
+"A valuer’s opinion from data, without a visit."
+],
+[
+"Full valuation",
+"A valuer inspects inside and out."
+],
+[
+"Comparable sales",
+"Recent sales of similar homes nearby."
+],
+[
+"Risk rating",
+"A score for how risky part of a property is."
+]
+],
+"practice": [
+{
+"id": "6-1-p1",
+"q": "Loan $495,000. Price $550,000, valuation $535,000. Which value does the lender use?",
+"n": 535000.0,
+"u": "$",
+"calc": "535000",
+"hint": "The lower.",
+"why": "The lower figure is $535,000."
+},
+{
+"id": "6-1-p2",
+"q": "What is the LVR on that value?",
+"n": 92.52,
+"u": "%",
+"calc": "495000/535000*100",
+"hint": "Loan ÷ value.",
+"why": "$495,000 ÷ $535,000 = 92.52%."
+},
+{
+"id": "6-1-p3",
+"q": "The maximum LVR is cut to 80% because of a high risk rating. Value $535,000. Largest loan?",
+"n": 428000.0,
+"u": "$",
+"calc": "535000*.8",
+"hint": "× 80%.",
+"why": "$535,000 × 80% = $428,000."
+},
+{
+"id": "6-1-p4",
+"q": "Which property most needs a full valuation?",
+"o": [
+"An unusual home at 90% LVR",
+"A standard house at 45% LVR",
+"A standard unit at 50% LVR",
+"Any home under $500,000"
+],
+"hint": "Small cushion, few comparisons.",
+"why": "High LVR and an unusual home both add risk."
+}
+],
+"whys": [
+{
+"id": "6-1-w1",
+"q": "Why do risk ratings matter when the value already matches the price?",
+"model": "Because the value is true only on that day. A high market or condition rating warns that the home could be hard to sell or lose value later. So the lender may lower the LVR to keep a bigger cushion.",
+"checks": [
+"Says the value is for one day",
+"Says what the rating warns about",
+"Ends with a bigger cushion"
+]
+},
+{
+"id": "6-1-w2",
+"q": "Why are few comparable sales a problem?",
+"model": "Because the valuer has less evidence, the value is less certain. It can also mean few people buy there, so if the lender had to sell it might take longer or bring in less.",
+"checks": [
+"Says there is less evidence",
+"Says it may be hard to sell",
+"Ends with risk to the lender"
+]
+}
+],
+"cheat": [
+"Lower of price and valuation.",
+"AVM, desktop, kerbside, full: more risk, fuller valuation.",
+"Read ratings and comments, not only the number.",
+"4 or 5 can lower the maximum LVR."
+],
+"links": [
+[
+"Australian Property Institute",
+"https://www.api.org.au"
+]
+],
+"test": [
+{
+"id": "6-1-t1",
+"q": "Loan $462,000, price $540,000, valuation $525,000. LVR?",
+"n": 88.0,
+"u": "%",
+"calc": "462000/525000*100",
+"hint": "Use the lower value.",
+"why": "$462,000 ÷ $525,000 = 88%."
+},
+{
+"id": "6-1-t2",
+"q": "A computer gives a value in seconds from sales data. What is it?",
+"o": [
+"An AVM",
+"A full valuation",
+"A kerbside",
+"A rental appraisal"
+],
+"hint": "Automated.",
+"why": "An automated valuation model."
+},
+{
+"id": "6-1-t3",
+"q": "Value $610,000, maximum LVR 70%. Largest loan?",
+"n": 427000.0,
+"u": "$",
+"calc": "610000*.7",
+"hint": "× 70%.",
+"why": "$610,000 × 70% = $427,000."
+},
+{
+"id": "6-1-t4",
+"q": "The report says: ‘Cracking to rear wall, recommend engineer.’ What do you do?",
+"o": [
+"Get the engineer’s report and tell the lender",
+"Ignore it if the value is fine",
+"Remove the page",
+"Ask for a new valuer until it is gone"
+],
+"hint": "A comment needs an answer.",
+"why": "The lender will ask, so be ready."
+},
+{
+"id": "6-1-t5",
+"q": "Why does the lender order the valuation?",
+"o": [
+"To keep it independent",
+"To save the client money",
+"Because valuers only speak to banks",
+"To delay the loan"
+],
+"hint": "Who relies on it?",
+"why": "The lender needs an unbiased figure."
+},
+{
+"id": "6-1-t6",
+"q": "Which change makes an AVM less suitable?",
+"o": [
+"The home is unusual",
+"The LVR is 40%",
+"The street has 50 similar houses",
+"It is a standard house"
+],
+"hint": "Computers need similar homes.",
+"why": "Unusual homes have few matches."
+},
+{
+"id": "6-1-t7",
+"q": "Ratings are 2, 2, 3, 2. What is the general picture?",
+"o": [
+"Normal, moderate risk",
+"Very high risk",
+"The property must be declined",
+"No report was done"
+],
+"hint": "1 is low, 5 is high.",
+"why": "Nothing is at 4 or 5."
+},
+{
+"id": "6-1-t8",
+"q": "A buyer paid $640,000. The valuation is $640,000, but the maximum LVR is cut from 90% to 80%. How much more cash is needed?",
+"n": 64000.0,
+"u": "$",
+"calc": "640000*.1",
+"hint": "10% of the value.",
+"why": "$576,000 − $512,000 = $64,000."
+}
+]
+},
+{
+"id": "6-2",
+"title": "Property types",
+"topic": "property",
+"mins": 75,
+"goal": "Know which homes are easy to lend on, and which need care.",
+"lesson": [
+{
+"h": "Easy to sell is easy to lend",
+"p": [
+"Lenders like homes many people want. A standard house in a town is easy to sell. A **studio** of 32 m² is not, so lenders limit it."
+]
+},
+{
+"h": "Size",
+"p": [
+"Many lenders have a minimum size for units. **Training rules:** Kurrajong wants **50 m²** of living area or more. Harbourline accepts **40 m²**. Balconies and car spaces usually do not count."
+]
+},
+{
+"h": "Types that need care",
+"p": [
+"**Serviced apartments**, student housing, company title, very large rural land, and homes with **flammable cladding**. Each has fewer buyers, or extra costs."
+]
+},
+{
+"h": "Strata",
+"p": [
+"Unit owners share costs through **strata** or body corporate. Look at yearly fees and **special levies** (one-off bills for big repairs). A $30,000 levy can sink a budget."
+]
+},
+{
+"h": "Use matters too",
+"p": [
+"**Owner-occupied** means the client lives there. **Investment** means they rent it out. Investment loans often cost more and may have a lower LVR limit. Be honest about which it is."
+]
+}
+],
+"example": {
+"h": "Counting the right square metres",
+"p": [
+"The listing says **58 m²**. The plan shows 44 m² inside, a 6 m² balcony and an 8 m² car space.",
+"Living area: **44 m²**. Kurrajong (50 m²): **does not fit**. Harbourline (40 m²): **fits**.",
+"Same unit, different lender. Checking first saves the client a decline."
+],
+"check": "Always ask: ‘Is that the inside area only?’"
+},
+"glossary": [
+[
+"Strata",
+"A system for owning units and sharing common areas."
+],
+[
+"Special levy",
+"A one-off bill to unit owners for large repairs."
+],
+[
+"Serviced apartment",
+"A unit run like a hotel."
+],
+[
+"Company title",
+"Owning shares in a company that owns the building."
+],
+[
+"Cladding",
+"The outer skin of a building. Some types are a fire risk."
+],
+[
+"Owner-occupied",
+"The borrower lives in the home."
+]
+],
+"practice": [
+{
+"id": "6-2-p1",
+"q": "A unit has 47 m² inside, a 9 m² balcony and a 12 m² car space. What living area do you use?",
+"n": 47.0,
+"u": "#",
+"calc": "47",
+"hint": "Inside only.",
+"why": "Only the inside counts: 47 m²."
+},
+{
+"id": "6-2-p2",
+"q": "Which lender’s training rule does that unit meet?",
+"o": [
+"Harbourline (40 m²)",
+"Kurrajong (50 m²)",
+"Both",
+"Neither"
+],
+"hint": "Compare 47 with each.",
+"why": "47 is above 40 and below 50."
+},
+{
+"id": "6-2-p3",
+"q": "Strata fees are $1,150 a quarter. What is that a month?",
+"n": 383.33,
+"u": "$",
+"calc": "1150*4/12",
+"hint": "Four quarters a year.",
+"why": "$1,150 × 4 ÷ 12 = $383.33."
+},
+{
+"id": "6-2-p4",
+"q": "A client says she will live in the home, then mentions the tenant moving in. What do you do?",
+"o": [
+"Clarify and record the true purpose",
+"Write owner-occupied for the cheaper rate",
+"Ignore it",
+"Ask her to hide it"
+],
+"hint": "True use.",
+"why": "Calling an investment ‘owner-occupied’ is misrepresentation."
+}
+],
+"whys": [
+{
+"id": "6-2-w1",
+"q": "Why do lenders care how easy a property is to sell?",
+"model": "Because the property is their fallback. If the borrower cannot repay, the lender may have to sell, and a home with few buyers could take longer and sell for less. So they lend less against it, to keep a bigger cushion.",
+"checks": [
+"Says the lender may have to sell",
+"Says few buyers means slower or cheaper",
+"Ends with lending less"
+]
+},
+{
+"id": "6-2-w2",
+"q": "Why must you read the strata records on an older building?",
+"model": "Because they show planned repairs, disputes and special levies. A large levy is a cost the client must pay, and big defects can hurt the value, so both the budget and the security could be at risk.",
+"checks": [
+"Names what the records show",
+"Says it can cost the client",
+"Mentions value or security"
+]
+}
+],
+"cheat": [
+"Many buyers = easier to lend on.",
+"Living area: inside only.",
+"Training rules: Kurrajong 50 m², Harbourline 40 m².",
+"Strata: yearly fees and special levies.",
+"State the true use: living there or renting it out."
+],
+"links": [
+[
+"Moneysmart: home loans",
+"https://moneysmart.gov.au/home-loans"
+]
+],
+"test": [
+{
+"id": "6-2-t1",
+"q": "Which is the lowest risk security?",
+"o": [
+"A 3-bedroom house in a large town",
+"A 30 m² studio",
+"A hotel room unit",
+"A 200-hectare farm"
+],
+"hint": "Who would buy it?",
+"why": "It has the most buyers."
+},
+{
+"id": "6-2-t2",
+"q": "A special levy of $18,000 is split over 3 years. Monthly cost?",
+"n": 500.0,
+"u": "$",
+"calc": "18000/36",
+"hint": "36 months.",
+"why": "$18,000 ÷ 36 = $500."
+},
+{
+"id": "6-2-t3",
+"q": "The plan shows 52 m² in total, with an 8 m² balcony. Living area?",
+"n": 44.0,
+"u": "#",
+"calc": "52-8",
+"hint": "Take the balcony off.",
+"why": "52 − 8 = 44 m²."
+},
+{
+"id": "6-2-t4",
+"q": "Does that unit meet Kurrajong’s 50 m² rule?",
+"o": [
+"No",
+"Yes",
+"Only with parking",
+"Only if rented"
+],
+"hint": "44 against 50.",
+"why": "44 m² is below the minimum."
+},
+{
+"id": "6-2-t5",
+"q": "What does ‘company title’ mean?",
+"o": [
+"Buyers own shares in a company that owns the building",
+"The home is owned by the bank",
+"The builder is a company",
+"A business rents it"
+],
+"hint": "Shares, not a normal title.",
+"why": "Fewer lenders accept it."
+},
+{
+"id": "6-2-t6",
+"q": "A building has flammable cladding. Who cares and why?",
+"o": [
+"The lender and the buyer: value, insurance and repair costs are at risk",
+"Nobody",
+"Only the tenant",
+"Only the council"
+],
+"hint": "Cost and value.",
+"why": "It can affect price, insurance and levies."
+},
+{
+"id": "6-2-t7",
+"q": "Maximum LVR for a small unit is 70%. Value $390,000. Largest loan?",
+"n": 273000.0,
+"u": "$",
+"calc": "390000*.7",
+"hint": "× 70%.",
+"why": "$390,000 × 70% = $273,000."
+},
+{
+"id": "6-2-t8",
+"q": "A loan is approved as owner-occupied, but the client never planned to live there. What is it?",
+"o": [
+"Misrepresentation",
+"A smart saving",
+"Normal",
+"A valuation issue"
+],
+"hint": "True or not?",
+"why": "It misleads the lender about the risk."
+}
+]
+},
+{
+"id": "6-3",
+"title": "Location and postcode rules",
+"topic": "property",
+"mins": 70,
+"goal": "See location risk before the lender points it out.",
+"lesson": [
+{
+"h": "Why postcodes matter",
+"p": [
+"Two equal houses in different places carry different risk. Lenders keep **postcode lists** with lower LVR limits for some areas."
+]
+},
+{
+"h": "Common reasons",
+"p": [
+"**One big employer:** a mining town. **Too many new units:** oversupply in a city block. **Small population:** few buyers. **Natural risk:** flood, fire or coast."
+]
+},
+{
+"h": "The double hit",
+"p": [
+"In a mining town, the mine may be both the client’s employer and the reason homes have value. If it closes, the client loses income **and** the home loses value. Capacity and Collateral fail together."
+]
+},
+{
+"h": "The LMI insurer has its own list",
+"p": [
+"A lender may say yes to 90%, but the insurer may refuse the postcode. One fix is to bring the LVR to **80%**, so no LMI is needed."
+]
+},
+{
+"h": "Insurance",
+"p": [
+"Ask early if the home can be insured, and for how much. In high flood areas the premium can be thousands. Without building insurance there is no loan."
+]
+}
+],
+"example": {
+"h": "A house in a mining town",
+"p": [
+"Price **$420,000**. Maximum LVR for the postcode: **70%**.",
+"Largest loan: **$294,000**. Deposit: **$126,000** plus costs.",
+"The client works at the mine. Income and property depend on one business.",
+"**Fixes:** a bigger deposit, another lender, or a home in a larger town."
+],
+"check": "Ask two questions about any small town: who works here, and who would buy here?"
+},
+"glossary": [
+[
+"Postcode restriction",
+"A lower limit for lending in an area."
+],
+[
+"Oversupply",
+"More homes for sale than buyers."
+],
+[
+"Single-industry town",
+"A town that depends on one type of work."
+],
+[
+"Insurance premium",
+"The yearly cost of insurance."
+]
+],
+"practice": [
+{
+"id": "6-3-p1",
+"q": "Value $380,000, postcode limit 70%. Largest loan?",
+"n": 266000.0,
+"u": "$",
+"calc": "380000*.7",
+"hint": "× 70%.",
+"why": "$380,000 × 70% = $266,000."
+},
+{
+"id": "6-3-p2",
+"q": "How much deposit is needed, before costs?",
+"n": 114000.0,
+"u": "$",
+"calc": "380000*.3",
+"hint": "The other 30%.",
+"why": "$380,000 × 30% = $114,000."
+},
+{
+"id": "6-3-p3",
+"q": "The lender accepts 90% but the LMI insurer refuses the postcode. What is one fix?",
+"o": [
+"Bring the LVR to 80% so LMI is not needed",
+"Change the postcode on the form",
+"Ignore the insurer",
+"Pay LMI twice"
+],
+"hint": "Remove the insurer from the deal.",
+"why": "At 80% or less, LMI is usually not needed."
+},
+{
+"id": "6-3-p4",
+"q": "Flood insurance is quoted at $7,800 a year. What should you do?",
+"o": [
+"Add the cost to living expenses and talk it through with the client",
+"Ignore it",
+"Tell them not to insure",
+"Count it as income"
+],
+"hint": "$650 a month.",
+"why": "It is a real cost that affects what they can afford."
+}
+],
+"whys": [
+{
+"id": "6-3-w1",
+"q": "What is the ‘double hit’ in a single-industry town?",
+"model": "If the main employer closes, the client may lose their job, and at the same time homes lose value because people leave. So the client cannot repay and the lender cannot recover its money by selling.",
+"checks": [
+"Income falls",
+"Value falls at the same time",
+"Ends with the lender’s problem"
+]
+},
+{
+"id": "6-3-w2",
+"q": "Why check insurance before the client signs a contract?",
+"model": "Because lenders need the home insured, and in some areas cover is very costly or refused. If that is found late, the client may not be able to settle and could lose the deposit.",
+"checks": [
+"Says the lender needs insurance",
+"Says it may be costly or refused",
+"Ends with harm to the client"
+]
+}
+],
+"cheat": [
+"Check the postcode rule before submitting.",
+"Lender list and insurer list are different.",
+"One employer = possible double hit.",
+"Check flood and fire insurance early.",
+"Fixes: bigger deposit, 80% LVR, another lender."
+],
+"links": [
+[
+"Moneysmart: home insurance",
+"https://moneysmart.gov.au/home-insurance"
+]
+],
+"test": [
+{
+"id": "6-3-t1",
+"q": "Price $515,000, limit 80%. Largest loan?",
+"n": 412000.0,
+"u": "$",
+"calc": "515000*.8",
+"hint": "× 80%.",
+"why": "$515,000 × 80% = $412,000."
+},
+{
+"id": "6-3-t2",
+"q": "The client wanted 90%. How much more deposit is needed at 80%?",
+"n": 51500.0,
+"u": "$",
+"calc": "515000*.1",
+"hint": "The 10% difference.",
+"why": "$515,000 × 10% = $51,500."
+},
+{
+"id": "6-3-t3",
+"q": "Why might a lender limit units in one city block?",
+"o": [
+"Too many similar units are for sale",
+"The lifts are slow",
+"The units have views",
+"They are new"
+],
+"hint": "Supply and demand.",
+"why": "Oversupply can push prices down."
+},
+{
+"id": "6-3-t4",
+"q": "A town of 900 people. What is the lender’s worry?",
+"o": [
+"Few buyers if it must sell",
+"Too much traffic",
+"High wages",
+"Low council rates"
+],
+"hint": "Who would buy?",
+"why": "A small market means slower sales."
+},
+{
+"id": "6-3-t5",
+"q": "Insurance is $5,400 a year. Monthly?",
+"n": 450.0,
+"u": "$",
+"calc": "5400/12",
+"hint": "÷ 12.",
+"why": "$5,400 ÷ 12 = $450."
+},
+{
+"id": "6-3-t6",
+"q": "Who can tell you about a lender’s postcode rule?",
+"o": [
+"The BDM",
+"The seller",
+"The valuer’s driver",
+"The client’s employer"
+],
+"hint": "Policy question.",
+"why": "Ask the BDM, and keep the reply."
+},
+{
+"id": "6-3-t7",
+"q": "A client works remotely for a city company and buys in a mining town. Is there still a double hit?",
+"o": [
+"Less so, because the income does not depend on the mine",
+"Yes, exactly the same",
+"No risk at all",
+"The postcode rule disappears"
+],
+"hint": "Which part is linked?",
+"why": "Income is separate, but the property risk remains."
+},
+{
+"id": "6-3-t8",
+"q": "Which are location risks?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Flood zone",
+"One main employer",
+"Oversupply of units",
+"The client’s age",
+"The colour of the roof"
+],
+"hint": "Three are about the place.",
+"why": "The others are not about location."
+}
+]
+},
+{
+"id": "6-4",
+"title": "Construction and off-the-plan basics",
+"topic": "construction",
+"mins": 80,
+"goal": "Understand how building loans pay out, and why waiting is risky.",
+"lesson": [
+{
+"h": "A building loan pays in parts",
+"p": [
+"For **construction**, the lender pays the builder at each stage: base, frame, lock-up, fixing, completion. Each is a **progress payment**. The client pays interest only on what has been **drawn**."
+]
+},
+{
+"h": "The contract",
+"p": [
+"A **fixed-price** contract sets the cost. A **cost-plus** contract does not, so many lenders refuse it. A **variation** is a change after signing, and the client usually pays for it in cash."
+]
+},
+{
+"h": "As if complete",
+"p": [
+"The valuer works out the value of the land and plans **as if the home were finished**. Lenders compare it with land plus building contract and use the lower."
+]
+},
+{
+"h": "Off-the-plan",
+"p": [
+"Buying **off-the-plan** means signing now and settling when it is built, maybe 2 years later. The value may fall. The client’s job may change. But the contract still stands."
+]
+},
+{
+"h": "Sunset clause",
+"p": [
+"A **sunset clause** gives a date by which the building must be finished. After it, the contract may be ended. Clients should ask their solicitor about it."
+]
+}
+],
+"example": {
+"h": "Interest during a build",
+"p": [
+"Loan **$520,000** at **6.6%**. Land drawn first: **$240,000**. Then base: **$42,000**.",
+"Drawn: **$282,000**. Monthly interest: $282,000 × 6.6% ÷ 12 = **$1,551**.",
+"At full draw: $520,000 × 6.6% ÷ 12 = **$2,860**.",
+"Many clients also pay rent while building. Check that they can afford both."
+],
+"check": "Use the amount drawn so far, not the full loan."
+},
+"glossary": [
+[
+"Progress payment",
+"A payment to the builder for a finished stage."
+],
+[
+"Drawn",
+"Money already paid out from the loan."
+],
+[
+"Fixed-price contract",
+"A building contract with a set price."
+],
+[
+"Cost-plus contract",
+"The client pays actual costs plus a fee. The total is unknown."
+],
+[
+"Variation",
+"A change to the building contract."
+],
+[
+"Sunset clause",
+"A term that can end the contract if the building is not finished in time."
+]
+],
+"practice": [
+{
+"id": "6-4-p1",
+"q": "Drawn so far: $310,000 at 6.6%. Monthly interest?",
+"n": 1705.0,
+"u": "$",
+"calc": "310000*.066/12",
+"hint": "× rate ÷ 12.",
+"why": "$310,000 × 6.6% ÷ 12 = $1,705."
+},
+{
+"id": "6-4-p2",
+"q": "Land $285,000, building contract $365,000. Total cost?",
+"n": 650000.0,
+"u": "$",
+"calc": "285000+365000",
+"hint": "Add.",
+"why": "$285,000 + $365,000 = $650,000."
+},
+{
+"id": "6-4-p3",
+"q": "The ‘as if complete’ value is $630,000. Which figure is used for LVR?",
+"n": 630000.0,
+"u": "$",
+"calc": "630000",
+"hint": "The lower one.",
+"why": "$630,000 is lower than $650,000."
+},
+{
+"id": "6-4-p4",
+"q": "A unit bought off-the-plan for $600,000 is valued at $560,000 at settlement. Maximum 90% LVR. Loan available?",
+"n": 504000.0,
+"u": "$",
+"calc": "560000*.9",
+"hint": "Use the lower value.",
+"why": "$560,000 × 90% = $504,000."
+},
+{
+"id": "6-4-p5",
+"q": "They expected $540,000. What is the gap in cash?",
+"n": 36000.0,
+"u": "$",
+"calc": "540000-504000",
+"hint": "Expected minus available.",
+"why": "$540,000 − $504,000 = $36,000."
+}
+],
+"whys": [
+{
+"id": "6-4-w1",
+"q": "Why do many lenders refuse cost-plus contracts?",
+"model": "Because the final cost is not known. If it rises, the client may run out of money with the home half built, and an unfinished home is hard to sell. So the lender prefers a fixed price.",
+"checks": [
+"Says the cost is unknown",
+"Says what could happen",
+"Ends with fixed price"
+]
+},
+{
+"id": "6-4-w2",
+"q": "Why is off-the-plan risky for both the buyer and the lender?",
+"model": "Because a long time passes before settlement, the value may fall and the buyer’s income may change. The buyer must still settle and may need more cash, and the lender may have a smaller cushion than planned.",
+"checks": [
+"Mentions time",
+"Names the buyer’s risk",
+"Names the lender’s risk"
+]
+}
+],
+"cheat": [
+"Interest only on the amount drawn.",
+"Lower of land + build, or ‘as if complete’ value.",
+"Fixed price: good. Cost-plus: difficult.",
+"Variations usually need cash.",
+"Off-the-plan: value and job can change before settlement."
+],
+"links": [
+[
+"Moneysmart: home loans",
+"https://moneysmart.gov.au/home-loans"
+]
+],
+"test": [
+{
+"id": "6-4-t1",
+"q": "Drawn $195,000 at 6.8%. Monthly interest?",
+"n": 1105.0,
+"u": "$",
+"calc": "195000*.068/12",
+"hint": "× rate ÷ 12.",
+"why": "$195,000 × 6.8% ÷ 12 = $1,105."
+},
+{
+"id": "6-4-t2",
+"q": "Order the usual stages.",
+"o": [
+"Base, frame, lock-up, fixing, completion",
+"Frame, base, completion, lock-up, fixing",
+"Lock-up, base, frame, fixing, completion",
+"Fixing, frame, base, lock-up, completion"
+],
+"hint": "From the ground up.",
+"why": "That is the usual order."
+},
+{
+"id": "6-4-t3",
+"q": "The client adds a $14,000 deck after signing. What is it?",
+"o": [
+"A variation, usually paid in cash",
+"A progress payment",
+"A sunset clause",
+"LMI"
+],
+"hint": "A change after signing.",
+"why": "The lender’s approval was for the first contract."
+},
+{
+"id": "6-4-t4",
+"q": "Land $260,000, build $340,000, ‘as if complete’ $615,000. Value used?",
+"n": 600000.0,
+"u": "$",
+"calc": "600000",
+"hint": "Lower of total cost and value.",
+"why": "Cost is $600,000, which is lower than $615,000."
+},
+{
+"id": "6-4-t5",
+"q": "Loan $510,000 on that $600,000. LVR?",
+"n": 85.0,
+"u": "%",
+"calc": "510000/600000*100",
+"hint": "÷ value used.",
+"why": "$510,000 ÷ $600,000 = 85%."
+},
+{
+"id": "6-4-t6",
+"q": "What does ‘as if complete’ mean?",
+"o": [
+"The value when the plans are finished",
+"The value of the land today",
+"The cost of the frame",
+"The rent"
+],
+"hint": "Imagine it built.",
+"why": "The valuer uses the plans and contract."
+},
+{
+"id": "6-4-t7",
+"q": "An off-the-plan buyer changes to casual work 3 months before settlement. What do you do?",
+"o": [
+"Re-check income and policy now",
+"Wait for settlement day",
+"Hide it",
+"Cancel the contract for them"
+],
+"hint": "Early is cheaper.",
+"why": "The approval may no longer fit."
+},
+{
+"id": "6-4-t8",
+"q": "Who should explain a sunset clause to the client?",
+"o": [
+"Their solicitor or conveyancer",
+"You, in writing, as legal advice",
+"The builder’s painter",
+"The valuer"
+],
+"hint": "Legal question.",
+"why": "Legal terms need legal advice."
+}
+]
+},
+{
+"id": "6-5",
+"title": "Guarantors",
+"topic": "guarantee",
+"mins": 80,
+"goal": "Work out a limited guarantee, and protect the guarantor.",
+"lesson": [
+{
+"h": "What a guarantor does",
+"p": [
+"A **guarantor**, often a parent, offers their own property as extra security. This can let a buyer borrow up to or above 100% of the price **without LMI**."
+]
+},
+{
+"h": "Limited, not everything",
+"p": [
+"A good structure is a **limited guarantee**: the parents promise only the part needed to bring the loan to 80%. They do not promise the whole debt.",
+"**Simple sum: loan − 80% of the value = guarantee.** The exact figure differs by lender, because some also allow for the guarantee itself."
+]
+},
+{
+"h": "It does not fix income",
+"p": [
+"A guarantee helps with **security**. It does nothing for **serviceability**. The child must still afford the repayments."
+]
+},
+{
+"h": "Protecting the parents",
+"p": [
+"They must get **independent legal advice**, without the child in the room. Watch for pressure. If they seem scared or confused, stop."
+]
+},
+{
+"h": "Getting out",
+"p": [
+"When the loan falls to 80% of the home’s value, the guarantee can usually be **released**. Tell the family the plan from the start."
+]
+}
+],
+"example": {
+"h": "Amara buys with help",
+"p": [
+"Price **$600,000**. She borrows the full **$600,000**, and pays costs from savings.",
+"80% of value: **$480,000**. Guarantee: $600,000 − $480,000 = **$120,000**.",
+"Her parents’ home is worth **$850,000** with **$410,000** owing. 80% of it is **$680,000**. Room: $680,000 − $410,000 = **$270,000**. That covers $120,000."
+],
+"check": "Two tests: is the guarantee big enough, and do the parents have enough room?"
+},
+"glossary": [
+[
+"Limited guarantee",
+"A promise to cover only a set amount."
+],
+[
+"Independent legal advice",
+"Advice from a lawyer who does not act for anyone else in the deal."
+],
+[
+"Release",
+"End the guarantee."
+],
+[
+"Family pledge",
+"Another name for a family guarantee."
+]
+],
+"practice": [
+{
+"id": "6-5-p1",
+"q": "Price $550,000, loan $550,000. What limited guarantee brings it to 80%?",
+"n": 110000.0,
+"u": "$",
+"calc": "550000-440000",
+"hint": "Loan − 80% of value.",
+"why": "$550,000 − $440,000 = $110,000."
+},
+{
+"id": "6-5-p2",
+"q": "Price $500,000, loan $475,000 (95%). Guarantee?",
+"n": 75000.0,
+"u": "$",
+"calc": "475000-400000",
+"hint": "Loan − 80%.",
+"why": "$475,000 − $400,000 = $75,000."
+},
+{
+"id": "6-5-p3",
+"q": "The parents’ home is worth $720,000 and they owe $520,000. How much room is there at 80%?",
+"n": 56000.0,
+"u": "$",
+"calc": "720000*.8-520000",
+"hint": "80% of the value minus the debt.",
+"why": "$576,000 − $520,000 = $56,000."
+},
+{
+"id": "6-5-p4",
+"q": "The guarantee needed is $75,000. Do the parents have enough room?",
+"o": [
+"No, $56,000 is less than $75,000",
+"Yes",
+"Yes, if they are retired",
+"It does not matter"
+],
+"hint": "Compare the two figures.",
+"why": "They are $19,000 short."
+}
+],
+"whys": [
+{
+"id": "6-5-w1",
+"q": "Why does a guarantee not fix a serviceability problem?",
+"model": "Because a guarantee only adds security in case the loan fails. It does not put any money into the borrower’s budget each month. If they cannot afford the repayments, the parents’ home is simply at more risk.",
+"checks": [
+"Says it is about security",
+"Says it adds no income",
+"Ends with the risk to the parents"
+]
+},
+{
+"id": "6-5-w2",
+"q": "Why must the guarantor get legal advice without the borrower there?",
+"model": "Because they could lose their home, they must understand and choose freely. If the child is in the room they may feel pressure or be afraid to ask questions, so private advice protects them and the lender.",
+"checks": [
+"Says what they could lose",
+"Mentions pressure",
+"Ends with protection"
+]
+}
+],
+"cheat": [
+"Guarantee = loan − 80% of the value (simple sum).",
+"Parents’ room = 80% of their home − what they owe.",
+"Security, not serviceability.",
+"Independent legal advice, in private.",
+"Plan the release from day one."
+],
+"links": [
+[
+"Moneysmart: going guarantor",
+"https://moneysmart.gov.au/loans/going-guarantor-on-a-loan"
+]
+],
+"test": [
+{
+"id": "6-5-t1",
+"q": "Price $640,000, loan $640,000. Guarantee for 80%?",
+"n": 128000.0,
+"u": "$",
+"calc": "640000*.2",
+"hint": "20% of the price.",
+"why": "$640,000 − $512,000 = $128,000."
+},
+{
+"id": "6-5-t2",
+"q": "Parents’ home $900,000, owing $385,000. Room at 80%?",
+"n": 335000.0,
+"u": "$",
+"calc": "900000*.8-385000",
+"hint": "80% minus debt.",
+"why": "$720,000 − $385,000 = $335,000."
+},
+{
+"id": "6-5-t3",
+"q": "Three years later the loan is $496,000 and the home is worth $655,000. LVR?",
+"n": 75.73,
+"u": "%",
+"calc": "496000/655000*100",
+"hint": "Loan ÷ value.",
+"why": "$496,000 ÷ $655,000 = 75.73%."
+},
+{
+"id": "6-5-t4",
+"q": "What can the family ask for now?",
+"o": [
+"To release the guarantee",
+"A bigger guarantee",
+"LMI",
+"A new valuation every week"
+],
+"hint": "Below 80%.",
+"why": "The LVR is under 80%, so the guarantee may not be needed."
+},
+{
+"id": "6-5-t5",
+"q": "A mother whispers that she does not want to sign. What do you do?",
+"o": [
+"Stop, and make sure she gets private legal advice",
+"Ask her son to persuade her",
+"Carry on",
+"Sign for her"
+],
+"hint": "Free choice.",
+"why": "A guarantee given under pressure is wrong and may not stand."
+},
+{
+"id": "6-5-t6",
+"q": "Which type protects parents more?",
+"o": [
+"A limited guarantee for a set amount",
+"An unlimited guarantee",
+"No document",
+"A verbal promise"
+],
+"hint": "How much can they lose?",
+"why": "A limit caps the amount."
+},
+{
+"id": "6-5-t7",
+"q": "Retired parents have no income, but own their home. What should the lender and broker consider?",
+"o": [
+"How they would cope if the guarantee were called",
+"Nothing",
+"Their car",
+"Their children’s hobbies"
+],
+"hint": "What happens if it goes wrong?",
+"why": "They could lose their home with no income to rebuild."
+},
+{
+"id": "6-5-t8",
+"q": "The borrower’s NSR is 0.93 with a guarantor. Result?",
+"o": [
+"It fails serviceability",
+"It passes because of the guarantor",
+"It passes at 80% LVR",
+"It needs LMI"
+],
+"hint": "Security or income?",
+"why": "The guarantor does not change the monthly budget."
+}
+]
+},
+{
+"id": "6-6",
+"title": "When the valuation is short",
+"topic": "valuation",
+"mins": 80,
+"goal": "Work out the gap, explain it and choose a fix.",
+"lesson": [
+{
+"h": "What a shortfall does",
+"p": [
+"If the valuation is lower than the price, the lender uses the lower value. The **loan** it will give falls. The **price** does not. The buyer must fill the gap."
+]
+},
+{
+"h": "Work out the gap",
+"p": [
+"**Largest loan = valuation × maximum LVR.** Then: **price + costs − largest loan = cash needed.** Compare that with the cash they have."
+]
+},
+{
+"h": "Honest fixes",
+"p": [
+"Put in more cash. Renegotiate the price. Accept LMI or a higher LVR. Ask for a gift or guarantor. Use another lender, which means another valuer. Or walk away, if the contract allows it."
+]
+},
+{
+"h": "Challenging a valuation",
+"p": [
+"You can ask for a review **with evidence**, such as better comparable sales. Do not shop from lender to lender just to find a higher number. Three valuers saying the same thing may mean the client is **overpaying**. Telling them so is part of acting in their best interests."
+]
+}
+],
+"example": {
+"h": "Lena’s gap",
+"p": [
+"Price **$680,000**, valuation **$650,000**, costs **$27,000**. Maximum LVR **90%**. Cash **$95,000**.",
+"Largest loan: $650,000 × 90% = **$585,000**.",
+"Cash needed: $680,000 + $27,000 − $585,000 = **$122,000**.",
+"Gap: $122,000 − $95,000 = **$27,000**."
+],
+"check": "The price stays the same. Only the loan shrinks. If you lowered the price in your sum, start again."
+},
+"glossary": [
+[
+"Valuation shortfall",
+"The valuation is below the price."
+],
+[
+"Renegotiate",
+"Ask to change the agreed price."
+],
+[
+"Finance clause",
+"A contract term that lets a buyer leave if the loan is not approved."
+]
+],
+"practice": [
+{
+"id": "6-6-p1",
+"q": "Price $590,000, valuation $565,000, maximum LVR 80%. Largest loan?",
+"n": 452000.0,
+"u": "$",
+"calc": "565000*.8",
+"hint": "Use the valuation.",
+"why": "$565,000 × 80% = $452,000.",
+"traps": [
+{
+"v": 472000.0,
+"m": "Use the lower figure, the valuation."
+}
+]
+},
+{
+"id": "6-6-p2",
+"q": "Costs are $23,000. How much cash is needed?",
+"n": 161000.0,
+"u": "$",
+"calc": "590000+23000-452000",
+"hint": "Price + costs − loan.",
+"why": "$613,000 − $452,000 = $161,000."
+},
+{
+"id": "6-6-p3",
+"q": "The buyer has $148,000. What is the gap?",
+"n": 13000.0,
+"u": "$",
+"calc": "161000-148000",
+"hint": "Needed minus available.",
+"why": "$161,000 − $148,000 = $13,000."
+},
+{
+"id": "6-6-p4",
+"q": "Three valuers from three lenders all say about $565,000. What should you tell the client?",
+"o": [
+"They may be paying too much, and their options",
+"Try seven more lenders",
+"The valuers are wrong",
+"Nothing"
+],
+"hint": "Best interests.",
+"why": "Three independent opinions agree. The client deserves to know."
+}
+],
+"whys": [
+{
+"id": "6-6-w1",
+"q": "Why does a low valuation mean the buyer needs more cash?",
+"model": "Because the lender lends a percentage of the lower figure, so the loan gets smaller. The seller still has to be paid the full price, so the difference has to come from the buyer.",
+"checks": [
+"Says the loan shrinks",
+"Says the price stays the same",
+"Ends with the buyer paying the gap"
+]
+},
+{
+"id": "6-6-w2",
+"q": "When is it fair to challenge a valuation?",
+"model": "When there is real evidence, such as recent sales of closer, more similar homes that the valuer missed. It is not fair just because the number is inconvenient, because pressure for a higher figure would hide the risk.",
+"checks": [
+"Says evidence is needed",
+"Gives an example",
+"Says what is not fair"
+]
+}
+],
+"cheat": [
+"Largest loan = valuation × maximum LVR.",
+"Cash needed = price + costs − largest loan.",
+"The price does not fall. The loan does.",
+"Challenge with evidence, not pressure.",
+"Tell the client if they may be overpaying."
+],
+"links": [
+[
+"Moneysmart: home loans",
+"https://moneysmart.gov.au/home-loans"
+]
+],
+"test": [
+{
+"id": "6-6-t1",
+"q": "Valuation $720,000, maximum LVR 90%. Largest loan?",
+"n": 648000.0,
+"u": "$",
+"calc": "720000*.9",
+"hint": "× 90%.",
+"why": "$720,000 × 90% = $648,000."
+},
+{
+"id": "6-6-t2",
+"q": "Price $750,000, costs $31,000, loan $648,000. Cash needed?",
+"n": 133000.0,
+"u": "$",
+"calc": "750000+31000-648000",
+"hint": "Price + costs − loan.",
+"why": "$781,000 − $648,000 = $133,000."
+},
+{
+"id": "6-6-t3",
+"q": "A refinance: expected value $800,000, real value $760,000, maximum 80%, current loan $560,000. Cash out possible?",
+"n": 48000.0,
+"u": "$",
+"calc": "760000*.8-560000",
+"hint": "Use the real value.",
+"why": "$608,000 − $560,000 = $48,000."
+},
+{
+"id": "6-6-t4",
+"q": "How much less is that than the client hoped for?",
+"n": 32000.0,
+"u": "$",
+"calc": "(800000-760000)*.8",
+"hint": "80% of the $40,000 drop.",
+"why": "They hoped for $80,000. $80,000 − $48,000 = $32,000."
+},
+{
+"id": "6-6-t5",
+"q": "What is the strongest evidence for a review?",
+"o": [
+"Three sales of similar homes nearby in the last 3 months",
+"The client’s feelings",
+"The seller’s opinion",
+"The price paid"
+],
+"hint": "Comparable sales.",
+"why": "Valuers work from comparable sales."
+},
+{
+"id": "6-6-t6",
+"q": "The contract has a finance clause that ends tomorrow. The valuation is low. What is most urgent?",
+"o": [
+"The client speaks to their solicitor today",
+"Order new furniture",
+"Wait a week",
+"Change the valuation"
+],
+"hint": "A date with legal effect.",
+"why": "After the clause ends, they may be locked in."
+},
+{
+"id": "6-6-t7",
+"q": "Which fix raises the LVR but needs less cash?",
+"o": [
+"Borrowing more with LMI",
+"Paying a bigger deposit",
+"Lowering the price",
+"Walking away"
+],
+"hint": "Who supplies the money?",
+"why": "The bigger loan covers part of the gap, at a cost."
+},
+{
+"id": "6-6-t8",
+"q": "The seller agrees to drop the price from $680,000 to $665,000. How much does the gap shrink?",
+"n": 15000.0,
+"u": "$",
+"calc": "680000-665000",
+"hint": "The price change.",
+"why": "$680,000 − $665,000 = $15,000."
+}
+]
+},
+{
+"id": "6-7",
+"title": "A whole security file",
+"topic": "guarantee",
+"mins": 90,
+"goal": "Judge the property side of a deal from start to finish.",
+"lesson": [
+{
+"h": "Order of work",
+"p": [
+"**1.** Value used. **2.** Type and size. **3.** Location. **4.** Ratings and comments. **5.** LVR, LMI, cap. **6.** Cash gap. **7.** Fixes."
+]
+},
+{
+"h": "Write the security paragraph",
+"p": [
+"Every submission has one. Say what it is, where it is, its value, its risks and why it is acceptable security. Four sentences are enough."
+]
+},
+{
+"h": "Know when it is the property, not the client",
+"p": [
+"Sometimes a strong client picks a weak property. Say it kindly: ‘You are fine. This unit is the problem.’ Then help them look for a better one."
+]
+}
+],
+"example": {
+"h": "A security paragraph",
+"p": [
+"‘3-bedroom brick house, 480 m², in a regional city of 90,000 people. Contract and valuation both $545,000. Ratings 2 to 3, no repairs noted. Standard home with a broad market, so acceptable security at 88% LVR.’"
+],
+"check": "Type, place, value, risk, conclusion. Tick all five."
+},
+"glossary": [
+[
+"Acceptable security",
+"A property the lender is willing to rely on."
+],
+[
+"Broad market",
+"Many possible buyers."
+]
+],
+"practice": [
+{
+"id": "6-7-p1",
+"q": "Which value does the lender use?",
+"n": 505000.0,
+"u": "$",
+"calc": "505000",
+"hint": "Lower of contract and valuation.",
+"why": "The valuation, $505,000, is lower."
+},
+{
+"id": "6-7-p2",
+"q": "Maximum LVR is 90% including LMI at Harbourline. Largest total loan?",
+"n": 454500.0,
+"u": "$",
+"calc": "505000*.9",
+"hint": "× 90%.",
+"why": "$505,000 × 90% = $454,500."
+},
+{
+"id": "6-7-p3",
+"q": "Which lender accepts the unit’s size?",
+"o": [
+"Harbourline, because 46 m² is over its 40 m² minimum",
+"Kurrajong",
+"Both",
+"Neither"
+],
+"hint": "Inside area only.",
+"why": "46 m² is under Kurrajong’s 50 m²."
+},
+{
+"id": "6-7-p4",
+"q": "How much cash is needed if LMI of $7,400 is added to the loan and the total loan is $454,500? (Price + costs − base loan)",
+"n": 100400.0,
+"u": "$",
+"calc": "525000+22500-(454500-7400)",
+"hint": "The base loan is the total minus LMI.",
+"why": "Base loan $447,100. $547,500 − $447,100 = $100,400."
+},
+{
+"id": "6-7-p5",
+"q": "They have $92,000. What is the gap?",
+"n": 8400.0,
+"u": "$",
+"calc": "100400-92000",
+"hint": "Needed minus available.",
+"why": "$100,400 − $92,000 = $8,400."
+}
+],
+"whys": [
+{
+"id": "6-7-w1",
+"q": "Write the security paragraph for this unit.",
+"model": "One-bedroom strata unit, 46 m² inside, in an inner city area. Contract $525,000, valuation $505,000. Market risk is rated 4 because of many similar units for sale, and a $12,000 special levy is due. It fits Harbourline on size, but the security is weaker than average at a high LVR.",
+"checks": [
+"Type and size",
+"Values",
+"Risks (market and levy)",
+"A conclusion"
+]
+},
+{
+"id": "6-7-w2",
+"q": "What would you tell the client about this unit?",
+"model": "Your income and savings are good. This unit is the difficult part: it was valued $20,000 below the price, similar units are hard to sell, and a $12,000 levy is coming. You could ask the seller for a lower price, or look for a unit that is easier to lend on.",
+"checks": [
+"Kind about the client",
+"Names the property problems",
+"Gives options"
+]
+}
+],
+"cheat": [
+"Value, type, location, ratings, LVR, gap, fixes.",
+"Security paragraph: type, place, value, risk, conclusion.",
+"A strong client can pick a weak property.",
+"Special levy or repairs? Add them to the cash needed or the budget."
+],
+"links": [
+[
+"APRA: APG 223",
+"https://www.apra.gov.au/practice-guides/apg-223"
+]
+],
+"test": [
+{
+"id": "6-7-t1",
+"q": "What five things go in a security paragraph?",
+"o": [
+"Type, place, value, risk, conclusion",
+"Age, job, pay, tax, super",
+"Rate, fee, term, name, date",
+"Colour, view, garden, street, shops"
+],
+"hint": "About the property.",
+"why": "Those five let an assessor judge it."
+},
+{
+"id": "6-7-t2",
+"q": "Value $475,000, cap 95% including LMI. Largest total loan?",
+"n": 451250.0,
+"u": "$",
+"calc": "475000*.95",
+"hint": "× 95%.",
+"why": "$475,000 × 95% = $451,250."
+},
+{
+"id": "6-7-t3",
+"q": "Base loan $427,500 on $475,000. Base LVR?",
+"n": 90.0,
+"u": "%",
+"calc": "427500/475000*100",
+"hint": "÷ value.",
+"why": "$427,500 ÷ $475,000 = 90%."
+},
+{
+"id": "6-7-t4",
+"q": "A client’s income is strong but the unit is 34 m². What is the problem?",
+"o": [
+"The property, not the client",
+"The client’s capacity",
+"Character",
+"HEM"
+],
+"hint": "Which C?",
+"why": "Collateral is weak. Another property may solve it."
+},
+{
+"id": "6-7-t5",
+"q": "Price $610,000, valuation $595,000. How much is the shortfall in value?",
+"n": 15000.0,
+"u": "$",
+"calc": "15000",
+"hint": "Subtract.",
+"why": "$610,000 − $595,000 = $15,000."
+},
+{
+"id": "6-7-t6",
+"q": "The report says ‘market risk 4’. What do you check first?",
+"o": [
+"The lender’s rule for ratings of 4",
+"The paint",
+"The client’s payslip",
+"The school zone"
+],
+"hint": "It may lower the LVR.",
+"why": "Policy may cut the maximum LVR."
+},
+{
+"id": "6-7-t7",
+"q": "A special levy of $12,000 is due in 4 months. What do you do?",
+"o": [
+"Include it in the cash needed or the budget",
+"Ignore it",
+"Ask strata to delete it",
+"Add it to income"
+],
+"hint": "Who pays?",
+"why": "The new owner may have to pay it."
+},
+{
+"id": "6-7-t8",
+"q": "Which client message is best?",
+"o": [
+"‘You are in good shape. This unit is the hard part. Here are your options.’",
+"‘Declined.’",
+"‘Bad choice.’",
+"‘The LVR is over the cap on an unacceptable security.’"
+],
+"hint": "Kind and clear.",
+"why": "It separates the person from the property."
+}
+],
+"file": "F11"
+}
+],
+"exam": {
+"id": "6-exam",
+"title": "Security exam",
+"minutes": 50,
+"file": "F12",
+"questions": [
+{
+"id": "6-x1",
+"topic": "valuation",
+"q": "Loan $513,000, price $580,000, valuation $570,000. LVR?",
+"n": 90.0,
+"u": "%",
+"calc": "513000/570000*100",
+"hint": "Lower value.",
+"why": "$513,000 ÷ $570,000 = 90%."
+},
+{
+"id": "6-x2",
+"topic": "valuation",
+"q": "Which valuation involves going inside?",
+"o": [
+"Full",
+"AVM",
+"Desktop",
+"Kerbside"
+],
+"hint": "The most complete.",
+"why": "A full valuation inspects inside and out."
+},
+{
+"id": "6-x3",
+"topic": "property",
+"q": "A 61 m² listing includes a 10 m² balcony and a 13 m² garage. Living area?",
+"n": 38.0,
+"u": "#",
+"calc": "61-10-13",
+"hint": "Inside only.",
+"why": "61 − 10 − 13 = 38 m²."
+},
+{
+"id": "6-x4",
+"topic": "property",
+"q": "What is the ‘double hit’?",
+"o": [
+"Income and property value fall together",
+"Two valuations",
+"Two loans",
+"Paying LMI twice"
+],
+"hint": "One employer town.",
+"why": "One event hurts both."
+},
+{
+"id": "6-x5",
+"topic": "construction",
+"q": "Drawn $268,000 at 6.9%. Monthly interest?",
+"n": 1541.0,
+"u": "$",
+"calc": "268000*.069/12",
+"hint": "× rate ÷ 12.",
+"why": "$268,000 × 6.9% ÷ 12 = $1,541."
+},
+{
+"id": "6-x6",
+"topic": "construction",
+"q": "Which building contract do lenders prefer?",
+"o": [
+"Fixed price",
+"Cost-plus",
+"Verbal",
+"Hourly"
+],
+"hint": "Known total.",
+"why": "The final cost is clear."
+},
+{
+"id": "6-x7",
+"topic": "guarantee",
+"q": "Price $570,000, loan $570,000. Limited guarantee to reach 80%?",
+"n": 114000.0,
+"u": "$",
+"calc": "570000*.2",
+"hint": "Loan − 80%.",
+"why": "$570,000 − $456,000 = $114,000."
+},
+{
+"id": "6-x8",
+"topic": "guarantee",
+"q": "Parents’ home $780,000, owing $498,000. Room at 80%?",
+"n": 126000.0,
+"u": "$",
+"calc": "780000*.8-498000",
+"hint": "80% − debt.",
+"why": "$624,000 − $498,000 = $126,000."
+},
+{
+"id": "6-x9",
+"topic": "guarantee",
+"q": "What does a guarantor not fix?",
+"o": [
+"Serviceability",
+"A small deposit",
+"A high LVR",
+"LMI cost"
+],
+"hint": "Monthly budget.",
+"why": "It adds security, not income."
+},
+{
+"id": "6-x10",
+"topic": "valuation",
+"q": "Price $700,000, costs $29,000, valuation $675,000, maximum 80%. Cash needed?",
+"n": 189000.0,
+"u": "$",
+"calc": "700000+29000-540000",
+"hint": "Loan is 80% of the valuation.",
+"why": "Loan $540,000. $729,000 − $540,000 = $189,000."
+},
+{
+"id": "6-x11",
+"topic": "valuation",
+"file": 1,
+"q": "In the file, which value will the lender use?",
+"n": 640000.0,
+"u": "$",
+"calc": "640000",
+"hint": "Compare land plus build with ‘as if complete’.",
+"why": "Land and build cost $665,000, but the value is $640,000, which is lower."
+},
+{
+"id": "6-x12",
+"topic": "valuation",
+"file": 1,
+"q": "At 80% LVR, what is the largest loan without a guarantee?",
+"n": 512000.0,
+"u": "$",
+"calc": "640000*.8",
+"hint": "× 80%.",
+"why": "$640,000 × 80% = $512,000."
+},
+{
+"id": "6-x13",
+"topic": "guarantee",
+"file": 1,
+"q": "They want to borrow $608,000. What limited guarantee is needed (simple sum)?",
+"n": 96000.0,
+"u": "$",
+"calc": "608000-512000",
+"hint": "Loan − 80%.",
+"why": "$608,000 − $512,000 = $96,000."
+},
+{
+"id": "6-x14",
+"topic": "guarantee",
+"file": 1,
+"q": "How much room do the parents have at 80%?",
+"n": 138000.0,
+"u": "$",
+"calc": "760000*.8-470000",
+"hint": "80% of their home minus their loan.",
+"why": "$608,000 − $470,000 = $138,000."
+},
+{
+"id": "6-x15",
+"topic": "guarantee",
+"file": 1,
+"q": "Is the parents’ room enough?",
+"o": [
+"Yes, $138,000 covers $96,000",
+"No",
+"Only if they are borrowers",
+"Cannot tell"
+],
+"hint": "Compare.",
+"why": "$138,000 is more than $96,000."
+},
+{
+"id": "6-x16",
+"topic": "construction",
+"file": 1,
+"q": "After the land is paid, what is the monthly interest at 6.7%?",
+"n": 1619.17,
+"u": "$",
+"calc": "290000*.067/12",
+"hint": "Only the land is drawn.",
+"why": "$290,000 × 6.7% ÷ 12 = $1,619.17."
+},
+{
+"id": "6-x17",
+"topic": "construction",
+"file": 1,
+"q": "They want to add a $16,500 pool after signing. How much cash will they have left?",
+"n": 41500.0,
+"u": "$",
+"calc": "58000-16500",
+"hint": "A variation is paid in cash.",
+"why": "$58,000 − $16,500 = $41,500, before any other costs."
+},
+{
+"id": "6-x18",
+"topic": "guarantee",
+"file": 1,
+"q": "What must be sorted out before you go further?",
+"a": [
+0,
+1
+],
+"o": [
+"Independent legal advice for the parents",
+"The cost-plus contract",
+"The land size",
+"The number of bedrooms"
+],
+"hint": "Look at the contract type and the father’s comment.",
+"why": "The contract is cost-plus, and the father says he was told to sign quickly."
+}
+]
+},
+"files": {
+"F11": {
+"title": "File 11: Noor Haddad",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Applicant: Noor Haddad, 30, single",
+"Purpose: buy a unit to live in"
+],
+"rows": [
+[
+"Price",
+"$525,000"
+],
+[
+"Costs",
+"$22,500"
+],
+[
+"Cash available",
+"$92,000"
+],
+[
+"Income and credit",
+"Checked, strong"
+]
+],
+"note": "Kurrajong: minimum 50 m². Harbourline: minimum 40 m², up to 90% including LMI."
+},
+{
+"name": "Valuation",
+"head": "Valuation summary",
+"meta": [
+"Prepared for training"
+],
+"rows": [
+[
+"Property",
+"1-bedroom strata unit, 46 m² inside, 7 m² balcony"
+],
+[
+"Valuation",
+"$505,000"
+],
+[
+"Location risk",
+"2"
+],
+[
+"Market risk",
+"4"
+],
+[
+"Comment",
+"Many similar units for sale in the building and next door"
+],
+[
+"LMI premium (training figure)",
+"$7,400"
+]
+]
+},
+{
+"name": "Strata report",
+"head": "Strata summary",
+"meta": [
+"December 2026"
+],
+"rows": [
+[
+"Fees",
+"$1,080 a quarter"
+],
+[
+"Special levy",
+"$12,000 a unit, lift replacement, due April 2027"
+]
+]
+}
+]
+},
+"F12": {
+"title": "File 12: Ben and Lucy Hart",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Applicants: Ben Hart (28) and Lucy Hart (27)",
+"Purpose: build a first home"
+],
+"rows": [
+[
+"Land",
+"$290,000"
+],
+[
+"Building contract",
+"$375,000"
+],
+[
+"Loan wanted",
+"$608,000"
+],
+[
+"Savings",
+"$58,000 after costs already paid"
+],
+[
+"Guarantors",
+"Ben’s parents, Paul and Di Hart"
+]
+]
+},
+{
+"name": "Building contract",
+"head": "Contract extract",
+"meta": [
+"Hartwell Homes Pty Ltd (fictional)"
+],
+"rows": [
+[
+"Contract type",
+"Cost-plus, estimate $375,000"
+],
+[
+"Stages",
+"Base, frame, lock-up, fixing, completion"
+],
+[
+"Sunset clause",
+"None"
+]
+]
+},
+{
+"name": "Valuation",
+"head": "Valuation summary",
+"meta": [
+"As if complete"
+],
+"rows": [
+[
+"Value as if complete",
+"$640,000"
+],
+[
+"Ratings",
+"2, 2, 3"
+]
+]
+},
+{
+"name": "Guarantor notes",
+"head": "File note",
+"meta": [
+"Call with Paul and Di Hart, 11 January 2027"
+],
+"rows": [
+[
+"Their home",
+"$760,000"
+],
+[
+"Owing",
+"$470,000"
+],
+[
+"Income",
+"Paul works part-time, Di is retired"
+],
+[
+"Paul said",
+"‘Ben told us to just sign quickly so the builder can start.’"
+]
+]
+}
+]
+}
+}
+}

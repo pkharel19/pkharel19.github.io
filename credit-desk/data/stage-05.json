@@ -1,0 +1,2406 @@
+{
+"id": 5,
+"title": "Documents",
+"intro": "Read ID, statements and credit reports like a detective, and prove where the money came from.",
+"chapters": [
+{
+"id": "5-1",
+"title": "ID and knowing your customer",
+"topic": "id",
+"mins": 70,
+"goal": "Confirm who the client is, and know when to stop.",
+"lesson": [
+{
+"h": "Why it matters",
+"p": [
+"Before anyone lends, someone must be sure the client is real and is who they say. This is **KYC**: know your customer. It stops identity theft and **money laundering**, which means hiding where criminal money came from."
+]
+},
+{
+"h": "How ID is checked",
+"p": [
+"Many lenders still use a **100-point** style check. In this app: passport **70**, birth certificate **70**, driver licence **40**, Medicare card **25**, bank card **25**. At least one should have a photo.",
+"Anti-money-laundering rules changed on 31 March 2026, so always follow your lender’s and aggregator’s current ID steps, including what copies you may keep."
+]
+},
+{
+"h": "Names and dates must link",
+"p": [
+"If the passport says ‘Nguyen’ and the licence says ‘Carter’, you need a linking document, such as a **marriage certificate** or change of name certificate. Check expiry dates, birth dates and addresses."
+]
+},
+{
+"h": "Stop signs",
+"p": [
+"A photo that does not match, different fonts, a client who will not meet or do a video check, or someone else answering every question. Do not accuse. Do not warn them either. **Stop, and tell your licensee or compliance contact.**"
+]
+}
+],
+"example": {
+"h": "Counting points",
+"p": [
+"Sana brings a passport (70) and a Medicare card (25): **95** points. Not enough.",
+"She adds a bank card (25): **120** points, with a photo ID. Enough.",
+"Her bank card says ‘S Malik’ and her passport ‘Sana Rahman’. She also brings a marriage certificate that links the two names."
+],
+"check": "Two checks: are there enough points, and does every name link to the same person?"
+},
+"glossary": [
+[
+"KYC",
+"Know your customer: confirming who the client is."
+],
+[
+"Money laundering",
+"Hiding where criminal money came from."
+],
+[
+"Linking document",
+"A paper that connects two names, such as a marriage certificate."
+],
+[
+"Certified copy",
+"A copy signed by an authorised person who saw the original."
+],
+[
+"Licensee",
+"The business that holds the credit licence you work under."
+]
+],
+"practice": [
+{
+"id": "5-1-p1",
+"q": "A passport and a driver licence. How many points in this app?",
+"n": 110.0,
+"u": "#",
+"calc": "70+40",
+"hint": "70 and 40.",
+"why": "70 + 40 = 110 points."
+},
+{
+"id": "5-1-p2",
+"q": "A licence, a Medicare card and a bank card. How many points?",
+"n": 90.0,
+"u": "#",
+"calc": "40+25+25",
+"hint": "Add all three.",
+"why": "40 + 25 + 25 = 90 points. Not enough for 100."
+},
+{
+"id": "5-1-p3",
+"q": "The birth certificate says ‘Lim’ and the licence says ‘Lim-Jones’. What do you need?",
+"o": [
+"A linking document, such as a marriage certificate",
+"A new birth certificate",
+"Nothing",
+"A higher deposit"
+],
+"hint": "Connect the names.",
+"why": "A marriage or name change certificate links them."
+},
+{
+"id": "5-1-p4",
+"q": "The face in a video call does not look like the licence photo. What do you do?",
+"o": [
+"Stop and raise it with your licensee",
+"Continue and note it later",
+"Tell the client you suspect fraud",
+"Ask for a better photo and edit it"
+],
+"hint": "Pause and escalate.",
+"why": "Do not accuse or tip off. Escalate."
+}
+],
+"whys": [
+{
+"id": "5-1-w1",
+"q": "Why must you not warn a client that you suspect fraud?",
+"model": "Because a warning could help a dishonest person hide or destroy evidence, and if you are wrong it could hurt an honest client. So you pause the file and let the licensee handle it under its process.",
+"checks": [
+"Says what a warning could cause",
+"Says you could be wrong",
+"Ends with who handles it"
+]
+},
+{
+"id": "5-1-w2",
+"q": "Why does a name difference matter if the face clearly matches?",
+"model": "Because the loan, the title and the ID must all point to the same legal person. If the names do not link, the lender cannot register the mortgage safely, so a linking document is needed even when the face is right.",
+"checks": [
+"Says legal documents must match",
+"Says what could fail",
+"Ends with the linking document"
+]
+}
+],
+"cheat": [
+"Enough points, one photo, names that link.",
+"Check expiry, birth date and address.",
+"Name differs? Get a linking document.",
+"Doubt? Stop, do not accuse, tell your licensee.",
+"Follow the lender’s current ID rules."
+],
+"links": [
+[
+"AUSTRAC: why you might be asked for ID",
+"https://austrac.gov.au/individuals/why-you-might-be-asked-id"
+]
+],
+"test": [
+{
+"id": "5-1-t1",
+"q": "A birth certificate, a licence and a Medicare card. Points?",
+"n": 135.0,
+"u": "#",
+"calc": "70+40+25",
+"hint": "Add them.",
+"why": "70 + 40 + 25 = 135 points."
+},
+{
+"id": "5-1-t2",
+"q": "Which set has no photo ID?",
+"o": [
+"Birth certificate, Medicare card, bank card",
+"Passport, bank card",
+"Licence, birth certificate",
+"Passport, licence"
+],
+"hint": "Which cards have a face?",
+"why": "None of those three has a photo."
+},
+{
+"id": "5-1-t3",
+"q": "The passport expired 5 years ago. What do you do?",
+"o": [
+"Check the lender’s rule and ask for current ID",
+"Accept it",
+"Change the date",
+"Ignore it"
+],
+"hint": "Expiry matters.",
+"why": "Most lenders accept only current ID, or a short period after expiry."
+},
+{
+"id": "5-1-t4",
+"q": "What does KYC protect against?",
+"o": [
+"Identity theft and money laundering",
+"Low valuations",
+"High rates",
+"Missed inspections"
+],
+"hint": "Who is really borrowing?",
+"why": "It confirms the person is real."
+},
+{
+"id": "5-1-t5",
+"q": "Which are warning signs?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Refuses any video or face-to-face check",
+"Different fonts on one document",
+"Another person answers every question",
+"Has a middle name",
+"Moved house last year"
+],
+"hint": "Three are worrying.",
+"why": "A middle name and a recent move are normal."
+},
+{
+"id": "5-1-t6",
+"q": "The licence shows an old address. Payslips and statements show the new one. How serious is it?",
+"o": [
+"Minor: note it and ask the client to update it",
+"Fraud",
+"The file must be declined",
+"The LVR changes"
+],
+"hint": "People move.",
+"why": "Other documents support the new address, so it is a small point."
+},
+{
+"id": "5-1-t7",
+"q": "A client sends a screenshot of half a passport. Best reply?",
+"o": [
+"Ask for a full, clear copy as the lender requires",
+"Accept it",
+"Guess the number",
+"Use an old one from a friend"
+],
+"hint": "Complete and readable.",
+"why": "You cannot verify what you cannot see."
+},
+{
+"id": "5-1-t8",
+"q": "Who do you tell about suspected identity fraud?",
+"o": [
+"Your licensee or compliance contact",
+"The client",
+"Social media",
+"The seller"
+],
+"hint": "Inside your own process.",
+"why": "They know the legal steps."
+}
+]
+},
+{
+"id": "5-2",
+"title": "Bank statements: income and savings",
+"topic": "statements",
+"mins": 80,
+"goal": "Use statements to confirm pay, spending and savings.",
+"lesson": [
+{
+"h": "Start with the basics",
+"p": [
+"Check the **name**, the **account number**, the **dates** (usually the last 3 months), and that no pages are missing. The closing balance on one page should be the opening balance on the next."
+]
+},
+{
+"h": "Match the pay",
+"p": [
+"Find each salary credit. Compare it with the **net pay** on the payslip: same amount, same employer, same date. Three matches are strong proof."
+]
+},
+{
+"h": "Real spending",
+"p": [
+"Add up a normal month and compare it with what the client declared. If they say $2,400 and the account shows $3,500, ask. Then finish the sentence: ‘The declared figure is not realistic, so I will update it.’"
+]
+},
+{
+"h": "Savings: movement, not just balance",
+"p": [
+"Look at what goes **in**, what goes **out**, and how long it stays. Money in does not equal growth if some of it leaves again."
+]
+}
+],
+"example": {
+"h": "Did Omar save $6,000?",
+"p": [
+"Opening **$21,000**. In: $2,000 × 3 = **$6,000**. Out: **$2,500** to ‘HOLIDAY’. Closing: $21,000 + $6,000 − $2,500 = **$24,500**.",
+"He paid in $6,000 but his savings **grew** by only **$3,500**, or about **$1,166.67** a month."
+],
+"check": "Opening + in − out = closing. If it does not balance, a page or a line is missing."
+},
+"glossary": [
+[
+"Opening balance",
+"The balance at the start of a statement."
+],
+[
+"Closing balance",
+"The balance at the end."
+],
+[
+"Credit",
+"Money coming into an account."
+],
+[
+"Debit",
+"Money going out of an account."
+],
+[
+"Net pay match",
+"The payslip net pay equals the bank credit."
+]
+],
+"practice": [
+{
+"id": "5-2-p1",
+"q": "Opening $14,200. In $5,400. Out $1,150. Closing?",
+"n": 18450.0,
+"u": "$",
+"calc": "14200+5400-1150",
+"hint": "Plus in, minus out.",
+"why": "$14,200 + $5,400 − $1,150 = $18,450."
+},
+{
+"id": "5-2-p2",
+"q": "So how much did the savings grow?",
+"n": 4250.0,
+"u": "$",
+"calc": "5400-1150",
+"hint": "In minus out.",
+"why": "$5,400 − $1,150 = $4,250.",
+"traps": [
+{
+"v": 5400.0,
+"m": "That is money in. Some of it left again."
+}
+]
+},
+{
+"id": "5-2-p3",
+"q": "The payslip net pay is $2,765.40. The bank shows $2,765.40 from the same employer on pay day. What does this show?",
+"o": [
+"The pay is real and the payslip is supported",
+"The client has no debts",
+"The job is permanent",
+"The loan is approved"
+],
+"hint": "Two sources agree.",
+"why": "A match between payslip and bank is strong proof of income."
+},
+{
+"id": "5-2-p4",
+"q": "Declared spending is $2,100 a month, but statements show $3,300. What is your conclusion?",
+"o": [
+"The declared figure is not realistic. Ask, then update it",
+"It is close enough",
+"Use $2,100",
+"Ignore the statements"
+],
+"hint": "Finish the thought.",
+"why": "A gap of $1,200 needs a question and a corrected figure."
+},
+{
+"id": "5-2-p5",
+"q": "Page 1 closes at $4,310. Page 2 opens at $3,975. What does it suggest?",
+"o": [
+"A page or transactions are missing",
+"Nothing",
+"The bank made a gift",
+"The client is rich"
+],
+"hint": "They should match.",
+"why": "Balances must carry over from page to page."
+}
+],
+"whys": [
+{
+"id": "5-2-w1",
+"q": "Why is ‘the balance is $30,000’ not enough to prove savings?",
+"model": "Because a balance only shows one day. The money could have arrived last week as a loan or a gift. You need to see months of history, so you know where it came from and that the client really saved it.",
+"checks": [
+"Says a balance is one day",
+"Names another possible source",
+"Ends with needing history"
+]
+},
+{
+"id": "5-2-w2",
+"q": "Why compare net pay with the bank credit and not just trust the payslip?",
+"model": "Because a payslip can be edited, but the bank credit comes from a separate source. If both show the same amount, employer and date, the income is far more likely to be real.",
+"checks": [
+"Says a payslip can be false or edited",
+"Says the bank is a separate source",
+"Ends with stronger proof"
+]
+}
+],
+"cheat": [
+"Name, account, dates, all pages.",
+"Opening + in − out = closing.",
+"Salary: amount, employer, date.",
+"Savings growth = in − out.",
+"Spending: compare, then say what you conclude."
+],
+"links": [
+[
+"Moneysmart",
+"https://moneysmart.gov.au"
+]
+],
+"test": [
+{
+"id": "5-2-t1",
+"q": "Opening $32,500, closing $39,100, and $1,900 went out. How much came in?",
+"n": 8500.0,
+"u": "$",
+"calc": "39100-32500+1900",
+"hint": "Growth plus what left.",
+"why": "$6,600 growth + $1,900 = $8,500."
+},
+{
+"id": "5-2-t2",
+"q": "Savings went from $18,400 to $27,100 in 6 months. Average growth a month?",
+"n": 1450.0,
+"u": "$",
+"calc": "(27100-18400)/6",
+"hint": "Growth ÷ 6.",
+"why": "$8,700 ÷ 6 = $1,450."
+},
+{
+"id": "5-2-t3",
+"q": "Which three details make a salary match strong?",
+"o": [
+"Amount, employer and date",
+"Amount, suburb and age",
+"Date, rate and LVR",
+"Name of the branch, colour and logo"
+],
+"hint": "Compare payslip and bank.",
+"why": "All three should line up."
+},
+{
+"id": "5-2-t4",
+"q": "The statement covers 1 October to 30 November. The lender wants 3 months. What is missing?",
+"o": [
+"One more recent month",
+"Nothing",
+"A valuation",
+"A payslip from last year"
+],
+"hint": "Count the months.",
+"why": "Two months are covered."
+},
+{
+"id": "5-2-t5",
+"q": "The pay credit is $180 less than net pay every fortnight. Likely reason?",
+"o": [
+"Part of the pay goes to another account",
+"Fraud for certain",
+"The bank’s fee",
+"A tax refund"
+],
+"hint": "Split pay is common.",
+"why": "Ask for the other account’s statements."
+},
+{
+"id": "5-2-t6",
+"q": "Money leaves savings on the 2nd and returns on the 5th each month. What does it suggest?",
+"o": [
+"The savings are used for bills and topped up again",
+"Strong growth",
+"A gift",
+"Rent income"
+],
+"hint": "In and out.",
+"why": "It is not new saving. It is the same money moving."
+},
+{
+"id": "5-2-t7",
+"q": "Two transfers a month of $650 into savings, for 4 months. Total in?",
+"n": 5200.0,
+"u": "$",
+"calc": "650*2*4",
+"hint": "Two a month.",
+"why": "$650 × 2 × 4 = $5,200.",
+"traps": [
+{
+"v": 2600.0,
+"m": "There are two transfers each month."
+}
+]
+},
+{
+"id": "5-2-t8",
+"q": "Which statement is the best evidence for a lender?",
+"o": [
+"A full statement from the bank with name, account and dates",
+"A typed list",
+"A screenshot of a balance",
+"A spreadsheet"
+],
+"hint": "Official and complete.",
+"why": "Lenders need the full, official document."
+}
+]
+},
+{
+"id": "5-3",
+"title": "Bank statements: red flags",
+"topic": "statements",
+"mins": 85,
+"goal": "Spot risk signs, judge how serious they are and give honest advice.",
+"lesson": [
+{
+"h": "What to look for",
+"p": [
+"**Gambling.** **Payday lenders.** **Dishonours** (payments that bounced). An account below zero. Large **cash withdrawals**. Many BNPL accounts. Write the **date and amount** of each."
+]
+},
+{
+"h": "One-off or pattern?",
+"p": [
+"One $20 bet is nothing. Ten bets a week is a pattern. Use numbers: ‘8 bets, $640, over 4 weeks.’"
+]
+},
+{
+"h": "Which C does it touch?",
+"p": [
+"Gambling and dishonours touch **Character** (habits) and **Capacity** (money that could go to the loan). Say both."
+]
+},
+{
+"h": "Is waiting the right advice?",
+"p": [
+"Sometimes the best advice is: not yet. Lenders read the last 3 months. If the client stops now and shows three clean months, they avoid a **decline** and the extra **enquiry** that comes with it."
+]
+}
+],
+"example": {
+"h": "Writing it up",
+"p": [
+"‘Between 2 and 29 November: **11** gambling payments, total **$870**. One dishonour on 14 November (rent, $15 fee). Account overdrawn for 3 days.",
+"**Character:** a pattern, not one-off. **Capacity:** $870 a month is not available for a loan.",
+"**Advice:** wait three months, close the betting account, then review.’"
+],
+"check": "Did you give dates, a count and a total? Without them it is only a feeling."
+},
+"glossary": [
+[
+"Dishonour",
+"A payment that failed because there was not enough money."
+],
+[
+"Overdrawn",
+"Below zero."
+],
+[
+"Payday loan",
+"A small, short, high-cost loan."
+],
+[
+"Decline",
+"A lender says no."
+],
+[
+"Pattern",
+"Something that happens again and again."
+]
+],
+"practice": [
+{
+"id": "5-3-p1",
+"q": "Gambling payments: $50, $120, $80, $200 and $150. Total?",
+"n": 600.0,
+"u": "$",
+"calc": "50+120+80+200+150",
+"hint": "Add all five.",
+"why": "The total is $600."
+},
+{
+"id": "5-3-p2",
+"q": "Which one is a pattern?",
+"o": [
+"Three bets every weekend for two months",
+"One $10 raffle ticket",
+"One bet on the Melbourne Cup",
+"A birthday dinner"
+],
+"hint": "Does it repeat?",
+"why": "It happens regularly."
+},
+{
+"id": "5-3-p3",
+"q": "Six cash withdrawals of $500 in a month, client declares low spending. What is the concern?",
+"o": [
+"You cannot see what the cash was for, so real spending may be higher",
+"The ATM is broken",
+"The client is saving",
+"No concern"
+],
+"hint": "Cash leaves no trail.",
+"why": "Cash can hide spending, gambling or debts."
+},
+{
+"id": "5-3-p4",
+"q": "Two dishonours last month, caused by an employer paying late. What do you do?",
+"o": [
+"Get proof of the late pay and explain it",
+"Hide the page",
+"Decline the client",
+"Ignore it"
+],
+"hint": "Explain with evidence.",
+"why": "A letter from the employer can turn a red flag into a one-off."
+}
+],
+"whys": [
+{
+"id": "5-3-w1",
+"q": "Why might you advise a client to wait three months before applying?",
+"model": "Because lenders look at recent statements, applying now could bring a decline, and the enquiry would stay on the credit report. After three clean months the old red flags fall outside the statement period, so the client has a better chance and a better record.",
+"checks": [
+"Mentions the recent statement period",
+"Mentions decline or enquiry",
+"Ends with a better chance"
+]
+},
+{
+"id": "5-3-w2",
+"q": "Why does regular gambling affect two Cs?",
+"model": "It affects Character because it raises doubts about money habits, and Capacity because the money lost cannot be used for repayments. So the lender worries about both willingness and ability to pay.",
+"checks": [
+"Explains Character",
+"Explains Capacity",
+"Links them"
+]
+}
+],
+"cheat": [
+"Date, count, total, for every red flag.",
+"One-off or pattern?",
+"Gambling and dishonours: Character and Capacity.",
+"Cash withdrawals hide spending.",
+"‘Not yet’ can be the best advice."
+],
+"links": [
+[
+"National Debt Helpline",
+"https://ndh.org.au"
+]
+],
+"test": [
+{
+"id": "5-3-t1",
+"q": "Bets in a month: 6 at $45 and 4 at $110. Total?",
+"n": 710.0,
+"u": "$",
+"calc": "6*45+4*110",
+"hint": "Multiply, then add.",
+"why": "$270 + $440 = $710."
+},
+{
+"id": "5-3-t2",
+"q": "Which is most serious?",
+"o": [
+"Payday loans in each of the last three months",
+"One late phone bill",
+"Buying coffee daily",
+"One ATM withdrawal"
+],
+"hint": "Needing cash again and again.",
+"why": "Repeat payday loans suggest the client cannot get to the next pay."
+},
+{
+"id": "5-3-t3",
+"q": "Which of these should be in your note?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Dates",
+"Total amount",
+"How many times",
+"Your opinion of the client",
+"A guess at the reason"
+],
+"hint": "Facts only.",
+"why": "Dates, totals and counts are facts."
+},
+{
+"id": "5-3-t4",
+"q": "Account overdrawn on 4 of the last 6 pay cycles. What does it suggest?",
+"o": [
+"The client regularly runs out of money",
+"Strong savings",
+"A high valuation",
+"New employment"
+],
+"hint": "How often?",
+"why": "It is a pattern of running short."
+},
+{
+"id": "5-3-t5",
+"q": "A client says: ‘Can you just leave out that page?’ What do you say?",
+"o": [
+"‘I cannot do that, but I can help you explain it.’",
+"‘Sure.’",
+"‘Only this time.’",
+"‘Ask the bank to remove it.’"
+],
+"hint": "Honest and kind.",
+"why": "Removing a page is misrepresentation."
+},
+{
+"id": "5-3-t6",
+"q": "A client has one $25 bet in three months. What do you write?",
+"o": [
+"One small bet, no pattern",
+"Serious gambling problem",
+"Decline",
+"Nothing needs reading"
+],
+"hint": "Keep it in proportion.",
+"why": "It is a one-off."
+},
+{
+"id": "5-3-t7",
+"q": "A payday loan of $800 has a 20% setup fee and a 4% monthly fee, for 2 months. Total fees?",
+"n": 224.0,
+"u": "$",
+"calc": "800*.2+800*.04*2",
+"hint": "20% once, 4% twice.",
+"why": "$160 + $64 = $224."
+},
+{
+"id": "5-3-t8",
+"q": "After three clean months, what should you do first?",
+"o": [
+"Read the new statements before applying",
+"Apply at once without looking",
+"Use the old statements",
+"Ask for a bigger loan"
+],
+"hint": "Check, do not assume.",
+"why": "Confirm that the change is real."
+}
+]
+},
+{
+"id": "5-4",
+"title": "Credit reports",
+"topic": "creditfile",
+"mins": 80,
+"goal": "Read a credit report, and end with a verdict.",
+"lesson": [
+{
+"h": "What is on it",
+"p": [
+"Accounts and limits, **repayment history**, **enquiries**, **defaults**, court judgments and insolvency. Plus a score. The score is a guide. The detail matters more."
+]
+},
+{
+"h": "How long things stay",
+"p": [
+"Repayment history: **2 years**. Financial hardship information: **1 year**. Enquiries: **5 years**. Defaults: **5 years**. Serious credit infringements: **7 years**."
+]
+},
+{
+"h": "Reading repayment history",
+"p": [
+"Each month gets a code. **0** means up to date. Higher numbers mean older missed payments: 1 is up to a month late, 2 up to two months, and so on. One ‘1’ two years ago is small. ‘1, 2, 3’ in a row means it was getting worse."
+]
+},
+{
+"h": "Defaults",
+"p": [
+"A **default** is a debt of **$150 or more** that is at least **60 days** overdue and has been through the notice steps. Ask: how big, how old, paid or unpaid, and why?"
+]
+},
+{
+"h": "Finish with a verdict",
+"p": [
+"Do not only list facts. End with: ‘**So** this looks like a one-off’ or ‘**So** this is a recent pattern and needs a specialist lender.’"
+]
+}
+],
+"example": {
+"h": "Two files",
+"p": [
+"**Bo:** telco default $410, paid, 3 years old. 24 months of zeros. 1 enquiry. **Verdict:** a one-off, explained by a house move. Low concern.",
+"**Cam:** credit card codes 0, 1, 2, 3, 3 in the last 5 months. Seven enquiries in 8 weeks. **Verdict:** trouble now and getting worse. Do not apply yet."
+],
+"check": "If your note has no ‘so’, you have not finished."
+},
+"glossary": [
+[
+"Credit report",
+"A record of a person’s credit accounts and behaviour."
+],
+[
+"Repayment history",
+"Month by month record of payments on time or late."
+],
+[
+"Default",
+"A listed debt of $150 or more that is at least 60 days overdue."
+],
+[
+"Credit enquiry",
+"A record of an application for credit."
+],
+[
+"Credit score",
+"A number that sums up the report."
+],
+[
+"Hardship arrangement",
+"An agreed change to repayments during a hard time."
+]
+],
+"practice": [
+{
+"id": "5-4-p1",
+"q": "How long does a default stay on a credit report?",
+"o": [
+"5 years",
+"1 year",
+"2 years",
+"10 years"
+],
+"hint": "Same as an enquiry.",
+"why": "Defaults stay for 5 years."
+},
+{
+"id": "5-4-p2",
+"q": "Codes over six months: 0, 0, 0, 1, 2, 3. What is happening?",
+"o": [
+"The client is falling further behind",
+"The client is improving",
+"All is well",
+"The account is closed"
+],
+"hint": "Higher means later.",
+"why": "The missed payments are getting older each month."
+},
+{
+"id": "5-4-p3",
+"q": "Which default is the lower concern?",
+"o": [
+"$320, paid, 4 years ago",
+"$6,800, unpaid, 3 months ago",
+"$2,900, unpaid, last year",
+"$4,000, paid yesterday"
+],
+"hint": "Small, old and paid.",
+"why": "All three signs point to a small, past problem."
+},
+{
+"id": "5-4-p4",
+"q": "Nine enquiries in two months. What do you ask?",
+"o": [
+"What were they for, and were any approved or declined?",
+"What is your score?",
+"Nothing",
+"Can you apply again?"
+],
+"hint": "A story behind the number.",
+"why": "Many enquiries may mean declines or new debts."
+}
+],
+"whys": [
+{
+"id": "5-4-w1",
+"q": "Write a mitigant. Risk: $780 default listed 2 years ago. Facts: unpaid final power bill after moving, paid within a week of finding out, 24 months of perfect repayments since.",
+"model": "The client has a $780 default from 2 years ago, but it was a final power bill sent to an old address, it was paid within a week of finding out, and there are 24 months of perfect repayments since. So it looks like a one-off.",
+"checks": [
+"Names the problem",
+"Uses ‘but’ and two facts",
+"Ends with a ‘so’ conclusion"
+]
+},
+{
+"id": "5-4-w2",
+"q": "Why does the detail matter more than the score?",
+"model": "Because a score is one number that cannot explain why. Two people can have the same score, one with an old paid default and one with missed payments last month. So the analyst reads the events to judge the real risk.",
+"checks": [
+"Says a score does not explain",
+"Gives a contrast",
+"Ends with judging the real risk"
+]
+}
+],
+"cheat": [
+"RHI 2 years. Hardship 1. Enquiries 5. Defaults 5. Serious infringement 7.",
+"Codes: 0 is good. Rising numbers are bad.",
+"Default: how big, how old, paid, why?",
+"Enquiries: what for, and did it go ahead?",
+"End with ‘so…’: your verdict."
+],
+"links": [
+[
+"OAIC: what stays on a credit report",
+"https://www.oaic.gov.au/privacy/your-privacy-rights/credit-reporting/what-stays-on-a-credit-report"
+],
+[
+"Moneysmart: credit scores and reports",
+"https://moneysmart.gov.au/managing-debt/credit-scores-and-credit-reports"
+]
+],
+"test": [
+{
+"id": "5-4-t1",
+"q": "How long does repayment history stay?",
+"o": [
+"2 years",
+"5 years",
+"7 years",
+"6 months"
+],
+"hint": "Shorter than a default.",
+"why": "It covers the last 2 years."
+},
+{
+"id": "5-4-t2",
+"q": "What does ‘0’ mean in repayment history?",
+"o": [
+"Up to date",
+"No account",
+"Default",
+"Zero income"
+],
+"hint": "Good news.",
+"why": "The payment was made on time."
+},
+{
+"id": "5-4-t3",
+"q": "What is the smallest debt that can be listed as a default?",
+"o": [
+"$150",
+"$50",
+"$1,000",
+"$5,000"
+],
+"hint": "Three digits.",
+"why": "A default needs to be $150 or more and at least 60 days overdue."
+},
+{
+"id": "5-4-t4",
+"q": "The report shows a $15,000 card the client never mentioned. What do you do?",
+"o": [
+"Ask, add its limit and correct the form",
+"Leave it out",
+"Assume it is closed",
+"Decline"
+],
+"hint": "The report is evidence.",
+"why": "Confirm and update."
+},
+{
+"id": "5-4-t5",
+"q": "Which verdict sentence is best?",
+"o": [
+"‘One small, paid default from 2022 and clean since, so low concern.’",
+"‘There is a default.’",
+"‘Score 690.’",
+"‘Seems okay.’"
+],
+"hint": "Facts and a so.",
+"why": "It gives the facts and a conclusion."
+},
+{
+"id": "5-4-t6",
+"q": "A hardship arrangement ended 5 months ago. What is the right step?",
+"o": [
+"Ask what happened and show what has changed",
+"Hide it",
+"Treat it as fraud",
+"Ignore it"
+],
+"hint": "Kind and honest.",
+"why": "It stays visible for a year, so explain it with evidence of recovery."
+},
+{
+"id": "5-4-t7",
+"q": "Repayment codes for a year: nine 0s, two 1s, one 2. In how many months was a payment late?",
+"n": 3.0,
+"u": "#",
+"calc": "2+1",
+"hint": "Count anything above 0.",
+"why": "2 + 1 = 3 months."
+},
+{
+"id": "5-4-t8",
+"q": "A client checks their own credit report. Does it hurt them?",
+"o": [
+"No, it is not an application for credit",
+"Yes, it is a default",
+"Yes, for 7 years",
+"Only if they have a card"
+],
+"hint": "Who is asking?",
+"why": "Looking at your own report is not a credit application."
+}
+]
+},
+{
+"id": "5-5",
+"title": "Genuine savings and deposit sources",
+"topic": "savings",
+"mins": 80,
+"goal": "Prove every dollar of the deposit, and spot borrowed money.",
+"lesson": [
+{
+"h": "Genuine savings",
+"p": [
+"Money saved or held over time. **Training rule:** 5% of the price, over 3 months. Many lenders accept steady saving, shares held for 3 months, or equity in property. Some accept a clean **rent history** in its place."
+]
+},
+{
+"h": "Gifts",
+"p": [
+"A gift from family can be fine. You need a **gift letter**: who, how much, relationship, and that it does **not have to be repaid**. Then show the money arriving."
+]
+},
+{
+"h": "Borrowed deposits",
+"p": [
+"If the deposit comes from a personal loan, it is not the client’s money. It adds a **new repayment**, raises **DTI**, and means the client has nothing of their own at risk. Most lenders say no."
+]
+},
+{
+"h": "Funds to complete",
+"p": [
+"**Needed:** price + costs − loan. **Available:** savings + gift + grant. Needed must be less than available, with something left for emergencies."
+]
+}
+],
+"example": {
+"h": "Can Lia complete?",
+"p": [
+"Price **$580,000**, costs **$21,500**, loan **$522,000**.",
+"Needed: $580,000 + $21,500 − $522,000 = **$79,500**.",
+"Available: savings $62,400 + gift $20,000 = **$82,400**.",
+"Left over: **$2,900**. It works, but it is thin.",
+"Genuine savings: 5% of $580,000 = **$29,000**. Her own $62,400 is well over."
+],
+"check": "Check the gift’s date and sender on the statement. The letter alone is not enough."
+},
+"glossary": [
+[
+"Gift letter",
+"A signed letter saying money is a gift and not a loan."
+],
+[
+"Borrowed deposit",
+"A deposit that comes from another debt."
+],
+[
+"Funds to complete",
+"All the money needed to finish the purchase."
+],
+[
+"Grant",
+"Government money, such as a first home owner grant."
+]
+],
+"practice": [
+{
+"id": "5-5-p1",
+"q": "Price $610,000, costs $24,000, loan $549,000. Funds needed?",
+"n": 85000.0,
+"u": "$",
+"calc": "610000+24000-549000",
+"hint": "Price plus costs, minus loan.",
+"why": "$634,000 − $549,000 = $85,000."
+},
+{
+"id": "5-5-p2",
+"q": "Savings $71,000 and a $12,000 gift are available. What is the gap? (Use a minus sign if short)",
+"n": -2000.0,
+"u": "$",
+"calc": "83000-85000",
+"hint": "Available minus needed.",
+"why": "$83,000 − $85,000 = −$2,000. They are short."
+},
+{
+"id": "5-5-p3",
+"q": "What is 5% genuine savings on $610,000?",
+"n": 30500.0,
+"u": "$",
+"calc": "610000*.05",
+"hint": "5% of the price.",
+"why": "$610,000 × 5% = $30,500.",
+"traps": [
+{
+"v": 3050.0,
+"m": "Check the zeros. 1% is $6,100."
+}
+]
+},
+{
+"id": "5-5-p4",
+"q": "‘$25,000 from a friend, and I will pay it back when I can.’ What is it?",
+"o": [
+"A loan, so it is a debt",
+"A gift",
+"Genuine savings",
+"Income"
+],
+"hint": "Must it be repaid?",
+"why": "If it must be paid back it is a debt, whatever the client calls it."
+}
+],
+"whys": [
+{
+"id": "5-5-w1",
+"q": "Why is borrowed money not a real deposit?",
+"model": "Because the client owes it, it adds a repayment and raises their total debt, so they can afford less. They also have none of their own money at risk, so the lender has less comfort that they will keep paying.",
+"checks": [
+"Says it adds a debt or repayment",
+"Says the client has nothing at risk",
+"Ends with the lender’s view"
+]
+},
+{
+"id": "5-5-w2",
+"q": "Why is a gift letter not enough on its own?",
+"model": "Because anyone can write a letter. The lender also needs to see the money arrive from the named person, and to be sure it is not a hidden loan. So you match the letter with the statement.",
+"checks": [
+"Says a letter can be untrue",
+"Says what the statement shows",
+"Ends with matching both"
+]
+}
+],
+"cheat": [
+"Genuine savings: 5% of the price over 3 months (training rule).",
+"Gift: letter plus money arriving.",
+"Must be repaid = a debt.",
+"Needed = price + costs − loan.",
+"Leave some money for emergencies."
+],
+"links": [
+[
+"First Home Buyers",
+"https://firsthomebuyers.gov.au"
+]
+],
+"test": [
+{
+"id": "5-5-t1",
+"q": "Price $495,000, costs $17,800, loan $445,500. Funds needed?",
+"n": 67300.0,
+"u": "$",
+"calc": "495000+17800-445500",
+"hint": "Price + costs − loan.",
+"why": "$512,800 − $445,500 = $67,300."
+},
+{
+"id": "5-5-t2",
+"q": "5% of $495,000?",
+"n": 24750.0,
+"u": "$",
+"calc": "495000*.05",
+"hint": "5%.",
+"why": "$495,000 × 5% = $24,750."
+},
+{
+"id": "5-5-t3",
+"q": "Savings: $9,000 saved over a year, $40,000 arrived last week. Price $495,000. Are 5% genuine savings met from her own saving?",
+"o": [
+"No, $9,000 is less than $24,750",
+"Yes, $49,000 is more",
+"Yes, $40,000 counts",
+"Not needed"
+],
+"hint": "Which part was saved over time?",
+"why": "Only $9,000 was saved over time."
+},
+{
+"id": "5-5-t4",
+"q": "What must a gift letter include?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"The amount",
+"Who is giving it",
+"That it does not have to be repaid",
+"The client’s credit score",
+"The property’s age"
+],
+"hint": "Three essentials.",
+"why": "Amount, giver and no repayment."
+},
+{
+"id": "5-5-t5",
+"q": "A $30,000 deposit arrived the day after a $30,000 personal loan was approved. What is it?",
+"o": [
+"A borrowed deposit",
+"Genuine savings",
+"A gift",
+"A bonus"
+],
+"hint": "Look at the dates.",
+"why": "The money came from a loan."
+},
+{
+"id": "5-5-t6",
+"q": "Needed $64,200. Savings $48,900, grant $10,000. What is the gap? (Use a minus sign if short)",
+"n": -5300.0,
+"u": "$",
+"calc": "58900-64200",
+"hint": "Available minus needed.",
+"why": "$58,900 − $64,200 = −$5,300."
+},
+{
+"id": "5-5-t7",
+"q": "Shares worth $35,000, held for 2 years, sold last month for the deposit. What do you need?",
+"o": [
+"Proof of holding, the sale and the money arriving",
+"Nothing",
+"A gift letter",
+"A rent history"
+],
+"hint": "Show the trail.",
+"why": "Holding statements and the sale record show where the money came from."
+},
+{
+"id": "5-5-t8",
+"q": "A client has 2 years of on-time rent and a gifted deposit. What could help with genuine savings?",
+"o": [
+"A lender that accepts rent history",
+"A new credit card",
+"A payday loan",
+"Nothing ever"
+],
+"hint": "Some policies allow it.",
+"why": "Some lenders treat a good rent record as equal to genuine savings."
+}
+]
+},
+{
+"id": "5-6",
+"title": "Spotting inconsistencies",
+"topic": "checks",
+"mins": 85,
+"goal": "Compare documents side by side, and grade what you find.",
+"lesson": [
+{
+"h": "Each document looks fine alone",
+"p": [
+"Problems show when you put two together. So do not read documents one by one and tick them off. **Compare** them."
+]
+},
+{
+"h": "Pairs to check",
+"p": [
+"Payslip and bank credit. Payslip and employment letter. Application and credit report. ID address and statement address. Savings and deposit claimed. Start date and probation."
+]
+},
+{
+"h": "Minor or major?",
+"p": [
+"**Minor:** an old address, a short form of a name. Fix it and note it. **Major:** income that does not match, an undeclared debt, a changed document. Stop until it is explained."
+]
+},
+{
+"h": "Signs of an altered document",
+"p": [
+"Fonts that change, numbers that do not line up, totals that do not add up, a tax amount that is far too low, round numbers everywhere. **Re-add the sums.** People who edit a figure often forget the total."
+]
+}
+],
+"example": {
+"h": "Five minutes with Rahul’s file",
+"p": [
+"The letter says he started in **October**. The application says **2 years**. YTD $18,200 on a payslip that says $85,000 a year. His address differs on two documents.",
+"Start date: major. It changes probation and the YTD. Address: minor.",
+"One question answers the first two: ‘When did you start with this employer?’"
+],
+"check": "For each mismatch write: document A says, document B says, how serious, next step."
+},
+"glossary": [
+[
+"Inconsistency",
+"Two documents that do not agree."
+],
+[
+"Altered document",
+"A document changed after it was issued."
+],
+[
+"Cross-check",
+"Compare one source with another."
+],
+[
+"Escalate",
+"Pass a serious matter to someone senior."
+]
+],
+"practice": [
+{
+"id": "5-6-p1",
+"q": "Payslip: gross $4,000, tax $920, net $3,300. What is wrong?",
+"o": [
+"The sums do not add up. Net should be $3,080",
+"Nothing",
+"The gross is too low",
+"The tax is in the wrong box"
+],
+"hint": "Subtract it yourself.",
+"why": "$4,000 − $920 = $3,080. A wrong total is a warning sign."
+},
+{
+"id": "5-6-p2",
+"q": "Which mismatch is major?",
+"o": [
+"Salary $92,000 on the letter, $74,000 on tax documents",
+"‘Liz’ and ‘Elizabeth’",
+"An old unit number",
+"A new phone number"
+],
+"hint": "Which one changes the decision?",
+"why": "Income affects whether the loan is affordable."
+},
+{
+"id": "5-6-p3",
+"q": "Application: 2 dependants. Medicare card: 3 children. What does it affect?",
+"o": [
+"Living expenses, so ask and update",
+"Nothing",
+"The valuation",
+"The interest rate only"
+],
+"hint": "HEM depends on family size.",
+"why": "More dependants means a higher benchmark."
+},
+{
+"id": "5-6-p4",
+"q": "Gross $3,269.23, tax $652.00, and $150.00 salary sacrifice before tax. What should net pay be?",
+"n": 2467.23,
+"u": "$",
+"calc": "3269.23-652-150",
+"hint": "Take both off.",
+"why": "$3,269.23 − $652 − $150 = $2,467.23."
+}
+],
+"whys": [
+{
+"id": "5-6-w1",
+"q": "Why compare documents with each other and not check each one alone?",
+"model": "Because a false or mistaken document can look perfect by itself. The problem only shows when another source says something different, so comparing is the only way to catch it.",
+"checks": [
+"Says one document can look fine",
+"Says another source shows the problem",
+"Ends with why comparing works"
+]
+},
+{
+"id": "5-6-w2",
+"q": "You find that a payslip total does not add up. What do you do, and why?",
+"model": "I stop the file, keep the document as it is, and raise it with my licensee. It could be a simple mistake or an altered payslip, and I cannot tell. I do not accuse the client, because that could be unfair or tip them off.",
+"checks": [
+"Says stop",
+"Says who to tell",
+"Says why not to accuse"
+]
+}
+],
+"cheat": [
+"Compare in pairs. Never tick off one by one.",
+"A says, B says, how serious, next step.",
+"Minor: fix and note. Major: stop and ask.",
+"Re-add every payslip.",
+"Suspect alteration? Escalate, do not accuse."
+],
+"links": [
+[
+"ASIC: Responsible lending",
+"https://www.asic.gov.au/responsiblelending"
+]
+],
+"test": [
+{
+"id": "5-6-t1",
+"q": "Letter: $78,000. Payslip: $3,000 a fortnight. Do they match?",
+"o": [
+"Yes, $3,000 × 26 = $78,000",
+"No, it is $72,000",
+"No, it is $36,000",
+"Cannot tell"
+],
+"hint": "× 26.",
+"why": "$3,000 × 26 = $78,000."
+},
+{
+"id": "5-6-t2",
+"q": "Payslip net pay: $2,410. Bank credits: $2,210 every time. First question?",
+"o": [
+"Does part of your pay go to another account?",
+"Why did you fake it?",
+"What is your LVR?",
+"Can you resend it?"
+],
+"hint": "Simple reasons first.",
+"why": "A split pay is the most common reason."
+},
+{
+"id": "5-6-t3",
+"q": "A PDF bank statement has one line in a different font, and the balance after it is wrong. What do you do?",
+"o": [
+"Stop and escalate",
+"Fix the font",
+"Ask the client to edit it",
+"Ignore it"
+],
+"hint": "Two signs together.",
+"why": "A font change plus a wrong balance suggests alteration."
+},
+{
+"id": "5-6-t4",
+"q": "Which two documents best test a start date?",
+"o": [
+"Employment letter and YTD on the payslip",
+"Contract of sale and valuation",
+"Gift letter and ID",
+"Rates notice and lease"
+],
+"hint": "YTD builds up over time.",
+"why": "A short job has a small YTD."
+},
+{
+"id": "5-6-t5",
+"q": "Opening $2,300, credits $5,530, debits $4,980. What should the closing balance be?",
+"n": 2850.0,
+"u": "$",
+"calc": "2300+5530-4980",
+"hint": "Plus in, minus out.",
+"why": "$2,300 + $5,530 − $4,980 = $2,850."
+},
+{
+"id": "5-6-t6",
+"q": "The closing balance printed is $3,850. What does that mean?",
+"o": [
+"The statement does not add up by $1,000",
+"It is correct",
+"The bank added interest",
+"The client saved more"
+],
+"hint": "Compare with your sum.",
+"why": "It should be $2,850."
+},
+{
+"id": "5-6-t7",
+"q": "How would you grade ‘ID shows the old address, all else shows the new one’?",
+"o": [
+"Minor: note it and ask for an update",
+"Major: decline",
+"Fraud",
+"Not worth a note"
+],
+"hint": "Does it change the decision?",
+"why": "It is small, but still worth a note."
+},
+{
+"id": "5-6-t8",
+"q": "What is the best format for listing mismatches?",
+"o": [
+"A says, B says, seriousness, next step",
+"A long story",
+"Only the serious ones, from memory",
+"A list of feelings"
+],
+"hint": "Clear and quick to act on.",
+"why": "It shows the facts and the action."
+}
+]
+},
+{
+"id": "5-7",
+"title": "A whole document check",
+"topic": "checks",
+"mins": 90,
+"goal": "Check a full set of documents and grade every finding.",
+"lesson": [
+{
+"h": "Your checklist",
+"p": [
+"**Identity:** names, photo, dates. **Income:** payslip, letter, bank. **Spending:** real against declared. **Debts:** statements, credit report, form. **Deposit:** history, source, enough."
+]
+},
+{
+"h": "Grade, then decide",
+"p": [
+"List each finding as minor or major. One major item means **more information needed**. Several minor ones usually mean the file is strong, with small fixes."
+]
+},
+{
+"h": "Be brave in your verdict",
+"p": [
+"If a file is strong, say so clearly. Hedging on a good file wastes time, just as staying silent on a bad one causes harm."
+]
+}
+],
+"example": {
+"h": "A finding list",
+"p": [
+"‘**1.** Licence shows old address. Minor. Client to update. **2.** Zippay $40 a fortnight, not declared. Major until confirmed. Statement requested. **3.** All pay credits match payslips. No action.",
+"**Verdict:** strong file. One debt to confirm before submission.’"
+],
+"check": "Include at least one line about what **does** match. It shows you checked."
+},
+"glossary": [
+[
+"Finding",
+"Something you noticed while checking."
+],
+[
+"Outstanding item",
+"Something you are still waiting for."
+]
+],
+"practice": [
+{
+"id": "5-7-p1",
+"q": "How many ID points does Grace have in this app? (Passport 70, licence 40)",
+"n": 110.0,
+"u": "#",
+"calc": "70+40",
+"hint": "Add both.",
+"why": "70 + 40 = 110 points."
+},
+{
+"id": "5-7-p2",
+"q": "What should her net pay be? (Gross minus tax on the payslip)",
+"n": 2735.54,
+"u": "$",
+"calc": "3461.54-726",
+"hint": "Re-add the payslip.",
+"why": "$3,461.54 − $726 = $2,735.54. It matches the payslip and the bank."
+},
+{
+"id": "5-7-p3",
+"q": "How much did her savings grow from 1 October to 31 December?",
+"n": 7200.0,
+"u": "$",
+"calc": "58200-51000",
+"hint": "Closing minus opening.",
+"why": "$58,200 − $51,000 = $7,200."
+},
+{
+"id": "5-7-p4",
+"q": "Which finding is major?",
+"o": [
+"The $95 to Quickleaf, not declared",
+"The old address on the licence",
+"Being paid fortnightly",
+"Her middle name"
+],
+"hint": "Which one affects the numbers?",
+"why": "It looks like an undeclared debt."
+}
+],
+"whys": [
+{
+"id": "5-7-w1",
+"q": "Write your verdict on Grace’s file.",
+"model": "This is a strong file. Her pay, payslip and bank credits match, her savings grew steadily by $7,200, and her credit report is clean. The Quickleaf payment must be explained and added before submission, and the old licence address noted.",
+"checks": [
+"Gives a clear verdict",
+"Uses two facts that match",
+"Names the one item to fix"
+]
+},
+{
+"id": "5-7-w2",
+"q": "How would you ask Grace about Quickleaf?",
+"model": "Hi Grace, I can see $95 to Quickleaf on 11 December, and it is not on your form. Could you tell me what it is, and send a statement if it is an account? Then I can include it properly.",
+"checks": [
+"Amount, name and date",
+"No blame",
+"Asks for a document"
+]
+}
+],
+"cheat": [
+"Identity, income, spending, debts, deposit.",
+"Minor or major, then a verdict.",
+"Say what matches, as well as what does not.",
+"Strong file? Say so."
+],
+"links": [
+[
+"OAIC: credit reporting",
+"https://www.oaic.gov.au/privacy/credit-reporting/"
+]
+],
+"test": [
+{
+"id": "5-7-t1",
+"q": "One major item is open. What is the verdict?",
+"o": [
+"More information needed",
+"Ready",
+"Declined",
+"Strong, submit today"
+],
+"hint": "Major means stop.",
+"why": "Get the answer first."
+},
+{
+"id": "5-7-t2",
+"q": "Three minor items, all noted. Everything else matches. Verdict?",
+"o": [
+"Strong file, small fixes",
+"Decline",
+"Escalate for fraud",
+"Cannot decide"
+],
+"hint": "Be clear.",
+"why": "Minor points do not weaken a good file."
+},
+{
+"id": "5-7-t3",
+"q": "Gross $2,884.62, tax $498. Net?",
+"n": 2386.62,
+"u": "$",
+"calc": "2884.62-498",
+"hint": "Subtract.",
+"why": "$2,884.62 − $498 = $2,386.62."
+},
+{
+"id": "5-7-t4",
+"q": "What makes a finding useful to a colleague?",
+"o": [
+"It has the document, date, amount and next step",
+"It is long",
+"It is a question mark",
+"It has your opinion"
+],
+"hint": "Can they act on it?",
+"why": "They need facts and an action."
+},
+{
+"id": "5-7-t5",
+"q": "Savings rose from $22,400 to $31,040 over 8 months. Average a month?",
+"n": 1080.0,
+"u": "$",
+"calc": "(31040-22400)/8",
+"hint": "Growth ÷ 8.",
+"why": "$8,640 ÷ 8 = $1,080."
+},
+{
+"id": "5-7-t6",
+"q": "Which check covers ‘deposit’?",
+"o": [
+"History, source and amount",
+"Name, photo and date",
+"Tax and super",
+"Roof and walls"
+],
+"hint": "Where did it come from?",
+"why": "Show how long it was held, its source and that it is enough."
+},
+{
+"id": "5-7-t7",
+"q": "Why note items that match?",
+"o": [
+"It proves you checked them",
+"It makes the note longer",
+"It hides problems",
+"The client likes it"
+],
+"hint": "Evidence of work.",
+"why": "Anyone reading later can see what was tested."
+},
+{
+"id": "5-7-t8",
+"q": "You are unsure if an item is minor or major. What do you do?",
+"o": [
+"Treat it as major until you know",
+"Ignore it",
+"Call it minor",
+"Ask the client to decide"
+],
+"hint": "Safer choice.",
+"why": "Ask first, then downgrade it if the answer is fine."
+}
+],
+"file": "F9"
+}
+],
+"exam": {
+"id": "5-exam",
+"title": "Documents exam",
+"minutes": 50,
+"file": "F10",
+"questions": [
+{
+"id": "5-x1",
+"topic": "id",
+"q": "Passport 70, Medicare 25, bank card 25. Points?",
+"n": 120.0,
+"u": "#",
+"calc": "120",
+"hint": "Add.",
+"why": "70 + 25 + 25 = 120 points."
+},
+{
+"id": "5-x2",
+"topic": "id",
+"q": "You suspect a fake licence. What do you do?",
+"o": [
+"Stop and tell your licensee",
+"Confront the client",
+"Carry on",
+"Post it online"
+],
+"hint": "Do not tip off.",
+"why": "Escalate through your own process."
+},
+{
+"id": "5-x3",
+"topic": "statements",
+"q": "Opening $19,600, in $7,200, out $3,050. Closing?",
+"n": 23750.0,
+"u": "$",
+"calc": "19600+7200-3050",
+"hint": "Plus in, minus out.",
+"why": "$19,600 + $7,200 − $3,050 = $23,750."
+},
+{
+"id": "5-x4",
+"topic": "statements",
+"q": "Nine bets in three weeks, $560 in total. How do you describe it?",
+"o": [
+"A pattern: 9 bets, $560, 3 weeks",
+"A bit of fun",
+"One-off",
+"Not relevant"
+],
+"hint": "Count, total, time.",
+"why": "Numbers show a pattern."
+},
+{
+"id": "5-x5",
+"topic": "creditfile",
+"q": "How long does an enquiry stay on a credit report?",
+"o": [
+"5 years",
+"1 year",
+"2 years",
+"7 years"
+],
+"hint": "Same as a default.",
+"why": "Enquiries stay for 5 years."
+},
+{
+"id": "5-x6",
+"topic": "creditfile",
+"q": "Which note is complete?",
+"o": [
+"‘$290 default, paid, 2023, clean since, so a one-off.’",
+"‘Default found.’",
+"‘Low score.’",
+"‘Client is careless.’"
+],
+"hint": "Look for ‘so’.",
+"why": "It has facts and a conclusion."
+},
+{
+"id": "5-x7",
+"topic": "savings",
+"q": "Price $530,000, costs $19,900, loan $477,000. Funds needed?",
+"n": 72900.0,
+"u": "$",
+"calc": "530000+19900-477000",
+"hint": "Price + costs − loan.",
+"why": "$549,900 − $477,000 = $72,900."
+},
+{
+"id": "5-x8",
+"topic": "savings",
+"q": "The deposit came from a personal loan. What changes?",
+"o": [
+"A new debt, a higher DTI and less the client can afford",
+"Nothing",
+"The LVR falls",
+"The client has genuine savings"
+],
+"hint": "Whose money is it?",
+"why": "It is borrowed, so it adds a repayment."
+},
+{
+"id": "5-x9",
+"topic": "checks",
+"q": "Gross $3,500, tax $700, net printed as $2,950. What do you notice?",
+"o": [
+"It should be $2,800, so the payslip does not add up",
+"It is fine",
+"Super is missing",
+"It is a bonus"
+],
+"hint": "Re-add it.",
+"why": "$3,500 − $700 = $2,800."
+},
+{
+"id": "5-x10",
+"topic": "id",
+"file": 1,
+"q": "How many ID points does Viktor have?",
+"n": 90.0,
+"u": "#",
+"calc": "40+25+25",
+"hint": "Licence 40, Medicare 25, bank card 25.",
+"why": "40 + 25 + 25 = 90 points. He needs more ID."
+},
+{
+"id": "5-x11",
+"topic": "checks",
+"file": 1,
+"q": "What should Viktor’s net pay be, from his gross and tax?",
+"n": 2872.85,
+"u": "$",
+"calc": "3653.85-781",
+"hint": "Subtract.",
+"why": "$3,653.85 − $781 = $2,872.85."
+},
+{
+"id": "5-x12",
+"topic": "checks",
+"file": 1,
+"q": "What net pay do the bank credits show?",
+"n": 2472.85,
+"u": "$",
+"calc": "2472.85",
+"hint": "Look for the salary lines.",
+"why": "The bank shows $2,472.85 each time, which is $400 less than the payslip."
+},
+{
+"id": "5-x13",
+"topic": "checks",
+"file": 1,
+"q": "What is the best first question about that $400?",
+"o": [
+"Does part of your pay go to another account?",
+"Why did you alter the payslip?",
+"Can you earn more?",
+"Is your employer honest?"
+],
+"hint": "Simple reason first.",
+"why": "A regular, round difference often means split pay. Ask for the other account."
+},
+{
+"id": "5-x14",
+"topic": "statements",
+"file": 1,
+"q": "What did Viktor spend on gambling in December?",
+"n": 500.0,
+"u": "$",
+"calc": "60+150+90+200",
+"hint": "Four lines to LUCKYREEF.",
+"why": "$60 + $150 + $90 + $200 = $500."
+},
+{
+"id": "5-x15",
+"topic": "creditfile",
+"file": 1,
+"q": "What does his repayment history show?",
+"o": [
+"Two recent late months, now up to date",
+"Clean for 2 years",
+"A default",
+"A bankruptcy"
+],
+"hint": "Read the codes.",
+"why": "The codes show a 1 in September and October, then 0."
+},
+{
+"id": "5-x16",
+"topic": "savings",
+"file": 1,
+"q": "How much of Viktor’s $41,000 was there, or saved, before the large December deposit?",
+"n": 23000.0,
+"u": "$",
+"calc": "41000-18000",
+"hint": "Take off the large deposit.",
+"why": "$41,000 − $18,000 = $23,000."
+},
+{
+"id": "5-x17",
+"topic": "savings",
+"file": 1,
+"q": "What do you need for the $18,000?",
+"o": [
+"Its source: a gift letter with proof, or a loan contract",
+"Nothing",
+"A new payslip",
+"A valuation"
+],
+"hint": "Gift or debt?",
+"why": "You must know whether it has to be repaid."
+},
+{
+"id": "5-x18",
+"topic": "checks",
+"file": 1,
+"q": "Your verdict?",
+"o": [
+"More information needed, with several major items",
+"Strong file",
+"Ready with minor fixes",
+"Approved"
+],
+"hint": "Count the major items.",
+"why": "ID, pay gap, gambling pattern and the $18,000 are all open."
+}
+]
+},
+"files": {
+"F9": {
+"title": "File 9: Grace Okoro",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Applicant: Grace Okoro, 29, single"
+],
+"rows": [
+[
+"Job",
+"Physiotherapist, permanent, $90,000 a year, 4 years"
+],
+[
+"Savings",
+"$58,200"
+],
+[
+"Debts",
+"None"
+],
+[
+"Address",
+"14 Banksia Street"
+]
+]
+},
+{
+"name": "ID",
+"head": "ID record",
+"meta": [
+"Sighted 5 January 2027"
+],
+"rows": [
+[
+"Passport",
+"Current, Grace Adaeze Okoro"
+],
+[
+"Driver licence",
+"Current, address 3/88 Hill Road (previous address)"
+]
+]
+},
+{
+"name": "Payslip",
+"head": "Motion Physio Pty Ltd (fictional)",
+"meta": [
+"Pay date 23 December 2026, fortnightly"
+],
+"table": {
+"cols": [
+"Item",
+"This pay"
+],
+"rows": [
+[
+"Base salary",
+"3,461.54"
+],
+[
+"Tax withheld",
+"−726.00"
+],
+[
+"Net pay",
+"2,735.54"
+]
+]
+}
+},
+{
+"name": "Everyday account",
+"head": "Example Bank (fictional): everyday",
+"meta": [
+"Grace Okoro, 14 Banksia Street",
+"December 2026"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"01 Dec",
+"Opening balance",
+"",
+"",
+"1,890.20"
+],
+[
+"03 Dec",
+"RENT",
+"920.00",
+"",
+"970.20"
+],
+[
+"09 Dec",
+"SALARY MOTION PHYSIO",
+"",
+"2,735.54",
+"3,705.74"
+],
+[
+"10 Dec",
+"TRANSFER TO SAVINGS",
+"1,200.00",
+"",
+"2,505.74"
+],
+[
+"11 Dec",
+"QUICKLEAF",
+"95.00",
+"",
+"2,410.74"
+],
+[
+"15 Dec",
+"GROCER",
+"142.60",
+"",
+"2,268.14"
+],
+[
+"17 Dec",
+"RENT",
+"920.00",
+"",
+"1,348.14"
+],
+[
+"23 Dec",
+"SALARY MOTION PHYSIO",
+"",
+"2,735.54",
+"4,083.68"
+],
+[
+"24 Dec",
+"TRANSFER TO SAVINGS",
+"1,200.00",
+"",
+"2,883.68"
+]
+]
+}
+},
+{
+"name": "Savings account",
+"head": "Example Bank (fictional): savings",
+"meta": [
+"Grace Okoro",
+"October to December 2026"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"01 Oct",
+"Opening balance",
+"",
+"",
+"51,000.00"
+],
+[
+"14 Oct",
+"FROM EVERYDAY",
+"",
+"1,200.00",
+"52,200.00"
+],
+[
+"28 Oct",
+"FROM EVERYDAY",
+"",
+"1,200.00",
+"53,400.00"
+],
+[
+"11 Nov",
+"FROM EVERYDAY",
+"",
+"1,200.00",
+"54,600.00"
+],
+[
+"25 Nov",
+"FROM EVERYDAY",
+"",
+"1,200.00",
+"55,800.00"
+],
+[
+"10 Dec",
+"FROM EVERYDAY",
+"",
+"1,200.00",
+"57,000.00"
+],
+[
+"24 Dec",
+"FROM EVERYDAY",
+"",
+"1,200.00",
+"58,200.00"
+]
+]
+}
+},
+{
+"name": "Credit report",
+"head": "Credit report summary",
+"meta": [
+"4 January 2027"
+],
+"rows": [
+[
+"Repayment history",
+"24 months of 0"
+],
+[
+"Enquiries",
+"1 in 2024"
+],
+[
+"Defaults",
+"None"
+]
+]
+}
+]
+},
+"F10": {
+"title": "File 10: Viktor Maric",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Applicant: Viktor Maric, 37, single"
+],
+"rows": [
+[
+"Job",
+"Electrician, permanent, $95,000 a year, 3 years"
+],
+[
+"Savings",
+"$41,000, own savings"
+],
+[
+"Debts",
+"Credit card, limit $6,000"
+]
+]
+},
+{
+"name": "ID",
+"head": "ID record",
+"meta": [
+"Sighted 6 January 2027"
+],
+"rows": [
+[
+"Driver licence",
+"Current"
+],
+[
+"Medicare card",
+"Current"
+],
+[
+"Bank card",
+"Current"
+]
+]
+},
+{
+"name": "Payslip",
+"head": "Sparkline Electrical Pty Ltd (fictional)",
+"meta": [
+"Pay date 24 December 2026, fortnightly"
+],
+"table": {
+"cols": [
+"Item",
+"This pay"
+],
+"rows": [
+[
+"Base salary",
+"3,653.85"
+],
+[
+"Tax withheld",
+"−781.00"
+],
+[
+"Net pay",
+"2,872.85"
+]
+]
+}
+},
+{
+"name": "Everyday account",
+"head": "Example Bank (fictional): everyday",
+"meta": [
+"Viktor Maric",
+"December 2026"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"01 Dec",
+"Opening balance",
+"",
+"",
+"640.75"
+],
+[
+"05 Dec",
+"LUCKYREEF",
+"60.00",
+"",
+"580.75"
+],
+[
+"10 Dec",
+"SALARY SPARKLINE",
+"",
+"2,472.85",
+"3,053.60"
+],
+[
+"11 Dec",
+"RENT",
+"1,040.00",
+"",
+"2,013.60"
+],
+[
+"12 Dec",
+"LUCKYREEF",
+"150.00",
+"",
+"1,863.60"
+],
+[
+"14 Dec",
+"CARD PAYMENT",
+"300.00",
+"",
+"1,563.60"
+],
+[
+"19 Dec",
+"LUCKYREEF",
+"90.00",
+"",
+"1,473.60"
+],
+[
+"21 Dec",
+"GROCER",
+"168.40",
+"",
+"1,305.20"
+],
+[
+"24 Dec",
+"SALARY SPARKLINE",
+"",
+"2,472.85",
+"3,778.05"
+],
+[
+"26 Dec",
+"LUCKYREEF",
+"200.00",
+"",
+"3,578.05"
+]
+]
+}
+},
+{
+"name": "Savings account",
+"head": "Example Bank (fictional): savings",
+"meta": [
+"Viktor Maric",
+"October to December 2026"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"01 Oct",
+"Opening balance",
+"",
+"",
+"22,400.00"
+],
+[
+"30 Oct",
+"FROM EVERYDAY",
+"",
+"300.00",
+"22,700.00"
+],
+[
+"30 Nov",
+"FROM EVERYDAY",
+"",
+"300.00",
+"23,000.00"
+],
+[
+"18 Dec",
+"CASH/CHEQUE DEPOSIT",
+"",
+"18,000.00",
+"41,000.00"
+]
+]
+}
+},
+{
+"name": "Credit report",
+"head": "Credit report summary",
+"meta": [
+"5 January 2027"
+],
+"rows": [
+[
+"Credit card",
+"Limit $6,000"
+],
+[
+"Repayment history, last 6 months",
+"Jul 0, Aug 0, Sep 1, Oct 1, Nov 0, Dec 0"
+],
+[
+"Enquiries",
+"3 in the last 4 months"
+],
+[
+"Defaults",
+"None"
+]
+]
+}
+]
+}
+}
+}

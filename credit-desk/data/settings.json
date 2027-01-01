@@ -1,0 +1,307 @@
+{
+ "version": "2.0",
+ "passMark": 80,
+ "hintCost": 0.25,
+ "dailyCount": 5,
+ "revisionCount": 8,
+ "studyDaysPerWeek": 6,
+ "freezesPerWeek": 1,
+ "topics": {
+  "basics": "Home loan basics",
+  "lvr": "Deposit and LVR",
+  "people": "Who is involved",
+  "process": "Loan journey",
+  "fivecs": "Five Cs and mitigants",
+  "lmi": "LMI",
+  "file": "Reading a file",
+  "payg": "Payslips and YTD",
+  "jobtype": "Job types",
+  "variable": "Overtime and bonuses",
+  "rent": "Rental income",
+  "other": "Other income",
+  "living": "Living expenses",
+  "debts": "Cards, loans and HELP",
+  "refi": "Refinancing",
+  "hidden": "Hidden debts",
+  "service": "Servicing",
+  "dti": "Debt to income",
+  "fix": "Fixing a shortfall",
+  "id": "ID checks",
+  "statements": "Bank statements",
+  "creditfile": "Credit reports",
+  "savings": "Deposit sources",
+  "checks": "Comparing documents",
+  "valuation": "Valuations",
+  "property": "Property and location",
+  "construction": "Construction",
+  "guarantee": "Guarantors",
+  "nccp": "Responsible lending",
+  "bid": "Best interests",
+  "rno": "Goals and fact find",
+  "papers": "Credit Guide and assessment",
+  "records": "Records and audits",
+  "structure": "Companies and trusts",
+  "pandl": "Profit and add-backs",
+  "altdoc": "BAS and alt doc",
+  "nearprime": "Near prime",
+  "investor": "Investors",
+  "bridging": "Bridging",
+  "smsf": "SMSF",
+  "firsthome": "First home schemes",
+  "deal": "Structure and lender",
+  "note": "Submission notes",
+  "fraud": "Fraud",
+  "settle": "Settlement",
+  "mock": "Verdicts on mock files"
+ },
+ "stages": [
+  {
+   "id": 1,
+   "title": "Foundations",
+   "sessions": 7,
+   "part": "Land",
+   "weight": 5,
+   "file": "data/stage-01.json",
+   "reward": "Momo night with your favourite people"
+  },
+  {
+   "id": 2,
+   "title": "Income",
+   "sessions": 7,
+   "part": "Foundation",
+   "weight": 8,
+   "reward": "A new pair of shoes",
+   "file": "data/stage-02.json"
+  },
+  {
+   "id": 3,
+   "title": "Expenses and debts",
+   "sessions": 7,
+   "part": "Pillars",
+   "weight": 7,
+   "reward": "Cricket and sekuwa with friends",
+   "file": "data/stage-03.json"
+  },
+  {
+   "id": 4,
+   "title": "Serviceability",
+   "sessions": 7,
+   "part": "Walls",
+   "weight": 10,
+   "reward": "A sunrise day trip to a hill viewpoint",
+   "file": "data/stage-04.json"
+  },
+  {
+   "id": 5,
+   "title": "Documents",
+   "sessions": 7,
+   "part": "Doors and windows",
+   "weight": 9,
+   "reward": "A gift for your parents",
+   "file": "data/stage-05.json"
+  },
+  {
+   "id": 6,
+   "title": "Security",
+   "sessions": 7,
+   "part": "Roof",
+   "weight": 7,
+   "reward": "A jungle safari weekend in Bardiya",
+   "file": "data/stage-06.json"
+  },
+  {
+   "id": 7,
+   "title": "Compliance",
+   "sessions": 6,
+   "part": "Wiring and water",
+   "weight": 7,
+   "reward": "A full day off with your phone on silent",
+   "file": "data/stage-07.json"
+  },
+  {
+   "id": 8,
+   "title": "Business income",
+   "sessions": 7,
+   "part": "Kitchen",
+   "weight": 9,
+   "reward": "Dinner out for the whole family",
+   "file": "data/stage-08.json"
+  },
+  {
+   "id": 9,
+   "title": "Specialist deals",
+   "sessions": 7,
+   "part": "Upper floor",
+   "weight": 7,
+   "reward": "The gadget you have been putting off",
+   "file": "data/stage-09.json"
+  },
+  {
+   "id": 10,
+   "title": "Deal craft",
+   "sessions": 6,
+   "part": "Paint and garden",
+   "weight": 6,
+   "reward": "A tailored suit or outfit for your next role",
+   "file": "data/stage-10.json"
+  },
+  {
+   "id": 11,
+   "title": "Mock files",
+   "sessions": 21,
+   "part": "Housewarming",
+   "weight": 25,
+   "reward": "A family trip to Pokhara",
+   "file": "data/stage-11.json"
+  }
+ ],
+ "titles": [
+  "Newcomer",
+  "Trainee",
+  "Income Reader",
+  "Debt Spotter",
+  "Servicing Analyst",
+  "Document Checker",
+  "Security Analyst",
+  "Compliance Ready",
+  "Business Income Analyst",
+  "Specialist Analyst",
+  "Deal Writer",
+  "Credit Analyst"
+ ],
+ "training": {
+  "cardPct": 3.8,
+  "buffer": 3,
+  "lmiCap": 95,
+  "cardNote": "Training rule: 3.8% of the card limit each month. Lenders differ, and many use a figure around 3% to 4%.",
+  "bufferNote": "APRA’s buffer for banks is 3 percentage points, confirmed on 25 November 2026. Non-bank lenders can set their own.",
+  "dtiNote": "APRA limits how much of a bank’s new lending can be at 6 times income or more. It is a limit on the bank, not a ban on the client."
+ },
+ "tax": {
+  "year": "2026–27",
+  "brackets": [
+   [
+    18200,
+    0
+   ],
+   [
+    45000,
+    0.15
+   ],
+   [
+    135000,
+    0.3
+   ],
+   [
+    190000,
+    0.37
+   ],
+   [
+    null,
+    0.45
+   ]
+  ],
+  "medicare": 0.02
+ },
+ "lenders": {
+  "note": "These three lenders are invented for training. Real policies differ and change often, so always check the lender’s current guide.",
+  "cols": [
+   "Rule",
+   "Kurrajong Bank",
+   "Harbourline Mutual",
+   "Saltbush Specialist"
+  ],
+  "rows": [
+   [
+    "Type",
+    "Bank, prime",
+    "Mutual bank, prime",
+    "Non-bank, specialist"
+   ],
+   [
+    "Maximum LVR",
+    "95% including LMI",
+    "90% including LMI",
+    "80%, no LMI, 1% risk fee"
+   ],
+   [
+    "Genuine savings",
+    "5% over 3 months",
+    "5% over 3 months, or 12 months of rent paid on time",
+    "Not required, source must be proved"
+   ],
+   [
+    "Probation",
+    "Case by case: ask the BDM",
+    "Yes, with 2 years in the same industry",
+    "Yes, with 12 months in the same industry"
+   ],
+   [
+    "Casual work",
+    "12 months, use the average",
+    "6 months, use the average",
+    "6 months, use the average"
+   ],
+   [
+    "Overtime, bonus, commission",
+    "80%",
+    "80%, or 100% of overtime for health and emergency workers",
+    "80%"
+   ],
+   [
+    "Rent",
+    "80%",
+    "75%",
+    "80%"
+   ],
+   [
+    "Self-employed",
+    "2 years of returns",
+    "2 years of returns",
+    "Returns, or alt doc from 12 months of ABN and GST"
+   ],
+   [
+    "Smallest unit (inside)",
+    "50 m²",
+    "40 m²",
+    "40 m²"
+   ],
+   [
+    "Credit history",
+    "One paid default up to $1,000, over 12 months old",
+    "No defaults",
+    "Paid defaults to 80% LVR. Unpaid up to $2,000, or discharged bankrupt 2 years, to 70%"
+   ],
+   [
+    "Test rate",
+    "Actual + 3 points",
+    "Actual + 3 points",
+    "Actual + 2 points"
+   ],
+   [
+    "DTI",
+    "Closer review at 6 or more",
+    "Maximum 6.5",
+    "No set limit, reviewed case by case"
+   ],
+   [
+    "Guarantors",
+    "Limited guarantees",
+    "Not offered",
+    "Not offered"
+   ],
+   [
+    "Bridging",
+    "Peak 80%, 12 months, 90% of valuation counted",
+    "Not offered",
+    "Not offered"
+   ],
+   [
+    "SMSF",
+    "Not offered",
+    "Not offered",
+    "Business property only, to 65%"
+   ]
+  ]
+ }
+}

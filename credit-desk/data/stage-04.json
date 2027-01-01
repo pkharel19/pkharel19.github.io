@@ -1,0 +1,2009 @@
+{
+"id": 4,
+"title": "Serviceability",
+"intro": "Can they afford it? Run the numbers, explain the result and fix a shortfall honestly.",
+"chapters": [
+{
+"id": "4-1",
+"title": "What serviceability means",
+"topic": "service",
+"mins": 75,
+"goal": "Work out what is left after every cost, and say if it passes.",
+"lesson": [
+{
+"h": "One simple question",
+"p": [
+"**Serviceability** asks: after tax, living costs, debts and the new home loan, is there money left?",
+"**Net income − living expenses − debts − new loan repayment = what is left.**",
+"A positive result is a **surplus**. A negative one is a **shortfall**."
+]
+},
+{
+"h": "Net, not gross",
+"p": [
+"The client cannot spend tax. So lenders take **gross** income, shade it, take off tax and Medicare, and then use the **net** figure. Each lender has its own calculator, and each gives a slightly different answer."
+]
+},
+{
+"h": "Everything monthly",
+"p": [
+"Mixing yearly and monthly figures is the biggest cause of wrong answers. Write ‘/month’ beside every number before you start."
+]
+},
+{
+"h": "Same client, different lender",
+"p": [
+"Lenders differ on shading, living costs, card percentages and rates. A client who fails at one may pass at another. That is a real reason to compare. Changing true figures is not."
+]
+}
+],
+"example": {
+"h": "Rosa’s monthly budget",
+"p": [
+"Gross **$96,000**, net **$6,230** a month. Living **$2,300**. Card **$152**. Car **$380**. New loan, tested: **$3,290.70**.",
+"Going out: $2,300 + $152 + $380 + $3,290.70 = **$6,122.70**.",
+"Left over: $6,230 − $6,122.70 = **$107.30**. A small **surplus**. It passes, but only just."
+],
+"check": "Finish with a sentence: ‘There is a surplus of $107.30 a month, so it passes, but it is thin.’"
+},
+"glossary": [
+[
+"Surplus",
+"Money left after all costs. A pass."
+],
+[
+"Shortfall",
+"Not enough money to cover all costs. A fail."
+],
+[
+"Net income",
+"Income after tax and Medicare."
+],
+[
+"Servicing calculator",
+"A lender’s tool that tests if a loan is affordable."
+],
+[
+"Borrowing power",
+"The most a lender would lend to this client."
+]
+],
+"practice": [
+{
+"id": "4-1-p1",
+"q": "Net income $7,000, total going out $6,420. Surplus?",
+"n": 580.0,
+"u": "$",
+"calc": "7000-6420",
+"hint": "In minus out.",
+"why": "$7,000 − $6,420 = $580."
+},
+{
+"id": "4-1-p2",
+"q": "Net $5,800. Living $2,400, debts $540, new loan $3,050. Result? (Use a minus sign for a shortfall)",
+"n": -190.0,
+"u": "$",
+"calc": "5800-2400-540-3050",
+"hint": "Take away all three.",
+"why": "$5,800 − $5,990 = −$190, a shortfall.",
+"traps": [
+{
+"v": 190.0,
+"m": "Check the sign. More goes out than comes in."
+}
+]
+},
+{
+"id": "4-1-p3",
+"q": "The client closes a card that cost $228 a month. What is the new result?",
+"n": 38.0,
+"u": "$",
+"calc": "5800-5990+228",
+"hint": "Add the freed amount to −$190.",
+"why": "−$190 + $228 = $38, a surplus."
+},
+{
+"id": "4-1-p4",
+"q": "Lender A shows −$120, Lender B shows +$85. All figures are true. Best next step?",
+"o": [
+"Consider Lender B, if the rest of its policy and cost suits the client",
+"Lower the client’s expenses on paper",
+"Tell the client nobody will lend",
+"Use A anyway"
+],
+"hint": "Honest lender choice.",
+"why": "Policies differ. B may fit, but check the whole picture, not only the calculator."
+}
+],
+"whys": [
+{
+"id": "4-1-w1",
+"q": "Why do lenders use net income and not gross?",
+"model": "Because tax comes out before the client can spend anything. If a lender used gross pay, it would count money the client never receives, so the loan would look more affordable than it is.",
+"checks": [
+"Says tax comes out first",
+"Says what gross would do wrong",
+"Ends with the false picture"
+]
+},
+{
+"id": "4-1-w2",
+"q": "Two lenders give different answers for the same true figures. Why?",
+"model": "Because each lender sets its own rules on shading, living costs, card percentages and rates, the same client can have a different result. So a broker compares lenders, without changing any of the client’s facts.",
+"checks": [
+"Says lenders set their own rules",
+"Gives one example rule",
+"Says the facts stay the same"
+]
+}
+],
+"cheat": [
+"Net income − living − debts − new loan = left over.",
+"Plus = surplus = pass. Minus = shortfall = fail.",
+"Write ‘/month’ next to every figure.",
+"Different lenders, different rules. Same true facts.",
+"End with a sentence, not just a number."
+],
+"links": [
+[
+"Moneysmart mortgage calculator",
+"https://moneysmart.gov.au/home-loans/mortgage-calculator"
+]
+],
+"test": [
+{
+"id": "4-1-t1",
+"q": "Net $8,440. Living $3,300, debts $712, new loan $4,113.38. Result?",
+"n": 314.62,
+"u": "$",
+"calc": "8440-3300-712-4113.38",
+"hint": "In minus out.",
+"why": "$8,440 − $8,125.38 = $314.62."
+},
+{
+"id": "4-1-t2",
+"q": "Net $6,100. Going out $6,380. Result? (Use a minus sign for a shortfall)",
+"n": -280.0,
+"u": "$",
+"calc": "6100-6380",
+"hint": "More out than in.",
+"why": "$6,100 − $6,380 = −$280.",
+"traps": [
+{
+"v": 280.0,
+"m": "The sign matters. This is a shortfall."
+}
+]
+},
+{
+"id": "4-1-t3",
+"q": "What does a result of −$65 mean?",
+"o": [
+"It fails by $65 a month",
+"It passes by $65",
+"The client owes $65",
+"The fee is $65"
+],
+"hint": "Look at the sign.",
+"why": "A minus result is a shortfall."
+},
+{
+"id": "4-1-t4",
+"q": "A file is −$210 a month. The client closes a $6,000 card (3.8%). New result?",
+"n": 18.0,
+"u": "$",
+"calc": "-210+6000*.038",
+"hint": "Add back what is freed.",
+"why": "−$210 + $228 = $18."
+},
+{
+"id": "4-1-t5",
+"q": "Which mix-up is most likely here: net income $6,500, school fees $9,600, result −$7,000?",
+"o": [
+"Yearly fees used as monthly",
+"Tax counted twice",
+"The rate is too low",
+"The card was closed"
+],
+"hint": "$9,600 a month of fees?",
+"why": "$9,600 is a yearly figure. It should be $800."
+},
+{
+"id": "4-1-t6",
+"q": "Order these: shade income (S), take off tax (T), take off costs (C).",
+"o": [
+"S, T, C",
+"C, T, S",
+"T, C, S",
+"C, S, T"
+],
+"hint": "Income first, then tax, then costs.",
+"why": "Shade gross income, work out net, then subtract costs."
+},
+{
+"id": "4-1-t7",
+"q": "Which sentence is best in a file note?",
+"o": [
+"‘Surplus of $107 a month at Kurrajong’s tested rate. Passes, but thin.’",
+"‘Looks fine.’",
+"‘107.’",
+"‘Client can afford it I think.’"
+],
+"hint": "Number, lender, conclusion.",
+"why": "It gives the figure, the basis and the meaning."
+},
+{
+"id": "4-1-t8",
+"q": "Living $2,750, card limit $8,000 at 3.8%, car $415, new loan $3,702.04. Total going out?",
+"n": 7171.04,
+"u": "$",
+"calc": "2750+8000*.038+415+3702.04",
+"hint": "Work out the card first.",
+"why": "$2,750 + $304 + $415 + $3,702.04 = $7,171.04.",
+"traps": [
+{
+"v": 14867.04,
+"m": "You used the card limit as a monthly cost."
+}
+]
+}
+]
+},
+{
+"id": "4-2",
+"title": "Buffer and assessment rate",
+"topic": "service",
+"mins": 75,
+"goal": "Test a loan at the right rate, and explain why.",
+"lesson": [
+{
+"h": "The buffer",
+"p": [
+"Rates can rise, so lenders test the loan at a higher rate than the client will pay. The extra is the **buffer**. Banks must add at least **3 percentage points**. APRA, the bank regulator, confirmed this in November 2026.",
+"**Assessment rate = actual rate + buffer.** At 6.25%, the bank tests at 9.25%."
+]
+},
+{
+"h": "The floor",
+"p": [
+"Many lenders also have a **floor rate**, such as 5.5%. They test at whichever is **higher**: actual plus buffer, or the floor. The floor matters when actual rates are very low."
+]
+},
+{
+"h": "Non-banks",
+"p": [
+"APRA’s rule is for banks. **Non-bank lenders** can choose their own buffer. In this app, Saltbush Specialist uses 2 points, but its actual rate is higher."
+]
+},
+{
+"h": "Explaining it to a client",
+"p": [
+"‘The bank wants to know you would still be okay if rates went up. You will not pay the higher rate today. It is a safety test.’"
+]
+}
+],
+"example": {
+"h": "Two rates, two repayments",
+"p": [
+"Loan **$500,000**, 30 years, actual rate **6.5%**.",
+"Actual repayment: about **$3,160.34** a month.",
+"Tested at 6.5% + 3% = **9.5%**: about **$4,204.27** a month.",
+"The difference, **$1,043.93**, is the client’s safety room."
+],
+"check": "The assessment rate is always the higher one. If your tested repayment is lower than the real one, you used the wrong rate."
+},
+"glossary": [
+[
+"Buffer",
+"Extra percentage points added to the actual rate for the test."
+],
+[
+"Assessment rate",
+"The rate a lender uses to test the loan."
+],
+[
+"Floor rate",
+"The lowest assessment rate a lender will use."
+],
+[
+"APRA",
+"The Australian Prudential Regulation Authority, which sets rules for banks."
+],
+[
+"Non-bank lender",
+"A lender that does not take deposits."
+]
+],
+"practice": [
+{
+"id": "4-2-p1",
+"q": "Actual rate 6.14%, buffer 3%. Assessment rate?",
+"n": 9.14,
+"u": "%",
+"calc": "6.14+3",
+"hint": "Add them.",
+"why": "6.14% + 3% = 9.14%.",
+"traps": [
+{
+"v": 6.32,
+"m": "The buffer is added as points. It is not 3% of the rate."
+}
+]
+},
+{
+"id": "4-2-p2",
+"q": "Actual rate 2.1%, buffer 3%, floor 5.5%. Which rate is used?",
+"n": 5.5,
+"u": "%",
+"calc": "max(5.1,5.5)",
+"hint": "Compare 5.1% with the floor.",
+"why": "Actual plus buffer is 5.1%. The floor is higher, so use 5.5%."
+},
+{
+"id": "4-2-p3",
+"q": "Actual rate 6.9%, buffer 3%, floor 5.5%. Which rate is used?",
+"n": 9.9,
+"u": "%",
+"calc": "max(9.9,5.5)",
+"hint": "The higher one.",
+"why": "6.9% + 3% = 9.9%, above the floor."
+},
+{
+"id": "4-2-p4",
+"q": "A client is shocked by a 9.25% figure on a calculator. What do you say?",
+"o": [
+"‘That is a safety test. You would pay the actual rate.’",
+"‘That is what you will pay.’",
+"‘It is a mistake.’",
+"‘Rates will rise to that next year.’"
+],
+"hint": "Test, not price.",
+"why": "The assessment rate is only for checking affordability."
+}
+],
+"whys": [
+{
+"id": "4-2-w1",
+"q": "Why do banks test a loan at a rate the client will not pay today?",
+"model": "Because rates can rise during a 30-year loan, the client may face bigger repayments later. Testing at a higher rate shows whether they could still cope, so fewer people end up in trouble.",
+"checks": [
+"Says rates can rise",
+"Says what the test shows",
+"Ends with protecting the client"
+]
+},
+{
+"id": "4-2-w2",
+"q": "Why does a floor rate exist as well as a buffer?",
+"model": "Because when actual rates are very low, adding 3 points still gives a low test rate. Low rates usually do not last for 30 years, so the floor keeps the test at a sensible level.",
+"checks": [
+"Mentions very low rates",
+"Says the buffer alone may not be enough",
+"Ends with a sensible test"
+]
+}
+],
+"cheat": [
+"Assessment rate = actual + buffer.",
+"Banks: buffer of at least 3 percentage points.",
+"Floor: use whichever is higher.",
+"Non-banks choose their own buffer.",
+"It is a test, not the client’s repayment."
+],
+"links": [
+[
+"APRA: APG 223 Residential mortgage lending",
+"https://www.apra.gov.au/practice-guides/apg-223"
+]
+],
+"test": [
+{
+"id": "4-2-t1",
+"q": "Actual 5.89%, buffer 3%. Assessment rate?",
+"n": 8.89,
+"u": "%",
+"calc": "5.89+3",
+"hint": "Add.",
+"why": "5.89% + 3% = 8.89%."
+},
+{
+"id": "4-2-t2",
+"q": "A non-bank charges 8.2% with a 2% buffer. Assessment rate?",
+"n": 10.2,
+"u": "%",
+"calc": "8.2+2",
+"hint": "Add its own buffer.",
+"why": "8.2% + 2% = 10.2%."
+},
+{
+"id": "4-2-t3",
+"q": "Bank: 6.2% + 3%. Non-bank: 7.9% + 2%. Which has the higher test rate?",
+"o": [
+"The non-bank, at 9.9%",
+"The bank, at 9.9%",
+"The bank, at 9.2%",
+"They are equal"
+],
+"hint": "Work out both.",
+"why": "Bank 9.2%, non-bank 9.9%. A smaller buffer does not always mean an easier test."
+},
+{
+"id": "4-2-t4",
+"q": "Who sets the 3-point buffer for banks?",
+"o": [
+"APRA",
+"ASIC",
+"The RBA",
+"AFCA"
+],
+"hint": "The bank regulator.",
+"why": "APRA sets it for banks. The RBA sets the cash rate."
+},
+{
+"id": "4-2-t5",
+"q": "Tested repayment $4,204.27, actual repayment $3,160.34. What is the gap?",
+"n": 1043.93,
+"u": "$",
+"calc": "4204.27-3160.34",
+"hint": "Subtract.",
+"why": "$4,204.27 − $3,160.34 = $1,043.93."
+},
+{
+"id": "4-2-t6",
+"q": "A loan is tested at 9.35% with a 3% buffer. What is the actual rate?",
+"n": 6.35,
+"u": "%",
+"calc": "9.35-3",
+"hint": "Take the buffer off.",
+"why": "9.35% − 3% = 6.35%."
+},
+{
+"id": "4-2-t7",
+"q": "When does the floor rate matter most?",
+"o": [
+"When actual rates are very low",
+"When rates are very high",
+"Only for investors",
+"Only in June"
+],
+"hint": "The floor holds the test up.",
+"why": "At high actual rates, actual plus buffer is already above the floor."
+},
+{
+"id": "4-2-t8",
+"q": "The actual rate rises by 0.25%. What happens to borrowing power?",
+"o": [
+"It falls",
+"It rises",
+"It stays the same",
+"It doubles"
+],
+"hint": "The tested repayment goes up.",
+"why": "A higher test rate means a bigger tested repayment, so the client can borrow less."
+}
+]
+},
+{
+"id": "4-3",
+"title": "Surplus and NSR",
+"topic": "service",
+"mins": 70,
+"goal": "Use both the dollar result and the ratio.",
+"lesson": [
+{
+"h": "Two ways to see the same thing",
+"p": [
+"The **surplus** is in dollars. The **NSR** (net service ratio) is a ratio: **net income ÷ total going out**.",
+"An NSR of **1.00** means money in exactly equals money out. Above 1.00 passes. Below 1.00 fails."
+]
+},
+{
+"h": "They must agree",
+"p": [
+"A shortfall always means an NSR below 1.00. A surplus always means above 1.00. If they disagree, you made a slip."
+]
+},
+{
+"h": "Why use both?",
+"p": [
+"A $200 surplus means more to a small budget than a large one. The ratio shows the size of the cushion compared with the budget."
+]
+},
+{
+"h": "Lenders use different names",
+"p": [
+"Some say NSR, others **DSR** or **UMI** (uncommitted monthly income, which is the dollar surplus). Some set the pass mark above 1.00. Read the lender’s guide before you compare."
+]
+}
+],
+"example": {
+"h": "Same surplus, different cushion",
+"p": [
+"Client A: in **$5,200**, out **$5,000**. Surplus $200. NSR = $5,200 ÷ $5,000 = **1.04**.",
+"Client B: in **$15,200**, out **$15,000**. Surplus $200. NSR = **1.01**.",
+"The dollars are equal. A has a 4% cushion, B only about 1%."
+],
+"check": "NSR has no dollar sign. It is usually between 0.7 and 1.6. If you get 10.2, check for a missing or extra cost."
+},
+"glossary": [
+[
+"NSR",
+"Net service ratio: net income divided by total commitments."
+],
+[
+"UMI",
+"Uncommitted monthly income: the dollar surplus."
+],
+[
+"DSR",
+"Debt service ratio. Lenders define it in different ways."
+],
+[
+"Cushion",
+"Spare room before the budget fails."
+]
+],
+"practice": [
+{
+"id": "4-3-p1",
+"q": "Net $7,476.67, going out $7,050. NSR? (2 decimals)",
+"n": 1.06,
+"u": "#",
+"calc": "7476.67/7050",
+"hint": "In ÷ out.",
+"why": "$7,476.67 ÷ $7,050 = 1.06.",
+"traps": [
+{
+"v": 0.94,
+"m": "Upside down. Income goes on top."
+}
+]
+},
+{
+"id": "4-3-p2",
+"q": "Net $6,100, going out $6,400. NSR? (2 decimals)",
+"n": 0.95,
+"u": "#",
+"calc": "6100/6400",
+"hint": "In ÷ out.",
+"why": "$6,100 ÷ $6,400 = 0.95. Below 1.00, so it fails."
+},
+{
+"id": "4-3-p3",
+"q": "A file shows a shortfall of $300 and an NSR of 1.24. What is true?",
+"o": [
+"One of them is wrong",
+"It passes",
+"It fails by 24%",
+"Both are right"
+],
+"hint": "They must agree.",
+"why": "A shortfall needs an NSR below 1.00. Recheck the sums."
+},
+{
+"id": "4-3-p4",
+"q": "NSR is exactly 1.00 and net income is $6,683.33. What is going out?",
+"n": 6683.33,
+"u": "$",
+"calc": "6683.33",
+"hint": "In equals out.",
+"why": "At 1.00 the two are equal: $6,683.33."
+}
+],
+"whys": [
+{
+"id": "4-3-w1",
+"q": "Why look at NSR as well as the dollar surplus?",
+"model": "Because the same surplus means different things on different budgets. $200 is a fair cushion for someone spending $5,000 a month, but tiny for someone spending $15,000. The ratio shows the cushion against the size of the budget, so you can compare files fairly.",
+"checks": [
+"Says the same dollars can mean different things",
+"Gives a comparison",
+"Ends with fair comparison or true cushion"
+]
+},
+{
+"id": "4-3-w2",
+"q": "An NSR of 1.01 is a pass. Why might you still flag it?",
+"model": "Because the cushion is only about 1%, a small rise in costs or a slip in the figures would turn it into a fail. So I would double check the numbers and explain what supports the client, such as savings or a pay rise.",
+"checks": [
+"Says the cushion is small",
+"Says what could break it",
+"Says what you would do"
+]
+}
+],
+"cheat": [
+"NSR = net income ÷ total going out.",
+"Above 1.00 passes. Below 1.00 fails.",
+"Surplus and NSR must agree.",
+"No dollar sign on a ratio.",
+"Thin pass? Say so, and say what supports it."
+],
+"links": [
+[
+"APRA: APG 223 Residential mortgage lending",
+"https://www.apra.gov.au/practice-guides/apg-223"
+]
+],
+"test": [
+{
+"id": "4-3-t1",
+"q": "Net $9,202.50, going out $8,500. NSR? (2 decimals)",
+"n": 1.08,
+"u": "#",
+"calc": "9202.5/8500",
+"hint": "In ÷ out.",
+"why": "$9,202.50 ÷ $8,500 = 1.08."
+},
+{
+"id": "4-3-t2",
+"q": "Net $5,436.67, going out $5,700. NSR? (2 decimals)",
+"n": 0.95,
+"u": "#",
+"calc": "5436.67/5700",
+"hint": "In ÷ out.",
+"why": "$5,436.67 ÷ $5,700 = 0.95, a fail."
+},
+{
+"id": "4-3-t3",
+"q": "Which pair can be true together?",
+"o": [
+"Surplus $150 and NSR 1.02",
+"Surplus $150 and NSR 0.98",
+"Shortfall $150 and NSR 1.02",
+"Shortfall $0 and NSR 2.00"
+],
+"hint": "They must agree.",
+"why": "A surplus needs an NSR above 1.00."
+},
+{
+"id": "4-3-t4",
+"q": "A lender’s pass mark is NSR 1.10. Your client has 1.06. Result?",
+"o": [
+"Fails this lender’s rule",
+"Passes, because it is over 1.00",
+"Passes by 0.06",
+"Cannot be known"
+],
+"hint": "Read the lender’s rule.",
+"why": "Some lenders want more than 1.00."
+},
+{
+"id": "4-3-t5",
+"q": "Going out is $6,000 and NSR is 1.05. What is net income?",
+"n": 6300.0,
+"u": "$",
+"calc": "6000*1.05",
+"hint": "Out × NSR.",
+"why": "$6,000 × 1.05 = $6,300."
+},
+{
+"id": "4-3-t6",
+"q": "What does UMI mean in practice?",
+"o": [
+"The dollars left each month",
+"The interest rate",
+"The LVR",
+"The loan term"
+],
+"hint": "Uncommitted monthly income.",
+"why": "It is the surplus in dollars."
+},
+{
+"id": "4-3-t7",
+"q": "You get an NSR of 8.4. What do you check first?",
+"o": [
+"Whether a commitment or the home loan is missing",
+"The postcode",
+"The client’s age",
+"The valuation"
+],
+"hint": "Too good to be true.",
+"why": "A very high ratio usually means a cost was left out."
+},
+{
+"id": "4-3-t8",
+"q": "Client A: surplus $400, NSR 1.02. Client B: surplus $300, NSR 1.08. Who has the bigger cushion for their budget?",
+"o": [
+"Client B",
+"Client A",
+"Equal",
+"Neither"
+],
+"hint": "Look at the ratio.",
+"why": "B’s ratio is further above 1.00."
+}
+]
+},
+{
+"id": "4-4",
+"title": "Debt to income",
+"topic": "dti",
+"mins": 70,
+"goal": "Work out DTI, and know what a high one really means.",
+"lesson": [
+{
+"h": "The sum",
+"p": [
+"**DTI = total debts ÷ gross yearly income.** It is measured in ‘times’. Debts of $600,000 on income of $120,000 is a DTI of 5."
+]
+},
+{
+"h": "What goes in",
+"p": [
+"Use **balances** for loans, **limits** for cards, and the **new home loan**. Use **gross** income. Banks leave HELP debt out of their DTI reporting."
+]
+},
+{
+"h": "Why 6 matters",
+"p": [
+"Since 1 February 2026, APRA limits how much of a bank’s new lending can be at **6 times or more**: up to **20%**. It is a limit on the **bank**, not a ban on the client. But it means high-DTI loans get extra scrutiny, and some banks say no. Non-banks are not covered."
+]
+},
+{
+"h": "DTI and serviceability answer different questions",
+"p": [
+"Serviceability asks: can they pay each month? DTI asks: is the whole pile of debt too big for this income? A client can pass one and worry you on the other."
+]
+}
+],
+"example": {
+"h": "Working out DTI",
+"p": [
+"Gross **$118,000**. New loan **$610,000**, car **$21,000**, card limit **$9,000**.",
+"Debts: **$640,000**.",
+"DTI: $640,000 ÷ $118,000 = **5.42** times.",
+"Under 6, but not by a lot."
+],
+"check": "Yearly income, total balances. If your DTI is 60, you used monthly income."
+},
+"glossary": [
+[
+"DTI",
+"Debt to income: total debts divided by gross yearly income."
+],
+[
+"High DTI",
+"Usually 6 times income or more."
+],
+[
+"Macroprudential rule",
+"A rule that protects the whole banking system, not one client."
+]
+],
+"practice": [
+{
+"id": "4-4-p1",
+"q": "Debts $540,000, gross income $90,000. DTI?",
+"n": 6.0,
+"u": "#",
+"calc": "540000/90000",
+"hint": "Debts ÷ yearly income.",
+"why": "$540,000 ÷ $90,000 = 6 times."
+},
+{
+"id": "4-4-p2",
+"q": "New loan $480,000, car $14,500, card limits $12,000. Total debts for DTI?",
+"n": 506500.0,
+"u": "$",
+"calc": "480000+14500+12000",
+"hint": "Full limits, not 3.8%.",
+"why": "$480,000 + $14,500 + $12,000 = $506,500.",
+"traps": [
+{
+"v": 494956.0,
+"m": "DTI uses the full card limit, not the monthly 3.8%."
+}
+]
+},
+{
+"id": "4-4-p3",
+"q": "Gross income $104,000. DTI on $506,500 of debts? (2 decimals)",
+"n": 4.87,
+"u": "#",
+"calc": "506500/104000",
+"hint": "÷ yearly income.",
+"why": "$506,500 ÷ $104,000 = 4.87 times."
+},
+{
+"id": "4-4-p4",
+"q": "DTI is 6.4. What does APRA’s limit mean for this client?",
+"o": [
+"The bank may still lend, but it can only do a limited share of these",
+"The loan is illegal",
+"The client must wait a year",
+"The rate doubles"
+],
+"hint": "Limit on the bank, or the client?",
+"why": "It is a portfolio limit on banks. Expect more questions, and some banks may decline."
+}
+],
+"whys": [
+{
+"id": "4-4-w1",
+"q": "A client has a surplus but a DTI of 7. Why is there still a risk?",
+"model": "Because the debt is very large compared with income, a small rise in rates or a drop in pay has a big effect. The client passes today, but has less room to recover, so lenders look more closely.",
+"checks": [
+"Says the debt is large against income",
+"Says what a small change does",
+"Ends with closer checks"
+]
+},
+{
+"id": "4-4-w2",
+"q": "Why do lenders use both serviceability and DTI?",
+"model": "Because they measure different things. Serviceability checks the monthly budget, while DTI checks the total size of debt. One can look fine while the other shows a problem, so using both gives a fuller picture.",
+"checks": [
+"Says what each measures",
+"Says one can hide a problem",
+"Ends with a fuller picture"
+]
+}
+],
+"cheat": [
+"DTI = total debts ÷ gross yearly income.",
+"Loans: balance. Cards: full limit. Add the new loan.",
+"6 times or more = high.",
+"APRA: banks can do up to 20% of new loans at 6 or more.",
+"It limits banks, not clients. Non-banks are outside it."
+],
+"links": [
+[
+"APRA",
+"https://www.apra.gov.au"
+]
+],
+"test": [
+{
+"id": "4-4-t1",
+"q": "New loan $620,000, other debts $34,000, gross income $125,000. DTI? (2 decimals)",
+"n": 5.23,
+"u": "#",
+"calc": "654000/125000",
+"hint": "Add first.",
+"why": "$654,000 ÷ $125,000 = 5.23 times."
+},
+{
+"id": "4-4-t2",
+"q": "Gross income $112,000. What total debt gives a DTI of 6?",
+"n": 672000.0,
+"u": "$",
+"calc": "112000*6",
+"hint": "Income × 6.",
+"why": "$112,000 × 6 = $672,000."
+},
+{
+"id": "4-4-t3",
+"q": "Which income goes into DTI?",
+"o": [
+"Gross yearly",
+"Net monthly",
+"Net yearly",
+"Gross weekly"
+],
+"hint": "Before tax, for a year.",
+"why": "DTI uses gross yearly income."
+},
+{
+"id": "4-4-t4",
+"q": "Which is left out of banks’ DTI reporting?",
+"o": [
+"HELP debt",
+"The new home loan",
+"Car loans",
+"Card limits"
+],
+"hint": "A 2025 change.",
+"why": "HELP was removed from the DTI definition."
+},
+{
+"id": "4-4-t5",
+"q": "Two incomes, $78,000 and $65,000. Debts $858,000. DTI?",
+"n": 6.0,
+"u": "#",
+"calc": "858000/143000",
+"hint": "Add the incomes.",
+"why": "$858,000 ÷ $143,000 = 6 times."
+},
+{
+"id": "4-4-t6",
+"q": "That couple is at 6.0. Which step lowers DTI the most?",
+"o": [
+"Pay off and close a $25,000 car loan",
+"Cut living expenses",
+"Choose a lower rate",
+"Extend the loan term"
+],
+"hint": "Which one shrinks the debt total?",
+"why": "Only debts and income change DTI. Rates, terms and living costs do not."
+},
+{
+"id": "4-4-t7",
+"q": "You get a DTI of 72. What happened?",
+"o": [
+"Monthly income was used",
+"The client has no debts",
+"The card was left out",
+"It is a good result"
+],
+"hint": "72 ÷ 12 = 6.",
+"why": "Use yearly income."
+},
+{
+"id": "4-4-t8",
+"q": "Which lender is outside APRA’s DTI limit?",
+"o": [
+"A non-bank lender",
+"A major bank",
+"A mutual bank",
+"A credit union"
+],
+"hint": "Who does APRA’s rule cover?",
+"why": "The limit applies to banks and other deposit-takers."
+}
+]
+},
+{
+"id": "4-5",
+"title": "A full servicing walk-through",
+"topic": "service",
+"mins": 90,
+"goal": "Run a complete servicing test from gross income to conclusion.",
+"lesson": [
+{
+"h": "The nine steps",
+"p": [
+"**1.** Gross income, shaded. **2.** Net monthly income. **3.** Living expenses. **4.** Cards at 3.8%. **5.** Other repayments, monthly. **6.** New loan at the assessment rate. **7.** Add what goes out. **8.** Surplus and NSR. **9.** DTI, then the conclusion."
+]
+},
+{
+"h": "Write each step down",
+"p": [
+"Do not do it in your head. A written line can be checked. Most slips happen when two steps are mixed."
+]
+},
+{
+"h": "Three sense checks",
+"p": [
+"Is every figure monthly? Is the card figure small? Do surplus and NSR agree? These three catch nearly every error."
+]
+},
+{
+"h": "Use the lender’s own calculator",
+"p": [
+"Your hand sums teach you how it works. The real answer comes from the lender’s calculator. Save a copy on the file."
+]
+}
+],
+"example": {
+"h": "Ines and Mark",
+"p": [
+"**1.** Ines $88,000, Mark $58,000. Gross **$146,000**.",
+"**2.** Net: $5,776.67 + $4,076.67 = **$9,853.34**.",
+"**3.** Living **$3,400**. **4.** Cards $10,000 × 3.8% = **$380**. **5.** Car **$433.33**.",
+"**6.** Loan $600,000 at 6.5% + 3% = 9.5%: **$5,045.13**.",
+"**7.** Out: **$9,258.46**.",
+"**8.** Surplus: $9,853.34 − $9,258.46 = **$594.88**. NSR: **1.06**.",
+"**9.** DTI: ($600,000 + $10,000 + $17,000 car) ÷ $146,000 = **4.29**. **It passes, with a fair cushion.**"
+],
+"check": "Surplus is positive and NSR is above 1.00. They agree, so the sums hold together."
+},
+"glossary": [
+[
+"Assessed repayment",
+"The new loan repayment at the assessment rate."
+],
+[
+"Commitments",
+"All debts and regular payments."
+],
+[
+"Conclusion",
+"What the numbers mean, in one sentence."
+]
+],
+"practice": [
+{
+"id": "4-5-p1",
+"q": "Gross $104,000 single. Net is $6,683.33. Living $2,250, card limit $5,000 at 3.8%, no other debts. What is left for a home loan each month?",
+"n": 4243.33,
+"u": "$",
+"calc": "6683.33-2250-190",
+"hint": "Take off living and card.",
+"why": "$6,683.33 − $2,250 − $190 = $4,243.33."
+},
+{
+"id": "4-5-p2",
+"q": "A $480,000 loan tests at $4,036.10. What is the surplus?",
+"n": 207.23,
+"u": "$",
+"calc": "6683.33-2250-190-4036.10",
+"hint": "Take the repayment off $4,243.33.",
+"why": "$4,243.33 − $4,036.10 = $207.23."
+},
+{
+"id": "4-5-p3",
+"q": "What is the NSR? (2 decimals)",
+"n": 1.03,
+"u": "#",
+"calc": "6683.33/(2250+190+4036.10)",
+"hint": "In ÷ out.",
+"why": "$6,683.33 ÷ $6,476.10 = 1.03."
+},
+{
+"id": "4-5-p4",
+"q": "What is the DTI? (Loan $480,000, card $5,000, income $104,000. 2 decimals)",
+"n": 4.66,
+"u": "#",
+"calc": "485000/104000",
+"hint": "Full card limit.",
+"why": "$485,000 ÷ $104,000 = 4.66 times."
+},
+{
+"id": "4-5-p5",
+"q": "Write the conclusion.",
+"o": [
+"Passes: surplus $207.23, NSR 1.03, DTI 4.66. Cushion is thin.",
+"Fails: NSR is under 1.00",
+"Passes easily",
+"Cannot tell"
+],
+"hint": "Use all three results.",
+"why": "All three are on the right side, but 1.03 is a small cushion."
+}
+],
+"whys": [
+{
+"id": "4-5-w1",
+"q": "Why keep a copy of the lender’s calculator on the file?",
+"model": "Because rates and policies change, the same figures could give a different answer next month. The copy shows what was tested, on which day, so anyone checking the file later can see the recommendation was based on real numbers.",
+"checks": [
+"Says things change",
+"Says what the copy shows",
+"Ends with proof for a later check"
+]
+},
+{
+"id": "4-5-w2",
+"q": "Why write each step down when you could type it straight into a calculator?",
+"model": "Because a slip in one step spreads to every later one. If each line is written, you can see which figure is wrong and fix it, so the final answer can be trusted.",
+"checks": [
+"Says slips spread",
+"Says you can find the error",
+"Ends with trust in the result"
+]
+}
+],
+"cheat": [
+"Income, net, living, cards, debts, new loan, total, result, DTI.",
+"All monthly except DTI.",
+"Card: 3.8% for serviceability, full limit for DTI.",
+"Check: surplus and NSR agree.",
+"Save the lender’s calculator."
+],
+"links": [
+[
+"ATO: tax rates",
+"https://www.ato.gov.au"
+]
+],
+"test": [
+{
+"id": "4-5-t1",
+"q": "Net $7,023.33, living $2,600, cards $12,000 at 3.8%, car $325, new loan $3,702.04. Surplus?",
+"n": -59.71,
+"u": "$",
+"calc": "7023.33-2600-456-325-3702.04",
+"hint": "Four things come off.",
+"why": "$7,023.33 − $7,083.04 = −$59.71, a shortfall.",
+"traps": [
+{
+"v": -11603.71,
+"m": "You used the whole card limit as a monthly cost."
+}
+]
+},
+{
+"id": "4-5-t2",
+"q": "NSR for that file? (2 decimals)",
+"n": 0.99,
+"u": "#",
+"calc": "7023.33/7083.04",
+"hint": "In ÷ out.",
+"why": "$7,023.33 ÷ $7,083.04 = 0.99."
+},
+{
+"id": "4-5-t3",
+"q": "They close a $7,000 card. New result?",
+"n": 206.29,
+"u": "$",
+"calc": "7023.33-7083.04+266",
+"hint": "3.8% of $7,000 comes back.",
+"why": "−$59.71 + $266 = $206.29."
+},
+{
+"id": "4-5-t4",
+"q": "New loan $450,000, card limit now $5,000, car balance $9,800, income $110,000. DTI? (2 decimals)",
+"n": 4.23,
+"u": "#",
+"calc": "464800/110000",
+"hint": "Add the debts.",
+"why": "$464,800 ÷ $110,000 = 4.23 times."
+},
+{
+"id": "4-5-t5",
+"q": "Which figure is used at its full size in DTI and at 3.8% in serviceability?",
+"o": [
+"The card limit",
+"The car loan",
+"The salary",
+"The living expenses"
+],
+"hint": "Two treatments.",
+"why": "Card limits are treated differently in each test."
+},
+{
+"id": "4-5-t6",
+"q": "Gross $135,000, net $8,440. Out: living $3,100, debts $650, new loan $4,372.44. Surplus?",
+"n": 317.56,
+"u": "$",
+"calc": "8440-3100-650-4372.44",
+"hint": "In minus out.",
+"why": "$8,440 − $8,122.44 = $317.56."
+},
+{
+"id": "4-5-t7",
+"q": "You find the surplus is $590, but the NSR is 0.94. First move?",
+"o": [
+"Recheck the sums, because they disagree",
+"Submit it",
+"Use the NSR",
+"Use the surplus"
+],
+"hint": "They must agree.",
+"why": "One has an error."
+},
+{
+"id": "4-5-t8",
+"q": "What is step 6 in the nine steps?",
+"o": [
+"The new loan at the assessment rate",
+"DTI",
+"Cards",
+"Net income"
+],
+"hint": "Buffer.",
+"why": "The new loan is tested at actual plus buffer."
+}
+]
+},
+{
+"id": "4-6",
+"title": "Fixing a shortfall",
+"topic": "fix",
+"mins": 85,
+"goal": "Find honest ways to make a deal work, and compare what each one costs.",
+"lesson": [
+{
+"h": "Two directions",
+"p": [
+"A shortfall closes in two ways: **less going out** or **more coming in**. Everything else is a version of these."
+]
+},
+{
+"h": "Less going out",
+"p": [
+"Close or cut card limits. Pay out a loan from savings. Borrow less. **Consolidate** a debt into the home loan. Use a longer term."
+]
+},
+{
+"h": "More coming in",
+"p": [
+"Add a co-borrower who will truly benefit. Use income you can now prove. Choose a lender that shades less, if it suits the client."
+]
+},
+{
+"h": "Every fix has a price",
+"p": [
+"Paying out a loan uses savings, so the deposit shrinks and the LVR can rise. Consolidating raises the loan, and interest runs for longer. Always test the **LVR** and **funds left** again after a fix."
+]
+},
+{
+"h": "The line you never cross",
+"p": [
+"Lowering true expenses, hiding a debt, or ‘finding’ extra income is **misrepresentation**. It can end a career and hurt the client."
+]
+}
+],
+"example": {
+"h": "Two fixes for Bea",
+"p": [
+"Shortfall: **$310 a month**. She has an unused **$9,000** card, a personal loan of **$7,400** at **$285 a month**, and **$8,000** spare savings.",
+"Fix 1, close the card: frees $342. Result: −$310 + $342 = **$32**.",
+"Fix 2, pay out the loan: frees $285. Result: **−$25**. Still short, and $7,400 of savings gone.",
+"Best: Fix 1. It costs her nothing. If she wants more room, do both: **$317**."
+],
+"check": "Start every option from the **original** result. Do not stack one option on another unless you mean to do both."
+},
+"glossary": [
+[
+"Consolidate",
+"Roll other debts into one loan."
+],
+[
+"Misrepresentation",
+"Giving false or misleading information."
+],
+[
+"Co-borrower",
+"Someone who shares the loan and the responsibility."
+],
+[
+"Rule of thumb",
+"A quick estimate, not an exact answer."
+]
+],
+"practice": [
+{
+"id": "4-6-p1",
+"q": "Shortfall is $265. The client closes a $10,000 card. New result?",
+"n": 115.0,
+"u": "$",
+"calc": "-265+380",
+"hint": "3.8% of $10,000 is $380.",
+"why": "−$265 + $380 = $115."
+},
+{
+"id": "4-6-p2",
+"q": "At 9.5% over 30 years, each $10,000 borrowed costs about $84 a month. How much does borrowing $40,000 less save?",
+"n": 336.0,
+"u": "$",
+"calc": "84*4",
+"hint": "Four lots of $10,000.",
+"why": "$84 × 4 = $336 a month."
+},
+{
+"id": "4-6-p3",
+"q": "A $12,000 car loan costs $410 a month. Rolled into the home loan at $84 per $10,000, what does it cost?",
+"n": 100.8,
+"u": "$",
+"calc": "84*1.2",
+"hint": "1.2 lots.",
+"why": "$84 × 1.2 = $100.80 a month."
+},
+{
+"id": "4-6-p4",
+"q": "So how much monthly room does consolidating create?",
+"n": 309.2,
+"u": "$",
+"calc": "410-84*1.2",
+"hint": "Old cost minus new cost.",
+"why": "$410 − $100.80 = $309.20."
+},
+{
+"id": "4-6-p5",
+"q": "The manager says: ‘Drop the childcare, they will find a way.’ What do you do?",
+"o": [
+"Refuse and keep the true figure",
+"Drop it",
+"Halve it",
+"Ask the client to lie"
+],
+"hint": "Is it true?",
+"why": "That is misrepresentation. Look for a real fix."
+}
+],
+"whys": [
+{
+"id": "4-6-w1",
+"q": "Why must you check the LVR again after consolidating a debt?",
+"model": "Because the home loan gets bigger while the property value stays the same, so the LVR rises. It could go over 80% and trigger LMI, or go over the lender’s cap, so a fix in one place can create a problem in another.",
+"checks": [
+"Says the loan grows",
+"Says the LVR rises",
+"Names a possible result"
+]
+},
+{
+"id": "4-6-w2",
+"q": "A client can close a card or extend the loan from 25 to 30 years. Which is better, and why?",
+"model": "Closing the unused card is better, because it costs the client nothing. A longer term lowers the repayment but adds five more years of interest, so it should be used only if the card does not fix the problem.",
+"checks": [
+"Picks the card",
+"Says what the longer term costs",
+"Gives a ‘because’"
+]
+}
+],
+"cheat": [
+"Less out, or more in.",
+"Start with free fixes: unused card limits.",
+"Test each option from the original result.",
+"After any fix: recheck LVR, LMI and funds left.",
+"Never change true facts."
+],
+"links": [
+[
+"Moneysmart: get debt under control",
+"https://moneysmart.gov.au/managing-debt"
+]
+],
+"test": [
+{
+"id": "4-6-t1",
+"q": "Shortfall $420. Close cards with limits of $8,000 and $4,000. New result?",
+"n": 36.0,
+"u": "$",
+"calc": "-420+12000*.038",
+"hint": "Add the limits.",
+"why": "−$420 + $456 = $36."
+},
+{
+"id": "4-6-t2",
+"q": "Shortfall $190. Option: pay out a loan costing $240 a month. New result?",
+"n": 50.0,
+"u": "$",
+"calc": "-190+240",
+"hint": "Add it back.",
+"why": "−$190 + $240 = $50."
+},
+{
+"id": "4-6-t3",
+"q": "Which fix usually costs the client least?",
+"o": [
+"Closing an unused card",
+"Extending the loan term",
+"Consolidating a car loan for 30 years",
+"Selling the car"
+],
+"hint": "What would they miss?",
+"why": "They were not using it."
+},
+{
+"id": "4-6-t4",
+"q": "At $84 per $10,000, how much less must they borrow to fix a $252 shortfall?",
+"n": 30000.0,
+"u": "$",
+"calc": "252/84*10000",
+"hint": "How many lots of $84?",
+"why": "$252 ÷ $84 = 3 lots, so $30,000."
+},
+{
+"id": "4-6-t5",
+"q": "A parent offers to go on the loan only to help it pass, and will not live there or own any of it. What is the issue?",
+"o": [
+"They take on the debt with no real benefit, which lenders and the law treat with care",
+"Nothing",
+"It lowers the LVR",
+"It is always allowed"
+],
+"hint": "Who gains?",
+"why": "A borrower should get a real benefit. Look at a guarantee, or another option."
+},
+{
+"id": "4-6-t6",
+"q": "The client uses $15,000 of deposit to clear a car loan. What must you recheck?",
+"o": [
+"LVR, LMI and funds left",
+"The client’s age",
+"The postcode only",
+"Nothing"
+],
+"hint": "Less deposit means a bigger loan.",
+"why": "The loan grows by $15,000, so the LVR changes."
+},
+{
+"id": "4-6-t7",
+"q": "Option 1 gives −$45. Option 2 gives +$60. Option 3 gives +$130 but the LVR becomes 96%. Cap is 95%. Which?",
+"o": [
+"Option 2",
+"Option 1",
+"Option 3",
+"None"
+],
+"hint": "Must pass both tests.",
+"why": "Option 1 still fails, and Option 3 breaks the cap."
+},
+{
+"id": "4-6-t8",
+"q": "What is the best first sentence when telling a client about a shortfall?",
+"o": [
+"‘We are not there yet, and there are some real ways to fix it.’",
+"‘You are declined.’",
+"‘You spend too much.’",
+"‘We can change your numbers.’"
+],
+"hint": "Honest and kind.",
+"why": "It is true, calm and points to options."
+}
+]
+},
+{
+"id": "4-7",
+"title": "A whole servicing file",
+"topic": "fix",
+"mins": 90,
+"goal": "Test a full file, find the problem and choose the best fix.",
+"lesson": [
+{
+"h": "Build it, then judge it",
+"p": [
+"Work the nine steps. If it fails, list every honest fix, test each one from the original result, and pick the one that costs the client least."
+]
+},
+{
+"h": "Explain it three ways",
+"p": [
+"**To the assessor:** numbers and policy. **To the broker:** the problem and the options. **To the client:** plain words and no jargon. Same facts, three voices."
+]
+},
+{
+"h": "When nothing works",
+"p": [
+"Say so. ‘Not yet’ is a real answer. Give the client a plan: what to pay off, how long to save, when to come back."
+]
+}
+],
+"example": {
+"h": "The same result, three voices",
+"p": [
+"**Assessor:** ‘Surplus $118, NSR 1.02 after closure of Visa 0846. Closure letter attached.’",
+"**Broker:** ‘Fails by $186 as it stands. Closing the unused Visa fixes it.’",
+"**Client:** ‘The card you do not use is holding you back. If we close it, the loan passes the bank’s test.’"
+],
+"check": "Read the client version aloud. If your mother would not understand it, make it simpler."
+},
+"glossary": [
+[
+"Option",
+"One possible way to fix a problem."
+],
+[
+"Trade-off",
+"What you give up to get something."
+]
+],
+"practice": [
+{
+"id": "4-7-p1",
+"q": "What is their total net monthly income?",
+"n": 10193.34,
+"u": "$",
+"calc": "5776.67+4416.67",
+"hint": "Two net figures are given.",
+"why": "$5,776.67 + $4,416.67 = $10,193.34."
+},
+{
+"id": "4-7-p2",
+"q": "What do their cards cost a month at 3.8%?",
+"n": 608.0,
+"u": "$",
+"calc": "16000*.038",
+"hint": "Add both limits.",
+"why": "$16,000 × 3.8% = $608."
+},
+{
+"id": "4-7-p3",
+"q": "What is the car loan a month?",
+"n": 552.5,
+"u": "$",
+"calc": "255*26/12",
+"hint": "It is fortnightly.",
+"why": "$255 × 26 ÷ 12 = $552.50."
+},
+{
+"id": "4-7-p4",
+"q": "What is the result as the file stands? (Use a minus sign for a shortfall)",
+"n": -166.8,
+"u": "$",
+"calc": "10193.34-3650-608-552.5-5549.64",
+"hint": "Take off living, cards, car and the tested loan.",
+"why": "$10,193.34 − $10,360.14 = −$166.80."
+},
+{
+"id": "4-7-p5",
+"q": "They close the unused store card. What is the new result?",
+"n": 99.2,
+"u": "$",
+"calc": "-166.80+7000*.038",
+"hint": "3.8% of its limit.",
+"why": "−$166.80 + $266 = $99.20."
+}
+],
+"whys": [
+{
+"id": "4-7-w1",
+"q": "Write two sentences to the clients about the shortfall and the fix.",
+"model": "Right now the bank’s test comes out about $167 a month short. The good news is that your store card is not being used, and closing it gives you about $266 a month more room, so the loan would pass.",
+"checks": [
+"Gives the problem in plain words",
+"Gives the fix",
+"Uses numbers they can follow",
+"No jargon"
+]
+},
+{
+"id": "4-7-w2",
+"q": "They could also extend the car loan to lower its repayment. Why is closing the card better?",
+"model": "Because the card is not used, closing it costs them nothing. Extending the car loan means paying interest for longer, so they would pay more in total to get the same result.",
+"checks": [
+"Says the card costs nothing to close",
+"Says what extending costs",
+"Gives a clear choice"
+]
+}
+],
+"cheat": [
+"Nine steps, then options.",
+"Each option starts from the original result.",
+"Three voices: assessor, broker, client.",
+"‘Not yet, and here is the plan’ is a good answer."
+],
+"links": [
+[
+"AFCA",
+"https://www.afca.org.au"
+]
+],
+"test": [
+{
+"id": "4-7-t1",
+"q": "In $8,300, out $8,512. Result?",
+"n": -212.0,
+"u": "$",
+"calc": "8300-8512",
+"hint": "In minus out.",
+"why": "$8,300 − $8,512 = −$212."
+},
+{
+"id": "4-7-t2",
+"q": "NSR for that? (2 decimals)",
+"n": 0.98,
+"u": "#",
+"calc": "8300/8512",
+"hint": "In ÷ out.",
+"why": "$8,300 ÷ $8,512 = 0.98."
+},
+{
+"id": "4-7-t3",
+"q": "Which explanation suits a client?",
+"o": [
+"‘The card you do not use is counted against you. Closing it would help.’",
+"‘Your NSR is 0.98 at a 9.5% assessment rate.’",
+"‘You failed servicing.’",
+"‘UMI is negative.’"
+],
+"hint": "Plain words.",
+"why": "It is clear, kind and has an action."
+},
+{
+"id": "4-7-t4",
+"q": "Nothing fixes the file today. What do you give the client?",
+"o": [
+"A plan with steps and a date to review",
+"A lower expense figure",
+"A different name",
+"No answer"
+],
+"hint": "Not yet.",
+"why": "A plan helps them more than silence."
+},
+{
+"id": "4-7-t5",
+"q": "A fix frees $352 and the shortfall was $298. What is the surplus?",
+"n": 54.0,
+"u": "$",
+"calc": "352-298",
+"hint": "Subtract.",
+"why": "$352 − $298 = $54."
+},
+{
+"id": "4-7-t6",
+"q": "Two fixes both work. Fix A costs $0. Fix B costs $4,000 in extra interest. Which do you recommend, and what do you record?",
+"o": [
+"Fix A, with the reason",
+"Fix B, with no note",
+"Both, always",
+"Neither"
+],
+"hint": "Cost to the client.",
+"why": "The cheaper fix serves the client, and the note shows why."
+},
+{
+"id": "4-7-t7",
+"q": "Which fix changes the DTI?",
+"o": [
+"Closing a card",
+"Extending the home loan term",
+"Choosing a lower rate",
+"Cutting takeaway"
+],
+"hint": "What changes total debt?",
+"why": "Closing a card removes its limit from total debts."
+},
+{
+"id": "4-7-t8",
+"q": "A file passes by $12. What should your note say?",
+"o": [
+"It passes, the cushion is very thin, and what supports it",
+"‘Passes’",
+"Nothing",
+"‘Fails’"
+],
+"hint": "Be honest.",
+"why": "The assessor will see it is thin, so explain the support."
+}
+],
+"file": "F7"
+}
+],
+"exam": {
+"id": "4-exam",
+"title": "Serviceability exam",
+"minutes": 50,
+"file": "F8",
+"questions": [
+{
+"id": "4-x1",
+"topic": "service",
+"q": "Actual rate 6.35%, buffer 3%. Assessment rate?",
+"n": 9.35,
+"u": "%",
+"calc": "6.35+3",
+"hint": "Add.",
+"why": "6.35% + 3% = 9.35%."
+},
+{
+"id": "4-x2",
+"topic": "service",
+"q": "Net $6,900. Out: living $2,500, debts $610, new loan $3,948.84. Result?",
+"n": -158.84,
+"u": "$",
+"calc": "6900-2500-610-3948.84",
+"hint": "In minus out.",
+"why": "$6,900 − $7,058.84 = −$158.84, a shortfall."
+},
+{
+"id": "4-x3",
+"topic": "service",
+"q": "Net $8,100, out $7,500. NSR?",
+"n": 1.08,
+"u": "#",
+"calc": "8100/7500",
+"hint": "In ÷ out.",
+"why": "$8,100 ÷ $7,500 = 1.08."
+},
+{
+"id": "4-x4",
+"topic": "dti",
+"q": "Debts $702,000, gross income $130,000. DTI?",
+"n": 5.4,
+"u": "#",
+"calc": "702000/130000",
+"hint": "÷ yearly income.",
+"why": "$702,000 ÷ $130,000 = 5.4 times."
+},
+{
+"id": "4-x5",
+"topic": "dti",
+"q": "What does APRA’s DTI limit apply to?",
+"o": [
+"The share of a bank’s new loans at 6 times income or more",
+"Every borrower in Australia",
+"Non-banks only",
+"Car loans"
+],
+"hint": "A portfolio limit.",
+"why": "Banks can write up to 20% of new loans at 6 or more."
+},
+{
+"id": "4-x6",
+"topic": "service",
+"q": "The floor is 5.5%. Actual plus buffer is 9.1%. Which is used?",
+"o": [
+"9.1%",
+"5.5%",
+"14.6%",
+"7.3%"
+],
+"hint": "The higher.",
+"why": "The floor only matters if it is higher."
+},
+{
+"id": "4-x7",
+"topic": "fix",
+"q": "Shortfall $340. They close an $11,000 card. Result?",
+"n": 78.0,
+"u": "$",
+"calc": "-340+418",
+"hint": "3.8% of $11,000.",
+"why": "−$340 + $418 = $78."
+},
+{
+"id": "4-x8",
+"topic": "fix",
+"q": "Which one is misrepresentation?",
+"o": [
+"Reporting $2,000 of expenses when statements show $3,400",
+"Closing an unused card",
+"Choosing another lender",
+"Borrowing less"
+],
+"hint": "True or false figures?",
+"why": "The statements show the real figure."
+},
+{
+"id": "4-x9",
+"topic": "fix",
+"q": "Consolidating a debt lowers the monthly cost. What is the trade-off?",
+"o": [
+"More interest over time and a higher LVR",
+"A lower salary",
+"A better credit score for ever",
+"No change at all"
+],
+"hint": "Longer and bigger.",
+"why": "The debt is spread over the home loan’s term."
+},
+{
+"id": "4-x10",
+"topic": "service",
+"file": 1,
+"q": "What is the total net monthly income in the file?",
+"n": 12346.67,
+"u": "$",
+"calc": "7476.67+4870",
+"hint": "Add both.",
+"why": "$7,476.67 + $4,870 = $12,346.67."
+},
+{
+"id": "4-x11",
+"topic": "service",
+"file": 1,
+"q": "What are living expenses a month, including childcare?",
+"n": 4610.0,
+"u": "$",
+"calc": "3700+210*52/12",
+"hint": "Higher figure plus weekly childcare.",
+"why": "$3,700 + $910 = $4,610.",
+"traps": [
+{
+"v": 4540.0,
+"m": "Four weeks a month misses four weeks a year."
+}
+]
+},
+{
+"id": "4-x12",
+"topic": "service",
+"file": 1,
+"q": "What are all card and loan commitments a month, without the new loan?",
+"n": 943.67,
+"u": "$",
+"calc": "14000*.038+190*26/12",
+"hint": "Limits at 3.8%, plus the car loan.",
+"why": "$532 + $411.67 = $943.67."
+},
+{
+"id": "4-x13",
+"topic": "service",
+"file": 1,
+"q": "The new loan tests at $6,558.66. What is the result?",
+"n": 234.34,
+"u": "$",
+"calc": "12346.67-4610-943.67-6558.66",
+"hint": "In minus out.",
+"why": "$12,346.67 − $12,112.33 = $234.34."
+},
+{
+"id": "4-x14",
+"topic": "service",
+"file": 1,
+"q": "What is the NSR? (2 decimals)",
+"n": 1.02,
+"u": "#",
+"calc": "12346.67/12112.33",
+"hint": "In ÷ out.",
+"why": "$12,346.67 ÷ $12,112.33 = 1.02."
+},
+{
+"id": "4-x15",
+"topic": "dti",
+"file": 1,
+"q": "What is the DTI? (2 decimals)",
+"n": 4.24,
+"u": "#",
+"calc": "(780000+14000+11200)/190000",
+"hint": "New loan, card limits and car balance.",
+"why": "$805,200 ÷ $190,000 = 4.24 times."
+},
+{
+"id": "4-x16",
+"topic": "fix",
+"file": 1,
+"q": "The valuation means they must borrow $20,000 more, at $84 per $10,000 a month. What is the new result?",
+"n": 66.34,
+"u": "$",
+"calc": "234.34-168",
+"hint": "Two lots of $84.",
+"why": "$234.34 − $168 = $66.34."
+},
+{
+"id": "4-x17",
+"topic": "fix",
+"file": 1,
+"q": "They want more room without using savings. What is the best first step?",
+"o": [
+"Close the unused $8,000 card",
+"Extend the car loan",
+"Lower the childcare figure",
+"Add a friend to the loan"
+],
+"hint": "What is free?",
+"why": "It frees $304 a month and costs them nothing."
+},
+{
+"id": "4-x18",
+"topic": "service",
+"file": 1,
+"q": "Your conclusion on the original file?",
+"o": [
+"Passes with a thin cushion: NSR 1.02, DTI 4.24",
+"Fails serviceability",
+"Passes, but DTI is over 6",
+"Cannot be assessed"
+],
+"hint": "Use all the results.",
+"why": "Both tests pass, and the cushion is about 2%."
+}
+]
+},
+"files": {
+"F7": {
+"title": "File 7: Amit and Jo Rana",
+"docs": [
+{
+"name": "Income",
+"head": "Income summary (checked)",
+"meta": [
+"Lender: Kurrajong Bank (invented training lender)"
+],
+"rows": [
+[
+"Amit",
+"Gross $88,000, net $5,776.67 a month"
+],
+[
+"Jo",
+"Gross $64,000, net $4,416.67 a month"
+]
+]
+},
+{
+"name": "Costs and debts",
+"head": "Expenses and debts (checked)",
+"meta": [
+"From statements, December 2026"
+],
+"rows": [
+[
+"Living expenses, higher figure",
+"$3,650 a month"
+],
+[
+"Visa card",
+"Limit $9,000, used and paid monthly"
+],
+[
+"Store card",
+"Limit $7,000, balance $0, not used since 2023"
+],
+[
+"Car loan",
+"$255 a fortnight, balance $13,900"
+]
+]
+},
+{
+"name": "New loan",
+"head": "Loan details",
+"meta": [
+"Kurrajong Bank"
+],
+"rows": [
+[
+"Loan",
+"$660,000, 30 years"
+],
+[
+"Actual rate",
+"6.50%"
+],
+[
+"Tested at 9.50%",
+"$5,549.64 a month"
+]
+],
+"note": "Kurrajong policy: 3% buffer, cards at 3.8% of the limit, NSR of 1.00 or more."
+}
+]
+},
+"F8": {
+"title": "File 8: Nadia and Chris Bell",
+"docs": [
+{
+"name": "Income",
+"head": "Income summary (checked)",
+"meta": [
+"Lender: Kurrajong Bank (invented training lender)"
+],
+"rows": [
+[
+"Nadia",
+"Gross $118,000, net $7,476.67 a month"
+],
+[
+"Chris",
+"Gross $72,000, net $4,870.00 a month"
+]
+]
+},
+{
+"name": "Costs and debts",
+"head": "Expenses and debts (checked)",
+"meta": [
+"From statements, December 2026"
+],
+"rows": [
+[
+"HEM (training figure)",
+"$3,450 a month"
+],
+[
+"Declared",
+"$3,700 a month"
+],
+[
+"Childcare",
+"$210 a week, on top"
+],
+[
+"Card 1",
+"Limit $6,000, used"
+],
+[
+"Card 2",
+"Limit $8,000, balance $0, not used"
+],
+[
+"Car loan",
+"$190 a fortnight, balance $11,200"
+]
+]
+},
+{
+"name": "New loan",
+"head": "Loan details",
+"meta": [
+"Kurrajong Bank"
+],
+"rows": [
+[
+"Loan",
+"$780,000, 30 years"
+],
+[
+"Actual rate",
+"6.50%"
+],
+[
+"Tested at 9.50%",
+"$6,558.66 a month"
+]
+],
+"note": "Kurrajong policy: 3% buffer, cards at 3.8% of the limit, NSR of 1.00 or more, closer review at a DTI of 6 or more."
+}
+]
+}
+}
+}

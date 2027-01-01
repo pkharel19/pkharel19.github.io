@@ -1,0 +1,2124 @@
+{
+"id": 9,
+"title": "Specialist deals",
+"intro": "Near prime, investors, construction, bridging, SMSF and first home schemes.",
+"chapters": [
+{
+"id": "9-1",
+"title": "Near prime lending",
+"topic": "nearprime",
+"mins": 80,
+"goal": "Match a client with past problems to an honest path forward.",
+"lesson": [
+{
+"h": "What near prime means",
+"p": [
+"**Prime** clients have clean records. **Near prime** clients have some marks: a default, late payments, or a past debt agreement. **Specialist** lenders help with bigger problems. The rate is higher, and the LVR is lower."
+]
+},
+{
+"h": "Life event or habit?",
+"p": [
+"Divorce, illness and job loss are **life events**. They have a start and an end. Repeated late payments for no reason are a **habit**. Lenders will often help with the first. Show the event, the date it ended and what is different now."
+]
+},
+{
+"h": "How lenders sort defaults",
+"p": [
+"By **size**, **age**, **paid or unpaid**, and **type**. A $300 phone bill is not the same as a missed home loan. **Training rules, Saltbush:** paid defaults up to 80% LVR. Unpaid defaults up to $2,000 in total, to 70%. Discharged bankrupt for 2 years or more, to 70%."
+]
+},
+{
+"h": "The exit plan",
+"p": [
+"A near prime loan should be a **bridge**, not a home. Plan the way back: 12 to 24 months of perfect repayments, then refinance to prime. Write it down."
+]
+},
+{
+"h": "Does it really help?",
+"p": [
+"Consolidating debts into a near prime loan can lower the monthly cost and still hurt in the long run. Compare the total cost, and ask if the cause is fixed."
+]
+}
+],
+"example": {
+"h": "Dana’s story",
+"p": [
+"Two paid defaults: **$1,900** and **$740**, both from 2024 during a separation. 14 months of clean repayments since. LVR **78%**.",
+"Kurrajong: no, because two defaults are over its limit. Saltbush: paid defaults are accepted to 80%. **Fits.**",
+"Rate **8.1%** against **6.5%** prime. On $420,000 that is **$6,720** more a year.",
+"Exit plan: refinance after 18 months of clean conduct."
+],
+"check": "Problem, cause, what changed, proof, exit plan. If one is missing, the story is not finished."
+},
+"glossary": [
+[
+"Prime",
+"Clients and loans that meet normal bank policy."
+],
+[
+"Near prime",
+"Clients with some past credit problems."
+],
+[
+"Specialist lender",
+"A lender that accepts higher risk at a higher price."
+],
+[
+"Discharged bankrupt",
+"A person whose bankruptcy has ended."
+],
+[
+"Exit plan",
+"How and when the client will move to a better loan."
+],
+[
+"Risk fee",
+"A fee some specialist lenders charge instead of LMI."
+]
+],
+"practice": [
+{
+"id": "9-1-p1",
+"q": "Which cause is a life event?",
+"o": [
+"Six months off work after surgery",
+"Forgetting bills for years",
+"Gambling each weekend",
+"Ignoring letters"
+],
+"hint": "A start and an end.",
+"why": "Illness has dates and proof, and it can be over."
+},
+{
+"id": "9-1-p2",
+"q": "Prime 6.4%, near prime 8.2%, loan $380,000. Extra interest a year?",
+"n": 6840.0,
+"u": "$",
+"calc": "380000*.018",
+"hint": "The 1.8% gap.",
+"why": "$380,000 × 1.8% = $6,840."
+},
+{
+"id": "9-1-p3",
+"q": "Unpaid defaults total $1,450. What is Saltbush’s maximum LVR?",
+"o": [
+"70%",
+"80%",
+"90%",
+"95%"
+],
+"hint": "Paid or unpaid?",
+"why": "Unpaid defaults up to $2,000 are accepted to 70%."
+},
+{
+"id": "9-1-p4",
+"q": "Value $510,000. Largest loan at 70%?",
+"n": 357000.0,
+"u": "$",
+"calc": "510000*.7",
+"hint": "× 70%.",
+"why": "$510,000 × 70% = $357,000."
+}
+],
+"whys": [
+{
+"id": "9-1-w1",
+"q": "Why should a near prime loan have an exit plan?",
+"model": "Because the higher rate costs the client a lot each year, it should last only as long as it is needed. A plan with a date and steps, such as 18 months of clean repayments, shows the loan leads somewhere better, and that it is in their interests.",
+"checks": [
+"Says the rate is costly",
+"Says what the steps are",
+"Ends with the client’s interests"
+]
+},
+{
+"id": "9-1-w2",
+"q": "Write a mitigant. Risk: late payments on two cards from March to July 2025. Facts: lost job in February 2025, new permanent job since August 2025, 16 months of perfect payments, redundancy letter on file.",
+"model": "The client paid two cards late from March to July 2025, but this was while out of work after a redundancy, as the letter shows. She has had a permanent job since August 2025 and 16 months of perfect payments, so the cause has ended and the risk is now much lower.",
+"checks": [
+"Names the problem and dates",
+"Uses ‘but’ with the cause and proof",
+"Says what has changed",
+"Ends with a conclusion"
+]
+}
+],
+"cheat": [
+"Problem, cause, change, proof, exit plan.",
+"Life event or habit?",
+"Defaults: size, age, paid, type.",
+"Higher rate × loan = the yearly price of the problem.",
+"Consolidating helps only if the cause is fixed."
+],
+"links": [
+[
+"National Debt Helpline",
+"https://ndh.org.au"
+],
+[
+"Moneysmart: get debt under control",
+"https://moneysmart.gov.au/managing-debt"
+]
+],
+"test": [
+{
+"id": "9-1-t1",
+"q": "Which client is the strongest near prime case?",
+"o": [
+"One paid default during a divorce, 2 years clean since",
+"Four new late payments this year, no reason",
+"An unpaid $9,000 default last month",
+"Ten enquiries in a week"
+],
+"hint": "Event, ended, proof.",
+"why": "The cause is over, and the record since then is clean."
+},
+{
+"id": "9-1-t2",
+"q": "Near prime costs 1.5% more on $460,000. Extra a year?",
+"n": 6900.0,
+"u": "$",
+"calc": "460000*.015",
+"hint": "× 1.5%.",
+"why": "$460,000 × 1.5% = $6,900."
+},
+{
+"id": "9-1-t3",
+"q": "A 1% risk fee on a $395,000 loan?",
+"n": 3950.0,
+"u": "$",
+"calc": "395000*.01",
+"hint": "1%.",
+"why": "$395,000 × 1% = $3,950."
+},
+{
+"id": "9-1-t4",
+"q": "A paid $600 default, and an 82% LVR. Does it fit Saltbush?",
+"o": [
+"No, the limit is 80%",
+"Yes",
+"Only if unpaid",
+"Only for investors"
+],
+"hint": "82 against 80.",
+"why": "The LVR must come down by about 2%."
+},
+{
+"id": "9-1-t5",
+"q": "The client wants to roll $38,000 of cards into the loan but keeps the cards open. What is the danger?",
+"o": [
+"They could run the cards up again and owe both",
+"None",
+"The LVR falls",
+"The rate falls"
+],
+"hint": "Has the cause gone?",
+"why": "Close the cards, or the debt may double."
+},
+{
+"id": "9-1-t6",
+"q": "What does ‘discharged’ mean?",
+"o": [
+"The bankruptcy has ended",
+"The client is still bankrupt",
+"The loan is approved",
+"The debt was sold"
+],
+"hint": "Released.",
+"why": "The person is no longer bankrupt."
+},
+{
+"id": "9-1-t7",
+"q": "How soon should you discuss moving back to a prime loan?",
+"o": [
+"At the start, in writing",
+"After 10 years",
+"Never",
+"Only if they ask"
+],
+"hint": "Exit plan.",
+"why": "It is part of the advice."
+},
+{
+"id": "9-1-t8",
+"q": "Which documents support a life event?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Redundancy letter",
+"Medical certificate",
+"Separation agreement",
+"A holiday photo",
+"A horoscope"
+],
+"hint": "Independent proof.",
+"why": "Three show what happened and when."
+}
+]
+},
+{
+"id": "9-2",
+"title": "Investors and portfolios",
+"topic": "investor",
+"mins": 85,
+"goal": "Test an investor’s full portfolio, and keep up with the new tax rules.",
+"lesson": [
+{
+"h": "Each property is a small business",
+"p": [
+"For every property list: value, loan, rent, rate, repayment type, costs. A **schedule** like this is the first thing an assessor wants."
+]
+},
+{
+"h": "Existing loans are tested harder",
+"p": [
+"Lenders usually test each existing loan at a **buffer rate** and as **P&I**, even if it is interest only today. So a property that pays for itself in real life can show a loss in the calculator."
+]
+},
+{
+"h": "Negative gearing is changing",
+"p": [
+"**Negative gearing** means a rental loss lowers the tax on other income. From **1 July 2027**, losses on many **established** homes bought after 7:30 pm on 12 May 2026 can no longer be used against wages. They are carried forward instead. **New builds** keep the old treatment, and so do properties held before that time.",
+"So always ask: **When did you sign the contract, and is it new or established?** Do not assume a tax benefit. Send tax questions to the client’s accountant."
+]
+},
+{
+"h": "Equity and cross-collateral",
+"p": [
+"**Equity release** uses value in one property to help buy the next. **Cross-collateralising** ties several properties to one lender. It can save cash today and make it harder to sell or move later."
+]
+},
+{
+"h": "Concentration",
+"p": [
+"Five units in one building is one risk, five times. Look at the spread of places, types and lenders."
+]
+}
+],
+"example": {
+"h": "One rental in the calculator",
+"p": [
+"Loan **$400,000**, interest only at 6.5%. Real interest a month: $400,000 × 6.5% ÷ 12 = **$2,166.67**. Rent **$560** a week.",
+"**Real life:** rent a month $560 × 52 ÷ 12 = **$2,426.67**. It covers the interest.",
+"**In the calculator:** rent at 80% = **$1,941.33**. Loan tested at 9.5% P&I = **$3,363.42**. Result: **−$1,422.09** a month."
+],
+"check": "Real life and the calculator are two different tests. Tell the client which one you are talking about."
+},
+"glossary": [
+[
+"Property schedule",
+"A table of every property, loan and rent."
+],
+[
+"Equity release",
+"Borrowing against the value in a property you own."
+],
+[
+"Cross-collateralise",
+"Use more than one property as security for a loan."
+],
+[
+"Quarantined loss",
+"A rental loss that can be used only against property income."
+],
+[
+"Established home",
+"A home that is not a new build."
+],
+[
+"Concentration risk",
+"Too much depending on one place or type."
+]
+],
+"practice": [
+{
+"id": "9-2-p1",
+"q": "Rent is $620 a week at 80%. Counted a month?",
+"n": 2149.33,
+"u": "$",
+"calc": "620*52*.8/12",
+"hint": "Year, shade, month.",
+"why": "$620 × 52 × 80% ÷ 12 = $2,149.33."
+},
+{
+"id": "9-2-p2",
+"q": "The loan on it tests at $3,026 a month. What does the property add or cost? (Use a minus sign for a cost)",
+"n": -876.67,
+"u": "$",
+"calc": "620*52*.8/12-3026",
+"hint": "Counted rent minus tested repayment.",
+"why": "$2,149.33 − $3,026 = −$876.67."
+},
+{
+"id": "9-2-p3",
+"q": "Value $780,000, loan $430,000. Equity that could be released at 80%?",
+"n": 194000.0,
+"u": "$",
+"calc": "780000*.8-430000",
+"hint": "80% minus the loan.",
+"why": "$624,000 − $430,000 = $194,000."
+},
+{
+"id": "9-2-p4",
+"q": "An investor buys an established unit in August 2027. What changes about any rental loss?",
+"o": [
+"It generally cannot reduce tax on their wages",
+"It doubles",
+"Nothing changes",
+"The ATO pays it"
+],
+"hint": "After 1 July 2027, established.",
+"why": "The loss is carried forward against property income instead."
+}
+],
+"whys": [
+{
+"id": "9-2-w1",
+"q": "Why can a portfolio that pays for itself still fail serviceability?",
+"model": "Because the lender counts only part of the rent and tests each loan at a higher rate with principal included. Real costs today are lower than that, so the calculator shows a loss that the client does not feel yet.",
+"checks": [
+"Mentions shaded rent",
+"Mentions the higher test rate or P&I",
+"Compares it with real life"
+]
+},
+{
+"id": "9-2-w2",
+"q": "Why ask when a rental property was bought and if it was new?",
+"model": "Because from 1 July 2027 the tax treatment of losses depends on both. If an established home was bought after the May 2026 cut-off, the client may lose a tax benefit they expect, so their real budget could be tighter.",
+"checks": [
+"Mentions the date or cut-off",
+"Mentions new or established",
+"Ends with the effect on the budget"
+]
+}
+],
+"cheat": [
+"Schedule: value, loan, rent, rate, type, costs.",
+"Existing loans: tested with a buffer, as P&I.",
+"From 1 July 2027: ask bought when, and new or established.",
+"Cross-collateral saves cash, but ties properties together.",
+"Spread: places, types, lenders."
+],
+"links": [
+[
+"ATO: negative gearing changes",
+"https://www.ato.gov.au/negativegearing"
+],
+[
+"APRA",
+"https://www.apra.gov.au"
+]
+],
+"test": [
+{
+"id": "9-2-t1",
+"q": "Two rents, $480 and $655 a week, at 80%. Counted a month?",
+"n": 3934.67,
+"u": "$",
+"calc": "1135*52*.8/12",
+"hint": "Add first.",
+"why": "$1,135 × 52 × 80% ÷ 12 = $3,934.67."
+},
+{
+"id": "9-2-t2",
+"q": "Portfolio value $2,150,000, total loans $1,376,000. Overall LVR?",
+"n": 64.0,
+"u": "%",
+"calc": "1376000/2150000*100",
+"hint": "Loans ÷ value.",
+"why": "$1,376,000 ÷ $2,150,000 = 64%."
+},
+{
+"id": "9-2-t3",
+"q": "At 80%, how much more could be borrowed on value alone?",
+"n": 344000.0,
+"u": "$",
+"calc": "2150000*.8-1376000",
+"hint": "80% minus loans.",
+"why": "$1,720,000 − $1,376,000 = $344,000."
+},
+{
+"id": "9-2-t4",
+"q": "That figure looks good. What else decides if they can borrow it?",
+"o": [
+"Serviceability and DTI",
+"The colour of the homes",
+"The agent",
+"Nothing"
+],
+"hint": "Value is only one test.",
+"why": "Equity does not make repayments."
+},
+{
+"id": "9-2-t5",
+"q": "What is a risk of cross-collateralising?",
+"o": [
+"Selling one property may need the lender to revalue them all",
+"Lower rent",
+"A lower salary",
+"No LMI ever"
+],
+"hint": "Tied together.",
+"why": "The lender controls more of the client’s choices."
+},
+{
+"id": "9-2-t6",
+"q": "Which losses keep the old tax treatment after 1 July 2027?",
+"o": [
+"Those on properties held before the May 2026 cut-off, and on new builds",
+"All losses",
+"No losses",
+"Only commercial ones"
+],
+"hint": "Two groups.",
+"why": "Existing holdings and new builds are treated differently from new purchases of established homes."
+},
+{
+"id": "9-2-t7",
+"q": "A client asks: ‘How much tax will I save?’ What do you say?",
+"o": [
+"‘Your accountant should answer that. I will test the loan without relying on it.’",
+"‘About $10,000.’",
+"‘It is always worth it.’",
+"‘None.’"
+],
+"hint": "Your role.",
+"why": "You are not their tax adviser."
+},
+{
+"id": "9-2-t8",
+"q": "Four units in the same tower. What do you flag?",
+"o": [
+"Concentration risk",
+"Strong spread",
+"No risk",
+"Character"
+],
+"hint": "One event, four losses.",
+"why": "One defect or oversupply hits all four."
+}
+]
+},
+{
+"id": "9-3",
+"title": "Construction in depth",
+"topic": "construction",
+"mins": 85,
+"goal": "Package a building loan from contract to final payment.",
+"lesson": [
+{
+"h": "The documents",
+"p": [
+"Signed **fixed-price contract**, **plans**, **specifications**, council **approval**, builder’s **licence** and **insurance**, and the payment schedule."
+]
+},
+{
+"h": "Money in the right order",
+"p": [
+"Most lenders want the client’s **own money in first**. Savings go to the land and the first stages. The loan covers the rest. If the client spends savings on furniture early, the build can stall."
+]
+},
+{
+"h": "Paying each stage",
+"p": [
+"The builder sends a claim. The client signs it. The lender may send a valuer to check that the work is done. Then it pays. **Never pay ahead** of the work."
+]
+},
+{
+"h": "What goes wrong",
+"p": [
+"Delays, price rises, variations, and a builder who fails. Ask about each. Is there a buffer, often **5% to 10%** of the contract?"
+]
+},
+{
+"h": "Living costs during the build",
+"p": [
+"Interest grows with each payment, and many clients still pay rent. Test the worst month: the last one, with nearly the full loan drawn."
+]
+}
+],
+"example": {
+"h": "The last month",
+"p": [
+"Loan **$560,000** at **6.6%**. Nearly all drawn: interest $560,000 × 6.6% ÷ 12 = **$3,080**. Rent **$2,400** a month.",
+"Together: **$5,480** a month, for perhaps 2 or 3 months.",
+"Net income is $9,300 and living costs are $3,600. Left: **$220**. Tight. They need a cash buffer."
+],
+"check": "Ask: ‘If the builder is 4 months late, can you still pay rent and interest?’"
+},
+"glossary": [
+[
+"Progress claim",
+"The builder’s request for payment for a stage."
+],
+[
+"Specifications",
+"Details of materials and finishes."
+],
+[
+"Contingency",
+"Money kept for surprises."
+],
+[
+"Owner-builder",
+"A person who manages their own build. Few lenders accept this."
+],
+[
+"Practical completion",
+"When the home is finished and can be used."
+]
+],
+"practice": [
+{
+"id": "9-3-p1",
+"q": "The building contract is $390,000. A 7% contingency is?",
+"n": 27300.0,
+"u": "$",
+"calc": "390000*.07",
+"hint": "7%.",
+"why": "$390,000 × 7% = $27,300."
+},
+{
+"id": "9-3-p2",
+"q": "Land $275,000 + build $390,000 = $665,000. The loan is $532,000. How much of their own money goes in first?",
+"n": 133000.0,
+"u": "$",
+"calc": "665000-532000",
+"hint": "Total minus loan.",
+"why": "$665,000 − $532,000 = $133,000."
+},
+{
+"id": "9-3-p3",
+"q": "$410,000 is drawn at 6.8%. Interest this month?",
+"n": 2323.33,
+"u": "$",
+"calc": "410000*.068/12",
+"hint": "× rate ÷ 12.",
+"why": "$410,000 × 6.8% ÷ 12 = $2,323.33."
+},
+{
+"id": "9-3-p4",
+"q": "The builder asks for the lock-up payment, but there are no windows yet. What do you say?",
+"o": [
+"The stage is not finished, so do not pay yet",
+"Pay to keep him happy",
+"Pay half in cash",
+"Pay double"
+],
+"hint": "Never ahead.",
+"why": "Paying ahead leaves the client exposed if the builder stops."
+}
+],
+"whys": [
+{
+"id": "9-3-w1",
+"q": "Why do lenders want the client’s own money used first?",
+"model": "Because if the client runs out later, the home could be left unfinished and hard to sell. Using their money first means the loan that is left is enough to finish the build.",
+"checks": [
+"Says what could go wrong",
+"Says why unfinished is a problem",
+"Ends with enough left to finish"
+]
+},
+{
+"id": "9-3-w2",
+"q": "Why test the last month of the build and not the first?",
+"model": "Because interest grows as each stage is paid, the last month costs the most, and the client may still be paying rent. If they can manage the worst month, they can manage all of them.",
+"checks": [
+"Says interest grows",
+"Mentions rent",
+"Ends with testing the worst case"
+]
+}
+],
+"cheat": [
+"Contract, plans, approval, licence, insurance, schedule.",
+"Client’s money first, then the loan.",
+"Claim, sign, check, pay. Never ahead.",
+"Contingency of 5% to 10%.",
+"Test the last month, with rent."
+],
+"links": [
+[
+"Moneysmart: home loans",
+"https://moneysmart.gov.au/home-loans"
+]
+],
+"test": [
+{
+"id": "9-3-t1",
+"q": "Contract $420,000, stages: base 15%. Base payment?",
+"n": 63000.0,
+"u": "$",
+"calc": "420000*.15",
+"hint": "15%.",
+"why": "$420,000 × 15% = $63,000."
+},
+{
+"id": "9-3-t2",
+"q": "Land of $300,000 and that base are drawn from the loan at 6.6%. Interest a month?",
+"n": 1996.5,
+"u": "$",
+"calc": "363000*.066/12",
+"hint": "Add, × rate ÷ 12.",
+"why": "$363,000 × 6.6% ÷ 12 = $1,996.50."
+},
+{
+"id": "9-3-t3",
+"q": "Which item is missing: contract, plans, council approval, payment schedule?",
+"o": [
+"Builder’s licence and insurance",
+"A lease",
+"A gift letter",
+"A payslip for the builder"
+],
+"hint": "Who is building?",
+"why": "The lender needs to know the builder is licensed and insured."
+},
+{
+"id": "9-3-t4",
+"q": "The client wants to be an owner-builder to save money. What do you explain?",
+"o": [
+"Few lenders accept it, and the risk is higher",
+"It is the easiest loan",
+"It needs no approval",
+"It has no cost"
+],
+"hint": "Who manages the job?",
+"why": "Costs and delays are harder to control."
+},
+{
+"id": "9-3-t5",
+"q": "Variations total $23,600 and savings left are $18,000. Gap?",
+"n": 5600.0,
+"u": "$",
+"calc": "23600-18000",
+"hint": "Subtract.",
+"why": "$23,600 − $18,000 = $5,600."
+},
+{
+"id": "9-3-t6",
+"q": "What pays for a variation?",
+"o": [
+"Usually the client’s own cash",
+"The LMI insurer",
+"The council",
+"The valuer"
+],
+"hint": "Not in the approved contract.",
+"why": "The loan was approved on the first price."
+},
+{
+"id": "9-3-t7",
+"q": "The builder goes out of business at frame stage. What do you check first?",
+"o": [
+"Home building insurance and what has been paid against work done",
+"The paint colour",
+"The rate",
+"The LMI"
+],
+"hint": "Cover and position.",
+"why": "Insurance and avoiding overpayment protect the client."
+},
+{
+"id": "9-3-t8",
+"q": "The last month: interest $2,990 and rent $2,150. Total?",
+"n": 5140.0,
+"u": "$",
+"calc": "2990+2150",
+"hint": "Add.",
+"why": "$2,990 + $2,150 = $5,140."
+}
+]
+},
+{
+"id": "9-4",
+"title": "Bridging loans",
+"topic": "bridging",
+"mins": 80,
+"goal": "Work out peak debt and end debt, and test the plan to sell.",
+"lesson": [
+{
+"h": "The problem it solves",
+"p": [
+"The client wants to buy a new home **before** the old one is sold. A **bridging loan** covers the gap, usually for 6 to 12 months."
+]
+},
+{
+"h": "Two numbers",
+"p": [
+"**Peak debt** = old loan + new purchase + costs − cash. It is the most they will owe.",
+"**End debt** = peak debt − net sale money. It is what stays after the sale."
+]
+},
+{
+"h": "Interest during the bridge",
+"p": [
+"It may be added to the loan, so the debt grows while they wait. Always include it."
+]
+},
+{
+"h": "The real risk",
+"p": [
+"The old home may sell **late** or for **less**. So use a careful sale price. **Training rule, Kurrajong:** count 90% of the valuation, peak debt up to 80% of both homes, 12 months at most."
+]
+},
+{
+"h": "Open or closed",
+"p": [
+"**Closed** bridging: the old home is sold, with a settlement date. Lower risk. **Open** bridging: not sold yet. Higher risk."
+]
+}
+],
+"example": {
+"h": "Joan moves house",
+"p": [
+"Old home valued **$900,000**, loan **$250,000**. New home **$1,000,000**, costs **$55,000**. Cash **$30,000**.",
+"Peak debt: $250,000 + $1,000,000 + $55,000 − $30,000 = **$1,275,000**.",
+"Both homes: $1,900,000. Peak LVR: **67.11%**. Under 80%.",
+"Careful sale price: $900,000 × 90% = $810,000, less selling costs $20,000 = **$790,000**.",
+"End debt: $1,275,000 − $790,000 = **$485,000**, plus interest added on the way."
+],
+"check": "End debt must pass serviceability by itself. Peak debt must pass the LVR test."
+},
+"glossary": [
+[
+"Peak debt",
+"The highest amount owed during the bridge."
+],
+[
+"End debt",
+"The loan left after the old home is sold."
+],
+[
+"Closed bridging",
+"The old home already has a sale contract."
+],
+[
+"Open bridging",
+"The old home is not sold yet."
+]
+],
+"practice": [
+{
+"id": "9-4-p1",
+"q": "Old loan $180,000, new home $850,000, costs $47,000, cash $25,000. Peak debt?",
+"n": 1052000.0,
+"u": "$",
+"calc": "180000+850000+47000-25000",
+"hint": "Add, then minus cash.",
+"why": "$180,000 + $850,000 + $47,000 − $25,000 = $1,052,000."
+},
+{
+"id": "9-4-p2",
+"q": "The old home is valued at $720,000. What is 90% of that?",
+"n": 648000.0,
+"u": "$",
+"calc": "720000*.9",
+"hint": "Careful price.",
+"why": "$720,000 × 90% = $648,000."
+},
+{
+"id": "9-4-p3",
+"q": "Selling costs are $18,000. What is the end debt?",
+"n": 422000.0,
+"u": "$",
+"calc": "1052000-(648000-18000)",
+"hint": "Peak minus net sale money.",
+"why": "$1,052,000 − $630,000 = $422,000."
+},
+{
+"id": "9-4-p4",
+"q": "Peak LVR on both homes ($850,000 + $720,000)?",
+"n": 67.01,
+"u": "%",
+"calc": "1052000/1570000*100",
+"hint": "Peak ÷ both values.",
+"why": "$1,052,000 ÷ $1,570,000 = 67.01%."
+},
+{
+"id": "9-4-p5",
+"q": "Which is lower risk?",
+"o": [
+"Old home sold, settles in 6 weeks",
+"Old home not listed yet",
+"Old home needs repairs first",
+"Old home in a falling market"
+],
+"hint": "Closed or open?",
+"why": "A signed sale with a date is closed bridging."
+}
+],
+"whys": [
+{
+"id": "9-4-w1",
+"q": "Why use less than the valuation as the sale price?",
+"model": "Because the client may have to sell quickly or in a weaker market, the price could be lower. If the plan only works at the full value, a small drop leaves them with a bigger loan than they can afford.",
+"checks": [
+"Says the price could be lower",
+"Gives a reason",
+"Ends with a bigger end debt"
+]
+},
+{
+"id": "9-4-w2",
+"q": "What would you ask a client who wants to bridge before listing their home?",
+"model": "I would ask when they will list, what similar homes sold for and how long they took, and what they will do if it has not sold in 6 months. The answers show whether the plan is realistic, because the debt grows every month they wait.",
+"checks": [
+"Asks about timing",
+"Asks about price evidence",
+"Asks for a back-up plan"
+]
+}
+],
+"cheat": [
+"Peak = old loan + purchase + costs − cash.",
+"End = peak − net sale money.",
+"Use a careful sale price.",
+"Peak must pass LVR. End must pass serviceability.",
+"Always ask: what if it does not sell?"
+],
+"links": [
+[
+"Moneysmart",
+"https://moneysmart.gov.au"
+]
+],
+"test": [
+{
+"id": "9-4-t1",
+"q": "Old loan $310,000, new home $920,000, costs $51,000, cash $40,000. Peak debt?",
+"n": 1241000.0,
+"u": "$",
+"calc": "310000+920000+51000-40000",
+"hint": "Add, minus cash.",
+"why": "The peak is $1,241,000."
+},
+{
+"id": "9-4-t2",
+"q": "Net sale money is $735,000. End debt?",
+"n": 506000.0,
+"u": "$",
+"calc": "1241000-735000",
+"hint": "Peak minus sale.",
+"why": "$1,241,000 − $735,000 = $506,000."
+},
+{
+"id": "9-4-t3",
+"q": "Interest of $6,400 a month is added for 5 months. End debt with interest?",
+"n": 538000.0,
+"u": "$",
+"calc": "506000+6400*5",
+"hint": "Add 5 months.",
+"why": "$506,000 + $32,000 = $538,000."
+},
+{
+"id": "9-4-t4",
+"q": "The home sells for $40,000 less. New end debt?",
+"n": 578000.0,
+"u": "$",
+"calc": "538000+40000",
+"hint": "Less sale money means more debt.",
+"why": "$538,000 + $40,000 = $578,000."
+},
+{
+"id": "9-4-t5",
+"q": "Which loan must the client afford for 30 years?",
+"o": [
+"The end debt",
+"The peak debt",
+"The old loan",
+"The costs"
+],
+"hint": "What stays?",
+"why": "The end debt is the long-term loan."
+},
+{
+"id": "9-4-t6",
+"q": "The home has been listed for 7 months with no offers. What do you advise?",
+"o": [
+"Review the price and plan with the agent before the bridge runs out",
+"Wait and hope",
+"Borrow more",
+"Stop paying"
+],
+"hint": "Act early.",
+"why": "The time limit is getting close."
+},
+{
+"id": "9-4-t7",
+"q": "Peak $980,000, both homes $1,180,000. Peak LVR?",
+"n": 83.05,
+"u": "%",
+"calc": "980000/1180000*100",
+"hint": "Peak ÷ values.",
+"why": "$980,000 ÷ $1,180,000 = 83.05%."
+},
+{
+"id": "9-4-t8",
+"q": "Does that meet Kurrajong’s 80% rule?",
+"o": [
+"No",
+"Yes",
+"Only if open",
+"Only if fixed"
+],
+"hint": "83 against 80.",
+"why": "It is about 3% over."
+}
+]
+},
+{
+"id": "9-5",
+"title": "SMSF lending after the 2026 change",
+"topic": "smsf",
+"mins": 80,
+"goal": "Know what a super fund can still borrow for, and what it cannot.",
+"lesson": [
+{
+"h": "What an SMSF is",
+"p": [
+"A **self-managed super fund** lets its members run their own super. The **trustees** make the decisions. It exists for one reason: **retirement**. That is the **sole purpose test**."
+]
+},
+{
+"h": "The big change",
+"p": [
+"A super fund can borrow only through a **limited recourse borrowing arrangement** (LRBA). Since **10 August 2026**, a new LRBA to buy real property can be used only for **business real property**. That means property used in a business, such as a shop, office or workshop.",
+"So a **new** SMSF loan to buy a house or unit to rent out is **not allowed**. Loans already in place before that date can stay, and the ATO says refinancing them is not affected."
+]
+},
+{
+"h": "Limited recourse",
+"p": [
+"If the fund cannot pay, the lender can take **only that property**, not the rest of the super. So lenders ask for lower LVRs and often personal guarantees."
+]
+},
+{
+"h": "How it is held",
+"p": [
+"A separate **holding trust** (also called a bare trust) owns the property until the loan is paid off. Names on the contract must be right **before** signing. Fixing them later can be costly."
+]
+},
+{
+"h": "Rules to remember",
+"p": [
+"One single asset per loan. No big improvements with borrowed money. Members cannot live in it. A member’s business **can** rent business property from the fund, at market rent."
+]
+},
+{
+"h": "Your limits",
+"p": [
+"Do not advise anyone to set up an SMSF or buy through it. That is **financial advice**. Send them to a licensed adviser, an accountant and a solicitor."
+]
+}
+],
+"example": {
+"h": "Can it be done?",
+"p": [
+"**A.** Fund wants to borrow for a rental unit in 2027. **No:** not business real property.",
+"**B.** Fund wants to borrow for a workshop that a member’s business will rent at market rent. **Possible:** check LVR, rent, contributions and cash left.",
+"**C.** Fund has a 2023 loan on a rental house and wants a better rate. **Possible:** it is a refinance of an existing arrangement."
+],
+"check": "Three questions: what type of property, when did the loan start, and who will use it?"
+},
+"glossary": [
+[
+"SMSF",
+"Self-managed super fund."
+],
+[
+"LRBA",
+"Limited recourse borrowing arrangement: how a super fund may borrow."
+],
+[
+"Business real property",
+"Property used wholly and only in a business."
+],
+[
+"Holding trust",
+"The trust that holds the property while the loan exists. Also called a bare trust."
+],
+[
+"Sole purpose test",
+"The fund must exist only to provide retirement benefits."
+],
+[
+"Limited recourse",
+"The lender can claim only the property, not other assets."
+],
+[
+"Arm’s length",
+"At normal market terms, as between strangers."
+]
+],
+"practice": [
+{
+"id": "9-5-p1",
+"q": "In 2027 a fund wants a new loan to buy a holiday unit to rent out. What is the answer?",
+"o": [
+"Not allowed under the rules since 10 August 2026",
+"Allowed at 80%",
+"Allowed if the members use it",
+"Allowed with LMI"
+],
+"hint": "Business real property?",
+"why": "A holiday unit is residential."
+},
+{
+"id": "9-5-p2",
+"q": "A fund has had a loan on a rental house since 2022. Can it refinance?",
+"o": [
+"Generally yes, because existing arrangements are not affected",
+"No, it must be sold",
+"Only to a credit card",
+"Only if empty"
+],
+"hint": "It started before the change.",
+"why": "The ATO says refinancing an earlier LRBA is not affected."
+},
+{
+"id": "9-5-p3",
+"q": "A workshop costs $640,000. The lender allows 65%. Largest loan?",
+"n": 416000.0,
+"u": "$",
+"calc": "640000*.65",
+"hint": "× 65%.",
+"why": "$640,000 × 65% = $416,000."
+},
+{
+"id": "9-5-p4",
+"q": "The fund has $310,000. After the $224,000 deposit and $38,000 costs, what is left?",
+"n": 48000.0,
+"u": "$",
+"calc": "310000-224000-38000",
+"hint": "Take both off.",
+"why": "$310,000 − $262,000 = $48,000."
+}
+],
+"whys": [
+{
+"id": "9-5-w1",
+"q": "Why do lenders want lower LVRs for SMSF loans?",
+"model": "Because the loan is limited recourse, if it fails the lender can take only that one property and nothing else in the fund. So it needs a bigger cushion in the property to be safe.",
+"checks": [
+"Says limited recourse",
+"Says what the lender can take",
+"Ends with a bigger cushion"
+]
+},
+{
+"id": "9-5-w2",
+"q": "A client asks: ‘Should I set up a super fund to buy my shop?’ What do you say, and why?",
+"model": "I would say that I cannot advise on that, because it is financial advice about super. A licensed adviser, accountant and solicitor should look at it first. I can explain how lenders assess such a loan once they have that advice.",
+"checks": [
+"Says you cannot advise",
+"Names who can",
+"Says what you can help with"
+]
+}
+],
+"cheat": [
+"New LRBA for real property: business real property only, since 10 August 2026.",
+"Older residential LRBAs can stay, and can be refinanced.",
+"Holding trust and names right before signing.",
+"Cash left in the fund matters.",
+"Do not give super advice. Refer."
+],
+"links": [
+[
+"ATO: changes to LRBAs",
+"https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/self-managed-super-funds-smsf/smsf-investing/restrictions-on-smsf-investments/smsf-borrowing-restrictions/limited-recourse-borrowing-arrangements/changes-to-limited-recourse-borrowing-arrangements"
+],
+[
+"Moneysmart: self-managed super",
+"https://moneysmart.gov.au"
+]
+],
+"test": [
+{
+"id": "9-5-t1",
+"q": "From what date do the new SMSF borrowing rules apply?",
+"o": [
+"10 August 2026",
+"1 July 2027",
+"12 May 2026",
+"1 January 2021"
+],
+"hint": "Mid-2026.",
+"why": "New arrangements from that date face the new limit."
+},
+{
+"id": "9-5-t2",
+"q": "Which could a fund borrow to buy today?",
+"o": [
+"An office rented to a dentist",
+"A house for a member’s son",
+"A unit to rent to students",
+"A beach house"
+],
+"hint": "Used in a business.",
+"why": "An office used by a dental business is business property."
+},
+{
+"id": "9-5-t3",
+"q": "A member’s business will rent the fund’s warehouse. What rent is right?",
+"o": [
+"Market rent, paid on time",
+"Free",
+"Half price",
+"Whatever they like"
+],
+"hint": "Arm’s length.",
+"why": "Dealings must be on normal terms."
+},
+{
+"id": "9-5-t4",
+"q": "Can a member live in the fund’s property?",
+"o": [
+"No",
+"Yes",
+"Only on weekends",
+"Only if retired soon"
+],
+"hint": "Sole purpose.",
+"why": "The property is for retirement savings, not present use."
+},
+{
+"id": "9-5-t5",
+"q": "Value $780,000, LVR 70%. Largest loan?",
+"n": 546000.0,
+"u": "$",
+"calc": "780000*.7",
+"hint": "× 70%.",
+"why": "$780,000 × 70% = $546,000."
+},
+{
+"id": "9-5-t6",
+"q": "Yearly rent $52,000 and contributions $30,000. Yearly loan repayments $61,000 and fund costs $9,000. What is left?",
+"n": 12000.0,
+"u": "$",
+"calc": "82000-70000",
+"hint": "In minus out.",
+"why": "$82,000 − $70,000 = $12,000."
+},
+{
+"id": "9-5-t7",
+"q": "What does ‘limited recourse’ protect?",
+"o": [
+"The fund’s other assets",
+"The lender’s profit",
+"The tenant",
+"The valuer"
+],
+"hint": "Who is limited?",
+"why": "The lender cannot reach beyond that property."
+},
+{
+"id": "9-5-t8",
+"q": "The contract was signed in the member’s own name. What do you do?",
+"o": [
+"Stop and send them to their solicitor now",
+"Carry on",
+"Cross out the name",
+"Ignore it"
+],
+"hint": "Names must be right.",
+"why": "The structure may be wrong and costly to fix."
+}
+]
+},
+{
+"id": "9-6",
+"title": "First home schemes",
+"topic": "firsthome",
+"mins": 75,
+"goal": "Explain the main schemes, and check where the limits are.",
+"lesson": [
+{
+"h": "The 5% Deposit Scheme",
+"p": [
+"The government guarantees part of the loan, so the buyer pays **no LMI** with a **5%** deposit. Single parents and legal guardians may need only **2%**. Since 1 October 2025 there are **no income limits** and no limit on places. There **are** property price caps, and buyers must live in the home."
+]
+},
+{
+"h": "Help to Buy",
+"p": [
+"The government buys a **share** of the home: up to **30%** of an existing home or **40%** of a new one. The buyer needs at least **2%**. There **are** income limits, which for 2026–27 are **$103,000** for one person and **$165,000** for couples and single parents, and price caps."
+]
+},
+{
+"h": "State help",
+"p": [
+"States have their own **stamp duty** savings and **First Home Owner Grants**. These differ and change often. Always check the state’s own website on the day."
+]
+},
+{
+"h": "It is not free money",
+"p": [
+"A 5% deposit means a 95% loan: bigger repayments and a thin cushion. With Help to Buy, the government shares in the gain when the home is sold."
+]
+},
+{
+"h": "Your checks",
+"p": [
+"Citizen or permanent resident? Owned before? Will they live there? Under the price cap? Does the lender take part? Do they pass serviceability?"
+]
+}
+],
+"example": {
+"h": "Two paths for Asha",
+"p": [
+"Price **$600,000**. Savings after costs **$30,000**. Income **$98,000**.",
+"**5% Deposit Scheme:** deposit $30,000 = **5%**. Loan **$570,000**. No LMI.",
+"**Help to Buy, 30% share:** government $180,000. Loan: $600,000 − $180,000 − $30,000 = **$390,000**. Much lower repayment, but she owns 70%.",
+"Which is best depends on her income, her plans and what she can afford."
+],
+"check": "Never quote a price cap from memory. Open the official page and save a copy to the file."
+},
+"glossary": [
+[
+"Guarantee (scheme)",
+"The government promises to cover part of a lender’s loss."
+],
+[
+"Shared equity",
+"Someone else owns part of the home with the buyer."
+],
+[
+"Price cap",
+"The highest price allowed under a scheme."
+],
+[
+"First Home Owner Grant",
+"A state payment to some first home buyers."
+]
+],
+"practice": [
+{
+"id": "9-6-p1",
+"q": "Price $540,000. What is a 5% deposit?",
+"n": 27000.0,
+"u": "$",
+"calc": "540000*.05",
+"hint": "5%.",
+"why": "$540,000 × 5% = $27,000."
+},
+{
+"id": "9-6-p2",
+"q": "Help to Buy, 40% share of a new $620,000 home. Government share?",
+"n": 248000.0,
+"u": "$",
+"calc": "620000*.4",
+"hint": "40%.",
+"why": "$620,000 × 40% = $248,000."
+},
+{
+"id": "9-6-p3",
+"q": "With a $14,000 deposit, what loan is left?",
+"n": 358000.0,
+"u": "$",
+"calc": "620000-248000-14000",
+"hint": "Price − share − deposit.",
+"why": "$620,000 − $248,000 − $14,000 = $358,000."
+},
+{
+"id": "9-6-p4",
+"q": "Which scheme has income limits?",
+"o": [
+"Help to Buy",
+"The 5% Deposit Scheme",
+"Both",
+"Neither"
+],
+"hint": "One was changed in October 2025.",
+"why": "The 5% scheme dropped its income limits. Help to Buy has them."
+}
+],
+"whys": [
+{
+"id": "9-6-w1",
+"q": "A client says: ‘The scheme means I do not need to save.’ How do you reply?",
+"model": "You still need at least 5%, plus money for costs such as legal fees and maybe stamp duty. The loan would be 95% of the price, so the repayments are bigger and there is little room if prices fall. Let’s check you can afford it comfortably.",
+"checks": [
+"Says a deposit and costs are needed",
+"Says the loan is large",
+"Ends with affordability"
+]
+},
+{
+"id": "9-6-w2",
+"q": "Why must you check a scheme’s rules on the day?",
+"model": "Because price caps, income limits and places change, an old figure could lead a client to sign for a home that does not qualify. Checking the official page and saving a copy protects the client and the file.",
+"checks": [
+"Says rules change",
+"Says what could go wrong",
+"Mentions the official source"
+]
+}
+],
+"cheat": [
+"5% scheme: no LMI, no income limit, price caps, live there.",
+"Help to Buy: shared equity, income limits and price caps.",
+"State duty savings and grants: check that state’s site.",
+"Small deposit = big loan. Test serviceability.",
+"Save a copy of the rules you used."
+],
+"links": [
+[
+"First Home Buyers (Australian Government)",
+"https://firsthomebuyers.gov.au"
+],
+[
+"Housing Australia",
+"https://www.housingaustralia.gov.au"
+]
+],
+"test": [
+{
+"id": "9-6-t1",
+"q": "Price $710,000. Minimum 5% deposit?",
+"n": 35500.0,
+"u": "$",
+"calc": "710000*.05",
+"hint": "5%.",
+"why": "$710,000 × 5% = $35,500."
+},
+{
+"id": "9-6-t2",
+"q": "Price $480,000, single parent at 2%. Deposit?",
+"n": 9600.0,
+"u": "$",
+"calc": "480000*.02",
+"hint": "2%.",
+"why": "$480,000 × 2% = $9,600."
+},
+{
+"id": "9-6-t3",
+"q": "What does the 5% scheme save the buyer?",
+"o": [
+"Lenders mortgage insurance",
+"All stamp duty",
+"Interest",
+"Legal fees"
+],
+"hint": "The guarantee replaces it.",
+"why": "The government guarantee takes the place of LMI."
+},
+{
+"id": "9-6-t4",
+"q": "A couple earns $172,000 together. Help to Buy for 2026–27?",
+"o": [
+"Over the $165,000 limit",
+"Under the limit",
+"No limit applies",
+"Only if renting"
+],
+"hint": "Compare.",
+"why": "They earn $7,000 too much."
+},
+{
+"id": "9-6-t5",
+"q": "A buyer wants to rent the home out straight away. What about the 5% scheme?",
+"o": [
+"It does not fit, because buyers must live in the home",
+"Fine",
+"Only in June",
+"Needs LMI"
+],
+"hint": "For living in.",
+"why": "The scheme is for owner-occupiers."
+},
+{
+"id": "9-6-t6",
+"q": "Under shared equity, the home is later sold for more. Who gains?",
+"o": [
+"Both the owner and the government, by share",
+"Only the owner",
+"Only the lender",
+"The agent"
+],
+"hint": "Shares.",
+"why": "The government gets its share of the sale."
+},
+{
+"id": "9-6-t7",
+"q": "Where do you find a price cap?",
+"o": [
+"The official scheme website",
+"A friend",
+"An old email",
+"A property ad"
+],
+"hint": "Official, today.",
+"why": "Caps differ by place and can change."
+},
+{
+"id": "9-6-t8",
+"q": "A client fits the scheme but fails serviceability by $300. What is true?",
+"o": [
+"The scheme does not fix it",
+"They are approved anyway",
+"The government pays the $300",
+"LMI fixes it"
+],
+"hint": "Guarantee or income?",
+"why": "They still need to afford the loan."
+}
+]
+},
+{
+"id": "9-7",
+"title": "A whole specialist file",
+"topic": "nearprime",
+"mins": 90,
+"goal": "Work through a file with more than one specialist issue.",
+"lesson": [
+{
+"h": "Slow down and sort",
+"p": [
+"Complex files feel messy because issues are mixed. Give each its own line: **issue, rule, evidence, answer**. Then look for a lender that accepts **all** of them together."
+]
+},
+{
+"h": "One lender, all rules",
+"p": [
+"A lender may accept the defaults, but not the postcode. Another takes the postcode, but not the income type. Make a small grid."
+]
+},
+{
+"h": "Cost it honestly",
+"p": [
+"Show the client the yearly cost of the specialist loan against a prime one, and the plan to move back."
+]
+},
+{
+"h": "Know when to refer",
+"p": [
+"Tax, super, legal, hardship. Write down whom you referred them to."
+]
+}
+],
+"example": {
+"h": "A lender grid",
+"p": [
+"Client: paid default $900, 11 months self-employed, 72% LVR.",
+"**Kurrajong:** default yes, self-employed **no** (2 years). **Harbourline:** self-employed **no**. **Saltbush:** default yes, alt doc needs **12 months**, so not yet.",
+"**Answer:** wait one month, then Saltbush. Use the month to get four BAS ready."
+],
+"check": "The grid must have a yes in every row for the lender you choose."
+},
+"glossary": [
+[
+"Lender grid",
+"A table of issues against lenders’ rules."
+],
+[
+"Refer",
+"Send a client to another professional."
+]
+],
+"practice": [
+{
+"id": "9-7-p1",
+"q": "What are Kai’s sales for the year, without GST?",
+"n": 290000.0,
+"u": "$",
+"calc": "(71500+77000+82500+88000)/1.1",
+"hint": "Add four G1 figures, ÷ 1.1.",
+"why": "$319,000 ÷ 1.1 = $290,000."
+},
+{
+"id": "9-7-p2",
+"q": "He declares $110,000. What percentage of sales is that?",
+"n": 37.93,
+"u": "%",
+"calc": "110000/290000*100",
+"hint": "÷ sales without GST.",
+"why": "$110,000 ÷ $290,000 = 37.93%."
+},
+{
+"id": "9-7-p3",
+"q": "What is the LVR on the lower value?",
+"n": 77.5,
+"u": "%",
+"calc": "434000/560000*100",
+"hint": "Price or valuation?",
+"why": "$434,000 ÷ $560,000 = 77.5%."
+},
+{
+"id": "9-7-p4",
+"q": "Which lender accepts his income type, default and LVR together?",
+"o": [
+"Saltbush",
+"Kurrajong",
+"Harbourline",
+"None"
+],
+"hint": "14 months of ABN, paid default, 77.5%.",
+"why": "Saltbush takes alt doc after 12 months, and paid defaults to 80%."
+},
+{
+"id": "9-7-p5",
+"q": "Saltbush costs 1.6% more than prime. What is that a year on his loan?",
+"n": 6944.0,
+"u": "$",
+"calc": "434000*.016",
+"hint": "× 1.6%.",
+"why": "$434,000 × 1.6% = $6,944."
+}
+],
+"whys": [
+{
+"id": "9-7-w1",
+"q": "Write Kai’s exit plan.",
+"model": "Finish the FY27 tax return by October 2027, so there are two years of trading on record by late 2027. Keep every repayment on time. Then review the loan with a prime lender around November 2027, which could save about $6,900 a year.",
+"checks": [
+"Names the tax returns or trading time",
+"Mentions clean repayments",
+"Gives a date",
+"Gives the saving"
+]
+},
+{
+"id": "9-7-w2",
+"q": "Explain Kai’s default as a mitigant.",
+"model": "Kai has a $1,150 default from March 2024, but it was a power bill in a shared house after he moved out, and he paid it in full in April 2024. He has 24 months of perfect repayments since, so it looks like a one-off.",
+"checks": [
+"Names the problem",
+"Uses ‘but’ and facts",
+"Ends with a conclusion"
+]
+}
+],
+"cheat": [
+"Issue, rule, evidence, answer: one line each.",
+"Grid: issues against lenders.",
+"Cost a year against prime.",
+"Exit plan with a date.",
+"Refer tax, super, legal and hardship."
+],
+"links": [
+[
+"ASIC: RG 273",
+"https://asic.gov.au/regulatory-resources/find-a-document/regulatory-guides/rg-273-mortgage-brokers-best-interests-duty/"
+]
+],
+"test": [
+{
+"id": "9-7-t1",
+"q": "What is a lender grid for?",
+"o": [
+"Finding a lender that accepts every issue at once",
+"Ranking logos",
+"Listing commissions",
+"Setting rates"
+],
+"hint": "All rows yes.",
+"why": "One ‘no’ can stop the deal."
+},
+{
+"id": "9-7-t2",
+"q": "Lender A accepts the income, not the postcode. Lender B accepts both. Lender C accepts the postcode only. Who?",
+"o": [
+"B",
+"A",
+"C",
+"None"
+],
+"hint": "Both needed.",
+"why": "Only B says yes to all."
+},
+{
+"id": "9-7-t3",
+"q": "A specialist loan costs 1.2% more on $530,000. Extra a year?",
+"n": 6360.0,
+"u": "$",
+"calc": "530000*.012",
+"hint": "× 1.2%.",
+"why": "$530,000 × 1.2% = $6,360."
+},
+{
+"id": "9-7-t4",
+"q": "A client has an SMSF question, a tax question and a loan question. Which do you answer?",
+"o": [
+"The loan question. Refer the other two",
+"All three",
+"None",
+"The tax one"
+],
+"hint": "Your licence.",
+"why": "Stay within your role."
+},
+{
+"id": "9-7-t5",
+"q": "A file has five issues. What is the best layout?",
+"o": [
+"One line each: issue, rule, evidence, answer",
+"One long paragraph",
+"Only the worst one",
+"A phone call"
+],
+"hint": "Easy to check.",
+"why": "The assessor can tick them off."
+},
+{
+"id": "9-7-t6",
+"q": "When is waiting the best advice?",
+"o": [
+"When a short wait meets a better lender’s rule",
+"Never",
+"Always",
+"When you are busy"
+],
+"hint": "Time can fix some things.",
+"why": "A month or two may open a cheaper loan."
+},
+{
+"id": "9-7-t7",
+"q": "Refinancing to prime later saves $6,944 a year and costs $1,736. Months to recover?",
+"n": 3.0,
+"u": "$",
+"calc": "1736/(6944/12)",
+"hint": "Cost ÷ monthly saving.",
+"why": "$6,944 ÷ 12 = $578.67 a month. $1,736 ÷ $578.67 = $3 months."
+},
+{
+"id": "9-7-t8",
+"q": "Which client sentence is clearest?",
+"o": [
+"‘This loan costs about $6,900 more a year. Here is how we get you off it.’",
+"‘You are near prime.’",
+"‘It is a specialist product with a risk margin.’",
+"‘Trust me.’"
+],
+"hint": "Cost and plan.",
+"why": "It is honest and shows a way forward."
+}
+],
+"file": "F17"
+}
+],
+"exam": {
+"id": "9-exam",
+"title": "Specialist exam",
+"minutes": 55,
+"file": "F18",
+"questions": [
+{
+"id": "9-x1",
+"topic": "nearprime",
+"q": "Which makes a past problem easier to accept?",
+"o": [
+"It had a clear cause that has ended",
+"It is recent",
+"It is unpaid",
+"It keeps happening"
+],
+"hint": "Life event.",
+"why": "A finished cause with proof lowers the risk."
+},
+{
+"id": "9-x2",
+"topic": "nearprime",
+"q": "1.7% more on $350,000. Extra a year?",
+"n": 5950.0,
+"u": "$",
+"calc": "350000*.017",
+"hint": "× 1.7%.",
+"why": "$350,000 × 1.7% = $5,950."
+},
+{
+"id": "9-x3",
+"topic": "investor",
+"q": "Rent $575 a week at 80%. Counted a month?",
+"n": 1993.33,
+"u": "$",
+"calc": "575*52*.8/12",
+"hint": "Year, shade, month.",
+"why": "$575 × 52 × 80% ÷ 12 = $1,993.33."
+},
+{
+"id": "9-x4",
+"topic": "investor",
+"q": "From 1 July 2027, losses on which purchase generally cannot reduce tax on wages?",
+"o": [
+"An established unit bought in September 2026",
+"A new build bought in 2027",
+"A house held since 2019",
+"A shop"
+],
+"hint": "Established, after May 2026.",
+"why": "It was bought after the cut-off and is not a new build."
+},
+{
+"id": "9-x5",
+"topic": "construction",
+"q": "Contract $360,000, 8% contingency?",
+"n": 28800.0,
+"u": "$",
+"calc": "360000*.08",
+"hint": "8%.",
+"why": "$360,000 × 8% = $28,800."
+},
+{
+"id": "9-x6",
+"topic": "construction",
+"q": "When is a stage payment made?",
+"o": [
+"After the stage is finished and checked",
+"Before it starts",
+"When the builder asks",
+"At the end only"
+],
+"hint": "Never ahead.",
+"why": "Pay for finished work."
+},
+{
+"id": "9-x7",
+"topic": "bridging",
+"q": "Old loan $220,000, purchase $880,000, costs $48,000, cash $20,000. Peak debt?",
+"n": 1128000.0,
+"u": "$",
+"calc": "1128000",
+"hint": "Add, minus cash.",
+"why": "$220,000 + $880,000 + $48,000 − $20,000 = $1,128,000."
+},
+{
+"id": "9-x8",
+"topic": "bridging",
+"q": "Net sale money $690,000. End debt?",
+"n": 438000.0,
+"u": "$",
+"calc": "1128000-690000",
+"hint": "Peak minus sale.",
+"why": "$1,128,000 − $690,000 = $438,000."
+},
+{
+"id": "9-x9",
+"topic": "smsf",
+"q": "A new SMSF loan in 2027 can buy:",
+"o": [
+"A warehouse used in a business",
+"A rental house",
+"A holiday unit",
+"A home for a member"
+],
+"hint": "Business real property.",
+"why": "Residential purchases are no longer allowed with a new LRBA."
+},
+{
+"id": "9-x10",
+"topic": "firsthome",
+"q": "Which needs the government to own a share?",
+"o": [
+"Help to Buy",
+"5% Deposit Scheme",
+"LMI",
+"A guarantor loan"
+],
+"hint": "Shared equity.",
+"why": "Help to Buy is shared equity."
+},
+{
+"id": "9-x11",
+"topic": "investor",
+"file": 1,
+"q": "In the file, what is the total of the two existing loans?",
+"n": 735000.0,
+"u": "$",
+"calc": "395000+340000",
+"hint": "Read the schedule.",
+"why": "$395,000 + $340,000 = $735,000."
+},
+{
+"id": "9-x12",
+"topic": "investor",
+"file": 1,
+"q": "What is the counted rent a month from both, at 80%?",
+"n": 3674.67,
+"u": "$",
+"calc": "1060*52*.8/12",
+"hint": "Add the weekly rents.",
+"why": "$1,060 × 52 × 80% ÷ 12 = $3,674.67."
+},
+{
+"id": "9-x13",
+"topic": "investor",
+"file": 1,
+"q": "Both loans test at $6,180.28 a month in total. What is the monthly cost after rent?",
+"n": 2505.61,
+"u": "$",
+"calc": "6180.28-3674.67",
+"hint": "Tested repayments minus counted rent.",
+"why": "$6,180.28 − $3,674.67 = $2,505.61."
+},
+{
+"id": "9-x14",
+"topic": "investor",
+"file": 1,
+"q": "How much equity could be released at 80% from Unit 1?",
+"n": 77000.0,
+"u": "$",
+"calc": "590000*.8-395000",
+"hint": "80% minus the loan.",
+"why": "$472,000 − $395,000 = $77,000."
+},
+{
+"id": "9-x15",
+"topic": "investor",
+"file": 1,
+"q": "What would the DTI be? (Existing loans, new loan, card limit, on gross income including full rent. 2 decimals)",
+"n": 5.1,
+"u": "#",
+"calc": "(735000+480000+10000)/(185000+55120)",
+"hint": "Add debts, then income plus yearly rent.",
+"why": "$1,225,000 ÷ $240,120 = 5.1 times."
+},
+{
+"id": "9-x16",
+"topic": "investor",
+"file": 1,
+"q": "What do you tell them about the new unit and tax?",
+"o": [
+"It is established and bought after the cut-off, so ask the accountant about losses from July 2027",
+"Nothing changes",
+"They will save $10,000",
+"Losses are banned"
+],
+"hint": "Type and date.",
+"why": "It is caught by the new rules from 1 July 2027."
+},
+{
+"id": "9-x17",
+"topic": "investor",
+"file": 1,
+"q": "What is the concentration risk?",
+"o": [
+"All three units would be in the same tower",
+"They have two jobs",
+"They have a card",
+"The rent is weekly"
+],
+"hint": "Look at the addresses.",
+"why": "One building, three units."
+},
+{
+"id": "9-x18",
+"topic": "smsf",
+"file": 1,
+"q": "They ask if their super fund could borrow to buy the unit instead. What do you say?",
+"o": [
+"No, a new fund loan cannot buy residential property. Refer super questions to an adviser",
+"Yes, easily",
+"Yes, at 90%",
+"Only if they live in it"
+],
+"hint": "10 August 2026.",
+"why": "Since that date it must be business real property."
+}
+]
+},
+"files": {
+"F17": {
+"title": "File 17: Kai Turner",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Applicant: Kai Turner, 31, single",
+"Purpose: buy a home"
+],
+"rows": [
+[
+"Price",
+"$565,000"
+],
+[
+"Loan wanted",
+"$434,000"
+],
+[
+"Work",
+"Sole trader tiler, ABN and GST for 14 months"
+],
+[
+"Income declared",
+"$110,000"
+],
+[
+"Tax returns",
+"FY26 lodged, 7 months of trading only"
+]
+],
+"note": "Kurrajong: self-employed 2 years. Harbourline: self-employed 2 years. Saltbush: alt doc from 12 months, paid defaults to 80% LVR."
+},
+{
+"name": "BAS",
+"head": "BAS summary",
+"meta": [
+"Four quarters to 31 December 2026"
+],
+"table": {
+"cols": [
+"Quarter",
+"G1 including GST",
+"GST on sales"
+],
+"rows": [
+[
+"Jan to Mar 2026",
+"71,500",
+"6,500"
+],
+[
+"Apr to Jun 2026",
+"77,000",
+"7,000"
+],
+[
+"Jul to Sep 2026",
+"82,500",
+"7,500"
+],
+[
+"Oct to Dec 2026",
+"88,000",
+"8,000"
+]
+]
+}
+},
+{
+"name": "Credit report",
+"head": "Credit report summary",
+"meta": [
+"6 January 2027"
+],
+"rows": [
+[
+"Default",
+"$1,150, electricity, March 2024, paid April 2024"
+],
+[
+"Repayment history",
+"24 months of 0"
+],
+[
+"Client note",
+"Shared house bill left in his name after he moved out"
+]
+]
+},
+{
+"name": "Valuation",
+"head": "Valuation summary",
+"meta": [
+"Prepared for training"
+],
+"rows": [
+[
+"Valuation",
+"$560,000"
+],
+[
+"Ratings",
+"All 2 or 3"
+]
+]
+}
+]
+},
+"F18": {
+"title": "File 18: Owen and Fay Mercer",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Applicants: Owen (45) and Fay Mercer (43)",
+"Purpose: buy a third investment unit"
+],
+"rows": [
+[
+"Gross income",
+"$185,000 a year together, PAYG"
+],
+[
+"Credit card",
+"Limit $10,000"
+],
+[
+"New unit",
+"Unit 1107, 20 Harbour Lane, established, contract signed 8 January 2027"
+],
+[
+"Price",
+"$600,000"
+],
+[
+"New loan wanted",
+"$480,000"
+]
+]
+},
+{
+"name": "Property schedule",
+"head": "Existing properties",
+"meta": [
+"January 2027"
+],
+"table": {
+"cols": [
+"Property",
+"Value",
+"Loan",
+"Rent a week"
+],
+"rows": [
+[
+"Unit 402, 20 Harbour Lane",
+"590,000",
+"395,000",
+"560"
+],
+[
+"Unit 815, 20 Harbour Lane",
+"515,000",
+"340,000",
+"500"
+]
+]
+}
+},
+{
+"name": "Lender figures",
+"head": "Training figures",
+"meta": [
+"Kurrajong Bank"
+],
+"rows": [
+[
+"Existing loans tested as P&I at 9.5%",
+"$6,180.28 a month in total"
+],
+[
+"Rent counted",
+"80%"
+],
+[
+"Notes",
+"Market risk 4 on the last valuation of Unit 815"
+]
+]
+}
+]
+}
+}
+}

@@ -1,0 +1,2196 @@
+{
+"id": 8,
+"title": "Business income",
+"intro": "From zero to confident with profit and loss, tax returns, companies, trusts and alt doc.",
+"chapters": [
+{
+"id": "8-1",
+"title": "Business structures",
+"topic": "structure",
+"mins": 80,
+"goal": "Know who earns the money, who owes the debts and which documents to ask for.",
+"lesson": [
+{
+"h": "Four common structures",
+"p": [
+"**Sole trader:** one person and the business are the same. **Partnership:** two or more share the profit. **Company:** a separate legal person, with **directors** who run it and **shareholders** who own it. **Trust:** a **trustee** holds the business for the **beneficiaries**."
+]
+},
+{
+"h": "Why it matters to a lender",
+"p": [
+"The structure decides where the income shows, who is responsible for debts, and who may need to sign a guarantee."
+]
+},
+{
+"h": "How long trading",
+"p": [
+"Look up the **ABN** and the **GST** registration date. **Training rule:** Kurrajong wants **2 years** of trading. A new business is less certain, even with a good first year."
+]
+},
+{
+"h": "What to ask for",
+"p": [
+"**Sole trader:** 2 years of personal tax returns and **notices of assessment** (NOA). **Company or trust:** also 2 years of business tax returns and financial statements. Plus recent **BAS** to show that trade is still going well."
+]
+},
+{
+"h": "The NOA",
+"p": [
+"The NOA comes from the ATO. It proves that the tax return was really lodged and shows any tax debt. A return without an NOA proves little."
+]
+}
+],
+"example": {
+"h": "Who is Lou?",
+"p": [
+"Lou says: ‘I own a café.’ The search shows **Lou’s Corner Pty Ltd**. Lou is the only director and owns 100 of 100 shares.",
+"So it is a **company**. Lou may have wages, dividends and a share of the company’s profit. Ask for 2 years of **both** company and personal returns, both NOAs, and recent BAS. The company’s debts matter too."
+],
+"check": "‘I own a business’ is not an answer. Find the legal name, then the structure."
+},
+"glossary": [
+[
+"Sole trader",
+"A person who runs a business in their own name."
+],
+[
+"Company",
+"A separate legal entity owned by shareholders."
+],
+[
+"Director",
+"A person who runs a company."
+],
+[
+"Trust",
+"An arrangement where a trustee holds assets for others."
+],
+[
+"Beneficiary",
+"Someone who can receive income from a trust."
+],
+[
+"ABN",
+"Australian Business Number."
+],
+[
+"NOA",
+"Notice of assessment: the ATO’s letter after a tax return."
+],
+[
+"BAS",
+"Business activity statement: a regular report of sales and GST to the ATO."
+]
+],
+"practice": [
+{
+"id": "8-1-p1",
+"q": "A business name ends in ‘Pty Ltd’. What is it?",
+"o": [
+"A company",
+"A sole trader",
+"A trust",
+"A charity"
+],
+"hint": "Proprietary limited.",
+"why": "Pty Ltd means a private company."
+},
+{
+"id": "8-1-p2",
+"q": "Which document proves a tax return was lodged?",
+"o": [
+"Notice of assessment",
+"Payslip",
+"Invoice",
+"Business card"
+],
+"hint": "It comes from the ATO.",
+"why": "The NOA is the ATO’s result."
+},
+{
+"id": "8-1-p3",
+"q": "A sole trader registered the ABN 9 months ago. Kurrajong wants 2 years. What is the answer today?",
+"o": [
+"It does not meet this rule yet",
+"It passes",
+"It passes at half income",
+"It is a company"
+],
+"hint": "9 months or 24?",
+"why": "Look for another policy, such as alt doc with 12 months, or wait."
+},
+{
+"id": "8-1-p4",
+"q": "A client owns 50 of 100 shares in a company. What share of it is theirs?",
+"o": [
+"50%",
+"100%",
+"25%",
+"None"
+],
+"hint": "Shares owned ÷ total.",
+"why": "They own half, so usually only half of the profit can be considered."
+}
+],
+"whys": [
+{
+"id": "8-1-w1",
+"q": "Why does a lender ask for company returns when the client already has a payslip from their own company?",
+"model": "Because the client controls the company, they can set their own wage. The company might be losing money or hold debts that the payslip does not show, so the lender checks that the business can keep paying.",
+"checks": [
+"Says the client controls the wage",
+"Says the company may hide losses or debts",
+"Ends with checking the business"
+]
+},
+{
+"id": "8-1-w2",
+"q": "Why do lenders want two years of trading?",
+"model": "Because one year could be lucky or unlucky. Two years show whether income is steady, rising or falling, and many businesses close early. So a longer record gives more confidence that the income will continue.",
+"checks": [
+"Says one year may not be typical",
+"Says two years show a trend",
+"Ends with confidence"
+]
+}
+],
+"cheat": [
+"Legal name first, then structure.",
+"Sole trader: 2 personal returns and NOAs.",
+"Company or trust: add business returns and financials.",
+"NOA proves lodgement and shows tax debt.",
+"Check ABN and GST dates."
+],
+"links": [
+[
+"Australian Business Register: ABN Lookup",
+"https://abr.business.gov.au"
+],
+[
+"ASIC",
+"https://asic.gov.au"
+]
+],
+"test": [
+{
+"id": "8-1-t1",
+"q": "Who is legally separate from the owner?",
+"o": [
+"A company",
+"A sole trader",
+"A handyman with an ABN",
+"Nobody"
+],
+"hint": "Its own legal person.",
+"why": "A company is separate from its shareholders."
+},
+{
+"id": "8-1-t2",
+"q": "Who runs a trust’s assets?",
+"o": [
+"The trustee",
+"The beneficiary",
+"The accountant",
+"The bank"
+],
+"hint": "It is in the name.",
+"why": "The trustee holds and manages them."
+},
+{
+"id": "8-1-t3",
+"q": "What do you ask for from a company director?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Company tax returns and financials",
+"Personal tax returns",
+"Notices of assessment",
+"School reports",
+"The company’s logo"
+],
+"hint": "Both sides.",
+"why": "You need the company and the person."
+},
+{
+"id": "8-1-t4",
+"q": "The tax return shows $140,000. The NOA shows $84,000. What now?",
+"o": [
+"Stop and ask why, because they should match",
+"Use $140,000",
+"Use the average",
+"Ignore the NOA"
+],
+"hint": "Which comes from the ATO?",
+"why": "The NOA is the ATO’s figure. A gap is a major mismatch."
+},
+{
+"id": "8-1-t5",
+"q": "What does BAS help show?",
+"o": [
+"Recent sales since the last tax return",
+"The client’s age",
+"Property value",
+"LMI"
+],
+"hint": "More recent than a return.",
+"why": "It shows current trading."
+},
+{
+"id": "8-1-t6",
+"q": "Two partners share profit 60:40. Your client has 40%. Profit is $150,000. What is their share?",
+"n": 60000.0,
+"u": "$",
+"calc": "150000*.4",
+"hint": "Take 40%.",
+"why": "$150,000 × 40% = $60,000."
+},
+{
+"id": "8-1-t7",
+"q": "The NOA shows a $22,000 tax debt. What do you do?",
+"o": [
+"Ask about it, count any payment plan and check policy",
+"Ignore it",
+"Add it to income",
+"Hide it"
+],
+"hint": "A debt to the ATO.",
+"why": "Many lenders want tax debts cleared or explained."
+},
+{
+"id": "8-1-t8",
+"q": "Why check the GST registration date?",
+"o": [
+"It helps show how long the business has traded at a real size",
+"It sets the interest rate",
+"It proves citizenship",
+"It is the birthday"
+],
+"hint": "Time in business.",
+"why": "Some lenders use it as part of the trading history rule."
+}
+]
+},
+{
+"id": "8-2",
+"title": "Reading a profit and loss",
+"topic": "pandl",
+"mins": 85,
+"goal": "Read a P&L from top to bottom, and ask the questions a lender asks.",
+"lesson": [
+{
+"h": "Top to bottom",
+"p": [
+"**Sales** (also called revenue) is money earned from customers. Take away **cost of goods sold** to get **gross profit**. Take away **overheads**, such as rent and wages, to get **net profit**.",
+"Sales are not income. A business with $500,000 of sales may earn its owner $60,000."
+]
+},
+{
+"h": "Gross profit margin",
+"p": [
+"**Gross profit ÷ sales × 100.** If sales rise but the margin falls, the business is working harder for less."
+]
+},
+{
+"h": "Three questions",
+"p": [
+"Is the **trend** up or down? Is there anything **one-off**, such as an insurance payout or a big sale of equipment? Are there costs that are **not cash**, such as depreciation?"
+]
+},
+{
+"h": "Profit is not cash",
+"p": [
+"Customers may not have paid yet. Stock may be sitting on a shelf. So compare the P&L with BAS and bank statements."
+]
+}
+],
+"example": {
+"h": "A small cleaning business",
+"p": [
+"Sales **$210,000**. Cost of goods **$48,000**. Overheads **$97,000**.",
+"Gross profit: $210,000 − $48,000 = **$162,000**. Margin: **77.14%**.",
+"Net profit: $162,000 − $97,000 = **$65,000**.",
+"The owner says: ‘I make $210,000 a year.’ The lender starts from **$65,000**."
+],
+"check": "Net profit can never be more than gross profit unless there is other income. If it is, look for the extra line."
+},
+"glossary": [
+[
+"Profit and loss (P&L)",
+"A report of sales, costs and profit for a period."
+],
+[
+"Revenue",
+"Money earned from sales."
+],
+[
+"Cost of goods sold",
+"Direct costs of what was sold."
+],
+[
+"Gross profit",
+"Sales minus cost of goods sold."
+],
+[
+"Overheads",
+"Costs of running the business, such as rent."
+],
+[
+"Net profit",
+"What is left after all costs."
+],
+[
+"Margin",
+"Profit as a percentage of sales."
+]
+],
+"practice": [
+{
+"id": "8-2-p1",
+"q": "Sales $320,000, cost of goods $128,000. Gross profit?",
+"n": 192000.0,
+"u": "$",
+"calc": "320000-128000",
+"hint": "Sales minus direct costs.",
+"why": "$320,000 − $128,000 = $192,000."
+},
+{
+"id": "8-2-p2",
+"q": "What is the gross margin?",
+"n": 60.0,
+"u": "%",
+"calc": "192000/320000*100",
+"hint": "Gross profit ÷ sales.",
+"why": "$192,000 ÷ $320,000 = 60%."
+},
+{
+"id": "8-2-p3",
+"q": "Overheads are $109,000. Net profit?",
+"n": 83000.0,
+"u": "$",
+"calc": "192000-109000",
+"hint": "Gross profit minus overheads.",
+"why": "$192,000 − $109,000 = $83,000."
+},
+{
+"id": "8-2-p4",
+"q": "Sales rose from $300,000 to $360,000, but net profit fell from $80,000 to $62,000. What do you ask?",
+"o": [
+"What made costs rise, and will it continue?",
+"How did you celebrate?",
+"Nothing, sales are up",
+"Can we use sales?"
+],
+"hint": "Busy but earning less.",
+"why": "The trend in profit matters more than sales."
+}
+],
+"whys": [
+{
+"id": "8-2-w1",
+"q": "Why is revenue the wrong figure to use as a client’s income?",
+"model": "Because revenue is what customers pay before any costs. The owner still has to pay for stock, wages, rent and tax, so only the profit is left to live on. Using revenue would overstate the income many times over.",
+"checks": [
+"Says revenue is before costs",
+"Names some costs",
+"Ends with overstating"
+]
+},
+{
+"id": "8-2-w2",
+"q": "Why look for one-off items in a P&L?",
+"model": "Because a one-off, such as an insurance payout, lifts the profit this year but will not come again. The loan needs income that continues, so you take it out to see the normal result.",
+"checks": [
+"Gives an example",
+"Says it will not repeat",
+"Ends with taking it out"
+]
+}
+],
+"cheat": [
+"Sales − cost of goods = gross profit.",
+"Gross profit − overheads = net profit.",
+"Margin = gross profit ÷ sales × 100.",
+"Ask: trend, one-off, not cash.",
+"Sales are not income."
+],
+"links": [
+[
+"business.gov.au",
+"https://business.gov.au"
+]
+],
+"test": [
+{
+"id": "8-2-t1",
+"q": "Sales $275,000, cost of goods $96,250, overheads $104,000. Net profit?",
+"n": 74750.0,
+"u": "$",
+"calc": "275000-96250-104000",
+"hint": "Take both off.",
+"why": "$275,000 − $96,250 − $104,000 = $74,750."
+},
+{
+"id": "8-2-t2",
+"q": "Gross margin for that business?",
+"n": 65.0,
+"u": "%",
+"calc": "178750/275000*100",
+"hint": "Gross profit first.",
+"why": "$178,750 ÷ $275,000 = 65%."
+},
+{
+"id": "8-2-t3",
+"q": "Where does shop rent belong?",
+"o": [
+"Overheads",
+"Cost of goods sold",
+"Sales",
+"Gross profit"
+],
+"hint": "A running cost.",
+"why": "Rent is an overhead."
+},
+{
+"id": "8-2-t4",
+"q": "Which is a one-off?",
+"o": [
+"Sale of an old van",
+"Monthly phone bill",
+"Weekly wages",
+"Regular sales"
+],
+"hint": "Will it happen again next month?",
+"why": "Selling a van is not normal trading."
+},
+{
+"id": "8-2-t5",
+"q": "Margin fell from 62% to 48%. What could explain it?",
+"o": [
+"Supplies cost more, or prices were cut",
+"More customers paid",
+"Rent rose",
+"Tax fell"
+],
+"hint": "Direct costs or prices.",
+"why": "Gross margin moves with prices and direct costs."
+},
+{
+"id": "8-2-t6",
+"q": "Net profit $88,000 includes a $15,000 insurance payout. What is the normal profit?",
+"n": 73000.0,
+"u": "$",
+"calc": "88000-15000",
+"hint": "Take out the one-off.",
+"why": "$88,000 − $15,000 = $73,000."
+},
+{
+"id": "8-2-t7",
+"q": "Profit is strong, but the bank account is always near zero. What might be happening?",
+"o": [
+"Customers pay late, or money is going somewhere else",
+"The P&L must be false",
+"The owner is rich",
+"Nothing"
+],
+"hint": "Profit is not cash.",
+"why": "Look at unpaid invoices, drawings and debts."
+},
+{
+"id": "8-2-t8",
+"q": "Which sentence shows you understood?",
+"o": [
+"‘Sales up 20%, profit down 22%, because wages doubled.’",
+"‘Sales are great.’",
+"‘Numbers attached.’",
+"‘Profit is okay.’"
+],
+"hint": "Trend and reason.",
+"why": "It explains what happened and why."
+}
+]
+},
+{
+"id": "8-3",
+"title": "Add-backs and averages",
+"topic": "pandl",
+"mins": 90,
+"goal": "Turn a tax profit into lending income.",
+"lesson": [
+{
+"h": "What an add-back is",
+"p": [
+"Tax profit is not the same as money available. An **add-back** returns a cost that lenders agree will not be a real, ongoing cash cost."
+]
+},
+{
+"h": "Common add-backs",
+"p": [
+"**Depreciation:** a paper cost for equipment wearing out. **Interest:** only if the loan is being paid out, or is already counted in the debts. **Extra super:** above the required amount. **One-off costs:** such as moving premises, with proof."
+]
+},
+{
+"h": "What is never added back",
+"p": [
+"Rent, wages, materials, fuel. They are real and they will be there next year."
+]
+},
+{
+"h": "One-off income goes the other way",
+"p": [
+"Take **out** one-off income, such as an insurance payout."
+]
+},
+{
+"h": "Two years",
+"p": [
+"**Rising:** many lenders average the two. **Falling:** use the lower, latest year, and ask why. **Training rule:** if income rose more than **20%**, explain it in the note."
+]
+},
+{
+"h": "Order of work",
+"p": [
+"Each year: net profit + add-backs − one-off income. **Then** compare the years. Never average first."
+]
+}
+],
+"example": {
+"h": "Jas the plumber",
+"p": [
+"**FY25:** net profit $71,000, depreciation $11,000. Adjusted: **$82,000**.",
+"**FY26:** net profit $86,000, depreciation $9,000, interest on a van loan already in his debts $3,000, insurance payout −$8,000. Adjusted: **$90,000**.",
+"Rising, so average: ($82,000 + $90,000) ÷ 2 = **$86,000**."
+],
+"check": "For every add-back, say why in a few words: ‘Not cash.’ ‘Counted in debts.’ ‘Will not repeat.’"
+},
+"glossary": [
+[
+"Add-back",
+"A cost returned to profit because it is not a real ongoing cash cost."
+],
+[
+"Depreciation",
+"A yearly tax deduction as equipment wears out."
+],
+[
+"Instant asset write-off",
+"Claiming the full cost of an item in one year."
+],
+[
+"Adjusted profit",
+"Profit after add-backs and one-off items."
+]
+],
+"practice": [
+{
+"id": "8-3-p1",
+"q": "Net profit $68,000, depreciation $14,000. Adjusted profit?",
+"n": 82000.0,
+"u": "$",
+"calc": "68000+14000",
+"hint": "Depreciation is not a cash cost.",
+"why": "$68,000 + $14,000 = $82,000."
+},
+{
+"id": "8-3-p2",
+"q": "Net profit $95,000, depreciation $7,500, one-off grant income $10,000. Adjusted?",
+"n": 92500.0,
+"u": "$",
+"calc": "95000+7500-10000",
+"hint": "Add one, take the other out.",
+"why": "$95,000 + $7,500 − $10,000 = $92,500.",
+"traps": [
+{
+"v": 112500.0,
+"m": "One-off income comes out. It is not added."
+}
+]
+},
+{
+"id": "8-3-p3",
+"q": "Adjusted: FY25 $84,000, FY26 $96,000. Rising. Average?",
+"n": 90000.0,
+"u": "$",
+"calc": "(84000+96000)/2",
+"hint": "Add, ÷ 2.",
+"why": "$180,000 ÷ 2 = $90,000."
+},
+{
+"id": "8-3-p4",
+"q": "Adjusted: FY25 $102,000, FY26 $79,000. Which figure do you use?",
+"n": 79000.0,
+"u": "$",
+"calc": "79000",
+"hint": "Falling.",
+"why": "Falling income means the latest, lower year: $79,000.",
+"traps": [
+{
+"v": 90500.0,
+"m": "Averaging hides the fall."
+}
+]
+},
+{
+"id": "8-3-p5",
+"q": "The client wants to add back his fuel. What do you say?",
+"o": [
+"No, it is a real cost that continues",
+"Yes",
+"Only half",
+"Yes, if he walks"
+],
+"hint": "Will he need it next year?",
+"why": "Fuel is an ongoing cash cost."
+}
+],
+"whys": [
+{
+"id": "8-3-w1",
+"q": "Why is depreciation added back?",
+"model": "Because no money leaves the business when depreciation is claimed. It spreads the cost of equipment already bought, so the cash is still there to help pay a loan.",
+"checks": [
+"Says no cash leaves",
+"Says what it represents",
+"Ends with money being available"
+]
+},
+{
+"id": "8-3-w2",
+"q": "When can you add back interest, and why?",
+"model": "Only when the loan is being paid out, or when its repayment is already in the client’s debts. If the loan stays and is not in the debts, adding the interest back would hide a real cost. If it is in the debts, leaving the interest in the profit as well would count it twice.",
+"checks": [
+"Names the two cases",
+"Mentions counting twice",
+"Mentions hiding a cost"
+]
+}
+],
+"cheat": [
+"Adjusted = net profit + add-backs − one-off income.",
+"Add back: depreciation, some interest, extra super, one-off costs.",
+"Never: rent, wages, materials, fuel.",
+"Adjust each year first. Then average or use the lower.",
+"Each add-back needs a reason and proof."
+],
+"links": [
+[
+"ATO: depreciation",
+"https://www.ato.gov.au"
+]
+],
+"test": [
+{
+"id": "8-3-t1",
+"q": "Net profit $54,000, depreciation $16,500, van loan interest $2,800 (loan counted in debts). Adjusted?",
+"n": 73300.0,
+"u": "$",
+"calc": "54000+16500+2800",
+"hint": "Add both.",
+"why": "$54,000 + $16,500 + $2,800 = $73,300."
+},
+{
+"id": "8-3-t2",
+"q": "FY25: profit $61,000 + depreciation $9,000. FY26: profit $72,000 + depreciation $12,000. Average of adjusted?",
+"n": 77000.0,
+"u": "$",
+"calc": "(70000+84000)/2",
+"hint": "Adjust each year first.",
+"why": "($70,000 + $84,000) ÷ 2 = $77,000."
+},
+{
+"id": "8-3-t3",
+"q": "A $38,000 machine was fully written off this year. What is the effect?",
+"o": [
+"Profit looks low, and the write-off may be added back",
+"Profit looks high",
+"No effect",
+"The machine is free"
+],
+"hint": "All the cost in one year.",
+"why": "The deduction is large, but it may not repeat."
+},
+{
+"id": "8-3-t4",
+"q": "Net profit was $41,000 after a $38,000 write-off. Adjusted?",
+"n": 79000.0,
+"u": "$",
+"calc": "41000+38000",
+"hint": "Add it back.",
+"why": "$41,000 + $38,000 = $79,000."
+},
+{
+"id": "8-3-t5",
+"q": "That client bought a new machine every year for 5 years. Does it change your view?",
+"o": [
+"Yes, it is a regular cost, so be careful with the add-back",
+"No",
+"Add it back twice",
+"Ignore it"
+],
+"hint": "One-off or regular?",
+"why": "If it happens every year, it is a real ongoing cost."
+},
+{
+"id": "8-3-t6",
+"q": "Adjusted income rose from $80,000 to $104,000. Percentage rise?",
+"n": 30.0,
+"u": "%",
+"calc": "24000/80000*100",
+"hint": "Rise ÷ old figure.",
+"why": "$24,000 ÷ $80,000 = 30%. Over 20%, so explain it."
+},
+{
+"id": "8-3-t7",
+"q": "What is the right order?",
+"o": [
+"Adjust each year, then average or choose",
+"Average, then adjust",
+"Choose the best year, then adjust",
+"Adjust only the best year"
+],
+"hint": "Years first.",
+"why": "Each year must be on the same basis."
+},
+{
+"id": "8-3-t8",
+"q": "Super paid for the owner was $24,000. The required amount was $12,000. How much may be added back?",
+"n": 12000.0,
+"u": "$",
+"calc": "24000-12000",
+"hint": "Only the extra.",
+"why": "$24,000 − $12,000 = $12,000."
+}
+]
+},
+{
+"id": "8-4",
+"title": "Companies and directors",
+"topic": "structure",
+"mins": 85,
+"goal": "Work out a director’s income, and avoid counting money twice.",
+"lesson": [
+{
+"h": "Three ways a director is paid",
+"p": [
+"**Wages** (director’s salary), **dividends**, and **profit left in the company**. Lenders may use the first two, and sometimes the client’s share of the third."
+]
+},
+{
+"h": "Profit left in the company",
+"p": [
+"It can count only if the client owns the shares and the company can afford to pay it out. Look at **cash, debts and tax owed**. A 100% owner of a healthy company is a good case. A 20% owner cannot decide to take it."
+]
+},
+{
+"h": "Do not count it twice",
+"p": [
+"Wages paid to the director are a **cost** of the company. Profit is after wages. So wages **plus** profit is fine. But dividends come **out of** profit. Counting profit **and** the dividend paid from it is double counting."
+]
+},
+{
+"h": "Director’s loan",
+"p": [
+"If the client has borrowed from their own company, it is a debt. If the company owes the client, it is an asset, but only if the company can pay."
+]
+},
+{
+"h": "Company debts",
+"p": [
+"Did the director sign a **personal guarantee** for a business loan or equipment? If so, ask how the lender treats it."
+]
+}
+],
+"example": {
+"h": "Mei’s company",
+"p": [
+"Mei owns 100%. Wage **$80,000**. Company net profit **$46,000** after her wage. Company depreciation **$9,000**. Dividend paid to Mei: **$20,000**, out of that profit.",
+"**Right:** $80,000 + $46,000 + $9,000 = **$135,000**.",
+"**Wrong:** adding the $20,000 as well. It is already inside the $46,000."
+],
+"check": "Draw it: money enters the company, then wages, then profit, then dividends out of profit. Count each dollar once."
+},
+"glossary": [
+[
+"Dividend",
+"Profit paid to shareholders."
+],
+[
+"Retained profit",
+"Profit kept in the company."
+],
+[
+"Personal guarantee",
+"A promise by a person to pay a company’s debt."
+],
+[
+"Director’s loan",
+"Money lent between a director and the company."
+]
+],
+"practice": [
+{
+"id": "8-4-p1",
+"q": "Wage $70,000, company profit $38,000 after the wage, 100% owner. Total before add-backs?",
+"n": 108000.0,
+"u": "$",
+"calc": "70000+38000",
+"hint": "Profit is after wages.",
+"why": "$70,000 + $38,000 = $108,000."
+},
+{
+"id": "8-4-p2",
+"q": "A 50% owner. Wage $65,000, company profit $60,000. Total using her share of profit?",
+"n": 95000.0,
+"u": "$",
+"calc": "65000+30000",
+"hint": "Half of the profit.",
+"why": "$65,000 + $30,000 = $95,000.",
+"traps": [
+{
+"v": 125000.0,
+"m": "She owns only half of the profit."
+}
+]
+},
+{
+"id": "8-4-p3",
+"q": "Profit is $50,000. A $30,000 dividend was paid from it. You already counted the $50,000. What about the dividend?",
+"o": [
+"Do not add it, because it is inside the profit",
+"Add it",
+"Add half",
+"Subtract it from wages"
+],
+"hint": "Count once.",
+"why": "Dividends are paid out of profit."
+},
+{
+"id": "8-4-p4",
+"q": "The company made a profit but owes the ATO $64,000 and has $3,000 in the bank. Can you rely on the profit?",
+"o": [
+"Not safely, because the company may not be able to pay it out",
+"Yes, fully",
+"Yes, if the client is nice",
+"Double it"
+],
+"hint": "Can it afford to pay?",
+"why": "The cash is not there."
+}
+],
+"whys": [
+{
+"id": "8-4-w1",
+"q": "Why can a 20% shareholder usually not count company profit?",
+"model": "Because they do not control the company, they cannot decide to pay the profit out. The other owners might keep it in the business, so the lender can rely only on what the client really receives.",
+"checks": [
+"Mentions control",
+"Says others decide",
+"Ends with what the client receives"
+]
+},
+{
+"id": "8-4-w2",
+"q": "Why is counting profit and the dividend paid from it a mistake?",
+"model": "Because it is the same money. The dividend is a part of the profit that was handed to the owner. Adding both makes the income look bigger than it is, so you count one or the other.",
+"checks": [
+"Says it is the same money",
+"Says income is overstated",
+"Ends with one or the other"
+]
+}
+],
+"cheat": [
+"Wage + share of profit + add-backs.",
+"Dividends come out of profit. Do not count both.",
+"Profit counts only with control and the cash to pay.",
+"Check tax debt, director’s loan and guarantees."
+],
+"links": [
+[
+"ASIC",
+"https://asic.gov.au"
+]
+],
+"test": [
+{
+"id": "8-4-t1",
+"q": "Wage $90,000, profit $25,000, depreciation $12,000, 100% owner. Total?",
+"n": 127000.0,
+"u": "$",
+"calc": "90000+25000+12000",
+"hint": "All three.",
+"why": "$90,000 + $25,000 + $12,000 = $127,000."
+},
+{
+"id": "8-4-t2",
+"q": "Same company, and it paid a $15,000 dividend from the profit. Total now?",
+"n": 127000.0,
+"u": "$",
+"calc": "127000",
+"hint": "Is it new money?",
+"why": "The dividend is inside the profit, so the total stays at $127,000.",
+"traps": [
+{
+"v": 142000.0,
+"m": "You counted the dividend twice."
+}
+]
+},
+{
+"id": "8-4-t3",
+"q": "60% owner. Wage $75,000, profit $50,000. Total using the share?",
+"n": 105000.0,
+"u": "$",
+"calc": "75000+30000",
+"hint": "60% of the profit.",
+"why": "$75,000 + $30,000 = $105,000."
+},
+{
+"id": "8-4-t4",
+"q": "The company made a loss of $18,000 after paying a $95,000 wage. What is the question?",
+"o": [
+"Can the company keep paying that wage?",
+"Is the wage tax-free?",
+"Is the loss an add-back?",
+"Nothing"
+],
+"hint": "Is the wage safe?",
+"why": "A loss suggests the business cannot afford the wage."
+},
+{
+"id": "8-4-t5",
+"q": "If the loss is taken off the wage, what is left?",
+"n": 77000.0,
+"u": "$",
+"calc": "95000-18000",
+"hint": "Wage minus loss.",
+"why": "$95,000 − $18,000 = $77,000."
+},
+{
+"id": "8-4-t6",
+"q": "The client owes her company $40,000. What is it?",
+"o": [
+"A debt",
+"Income",
+"A gift",
+"Savings"
+],
+"hint": "She must pay it back.",
+"why": "A director’s loan to the client is a liability."
+},
+{
+"id": "8-4-t7",
+"q": "What is the best sign that profit can be paid out?",
+"o": [
+"Cash in the bank and tax up to date",
+"A new logo",
+"High sales",
+"Many staff"
+],
+"hint": "Is the money there?",
+"why": "It shows the company can really pay."
+},
+{
+"id": "8-4-t8",
+"q": "Who should confirm that taking profit out will not hurt the company?",
+"o": [
+"The accountant, in writing",
+"The selling agent",
+"The client’s friend",
+"The valuer"
+],
+"hint": "Independent and qualified.",
+"why": "Lenders often ask for an accountant’s letter."
+}
+]
+},
+{
+"id": "8-5",
+"title": "Trusts and groups",
+"topic": "structure",
+"mins": 85,
+"goal": "Follow money through a trust and between related businesses.",
+"lesson": [
+{
+"h": "How a trust works",
+"p": [
+"A **trustee** (often a company) runs the business for the **beneficiaries**. In a **discretionary** or family trust, the trustee decides each year who gets the profit. In a **unit trust**, each holder gets a fixed share."
+]
+},
+{
+"h": "Whose income is it?",
+"p": [
+"If the trust gave $60,000 to the client and $60,000 to her husband, and **both** are borrowers, you can usually count both. If only one is a borrower, be careful. If $30,000 went to an adult son, it is his.",
+"Some lenders add the whole profit back to the person who controls the trust. Check the policy."
+]
+},
+{
+"h": "The trust deed",
+"p": [
+"The **deed** is the rule book. It shows who can benefit, who the trustee is and who can change the trustee. That last person, the **appointor**, has the real control."
+]
+},
+{
+"h": "Groups",
+"p": [
+"One family may own a trading company, a trust and a company that holds the property. Money moves between them. **Cancel out** payments inside the group: one pays rent, another receives it. It is not new income."
+]
+},
+{
+"h": "Draw a map",
+"p": [
+"Boxes for each business. Arrows for money. Names on each box. Do this before you touch a calculator."
+]
+}
+],
+"example": {
+"h": "The Costa group",
+"p": [
+"**Costa Trading Trust:** profit $130,000, given to Maria $65,000 and Paulo $65,000. **Costa Property Pty Ltd:** receives $36,000 rent from the trading trust.",
+"The $36,000 is a **cost** in the trust and **income** in the company. It is money moving inside the family.",
+"Count the trust’s $130,000. In the company, count only what is left after its own loan and costs."
+],
+"check": "If you drew a line around the whole group, how much came in from strangers? Start from that."
+},
+"glossary": [
+[
+"Discretionary trust",
+"The trustee decides who gets income each year."
+],
+[
+"Unit trust",
+"Each holder has a fixed share."
+],
+[
+"Trust deed",
+"The document with the trust’s rules."
+],
+[
+"Appointor",
+"The person who can replace the trustee."
+],
+[
+"Distribution",
+"Income given to a beneficiary."
+],
+[
+"Related entities",
+"Businesses with the same owners or controllers."
+]
+],
+"practice": [
+{
+"id": "8-5-p1",
+"q": "A trust profit of $144,000 is split equally between two borrowers. How much is each?",
+"n": 72000.0,
+"u": "$",
+"calc": "144000/2",
+"hint": "Half each.",
+"why": "$144,000 ÷ 2 = $72,000."
+},
+{
+"id": "8-5-p2",
+"q": "A trust gives $70,000 to the client, $20,000 to her adult daughter and $50,000 to her husband. The client and husband are the borrowers. What can usually be counted?",
+"n": 120000.0,
+"u": "$",
+"calc": "70000+50000",
+"hint": "Borrowers only.",
+"why": "$70,000 + $50,000 = $120,000.",
+"traps": [
+{
+"v": 140000.0,
+"m": "The daughter’s $20,000 is not the borrowers’ income."
+}
+]
+},
+{
+"id": "8-5-p3",
+"q": "Which document shows who controls a trust?",
+"o": [
+"The trust deed",
+"A payslip",
+"The rates notice",
+"The BAS"
+],
+"hint": "The rule book.",
+"why": "The deed names the trustee and appointor."
+},
+{
+"id": "8-5-p4",
+"q": "Company A pays $48,000 rent to Trust B. The same family owns both. Is the $48,000 extra family income?",
+"o": [
+"No, it moves inside the group",
+"Yes",
+"Half of it",
+"Only in June"
+],
+"hint": "Where did it come from?",
+"why": "One side’s income is the other side’s cost."
+}
+],
+"whys": [
+{
+"id": "8-5-w1",
+"q": "Why should you draw a map before working out a group’s income?",
+"model": "Because money moves between related businesses, it is easy to count the same dollar twice or miss a debt. A map shows who owns what and where money goes, so each amount is counted once.",
+"checks": [
+"Mentions money moving inside",
+"Mentions double counting or missing debts",
+"Ends with counting once"
+]
+},
+{
+"id": "8-5-w2",
+"q": "Why can a distribution to an adult child not simply be added to the parents’ income?",
+"model": "Because legally it belongs to the child, they can keep and spend it. Unless the child is a borrower or the lender’s policy allows it, the parents cannot rely on that money to pay the loan.",
+"checks": [
+"Says it is legally the child’s",
+"Says parents cannot rely on it",
+"Mentions policy"
+]
+}
+],
+"cheat": [
+"Trustee, beneficiaries, deed, appointor.",
+"Count distributions to borrowers. Check policy for the rest.",
+"Cancel payments inside the group.",
+"Map first, maths second.",
+"Every entity: returns, debts, guarantees."
+],
+"links": [
+[
+"ATO: trusts",
+"https://www.ato.gov.au"
+]
+],
+"test": [
+{
+"id": "8-5-t1",
+"q": "In a family trust, who decides the yearly split?",
+"o": [
+"The trustee",
+"The bank",
+"The ATO",
+"The youngest child"
+],
+"hint": "Discretionary.",
+"why": "The trustee has the discretion, within the deed."
+},
+{
+"id": "8-5-t2",
+"q": "A unit trust: the client holds 30 of 120 units. Profit is $200,000. Client’s share?",
+"n": 50000.0,
+"u": "$",
+"calc": "200000*30/120",
+"hint": "Units ÷ total.",
+"why": "$200,000 × 25% = $50,000."
+},
+{
+"id": "8-5-t3",
+"q": "Trust profit is $118,000 after $9,000 of depreciation, all given to two borrowers. Total with the add-back?",
+"n": 127000.0,
+"u": "$",
+"calc": "118000+9000",
+"hint": "Add depreciation.",
+"why": "$118,000 + $9,000 = $127,000."
+},
+{
+"id": "8-5-t4",
+"q": "What is an appointor?",
+"o": [
+"The person who can change the trustee",
+"The accountant",
+"The tenant",
+"The valuer"
+],
+"hint": "Real control.",
+"why": "They hold the power behind the trust."
+},
+{
+"id": "8-5-t5",
+"q": "A trading trust guarantees a friend’s business loan. Why does it matter?",
+"o": [
+"It could be called on, which would hurt the income",
+"It is good for the LVR",
+"It is income",
+"It does not matter"
+],
+"hint": "A hidden risk.",
+"why": "A guarantee can become a debt."
+},
+{
+"id": "8-5-t6",
+"q": "You have two tax returns but the map has four entities. What do you do?",
+"o": [
+"Ask for the other two",
+"Ignore them",
+"Guess",
+"Use the average"
+],
+"hint": "Complete the picture.",
+"why": "Missing entities can hide losses or debts."
+},
+{
+"id": "8-5-t7",
+"q": "Group income from outside customers is $410,000. Outside costs are $288,000. Payments inside the group are $52,000. Group profit?",
+"n": 122000.0,
+"u": "$",
+"calc": "410000-288000",
+"hint": "Ignore the inside payments.",
+"why": "$410,000 − $288,000 = $122,000.",
+"traps": [
+{
+"v": 70000.0,
+"m": "Payments inside the group cancel out."
+}
+]
+},
+{
+"id": "8-5-t8",
+"q": "What should you do if you cannot follow where money goes?",
+"o": [
+"Ask the accountant to explain in writing",
+"Submit anyway",
+"Leave it out",
+"Pick a figure"
+],
+"hint": "Get help early.",
+"why": "An accountant’s explanation is better than a guess."
+}
+]
+},
+{
+"id": "8-6",
+"title": "BAS and alt doc",
+"topic": "altdoc",
+"mins": 85,
+"goal": "Use BAS and other proof when full tax returns are not ready.",
+"lesson": [
+{
+"h": "What a BAS shows",
+"p": [
+"**G1** is total sales, usually **including GST**. To remove 10% GST, divide by **1.1**. **1A** is GST collected. **1B** is GST paid on costs."
+]
+},
+{
+"h": "BAS is not profit",
+"p": [
+"It shows sales, and some costs. It helps to check if trading is steady, rising or falling."
+]
+},
+{
+"h": "Alt doc loans",
+"p": [
+"**Alt doc** means alternative documents. It is for self-employed clients whose returns are not up to date. They still prove income, just in a different way: a signed income **declaration** plus **BAS**, or business bank statements, or an accountant’s letter.",
+"**Training rule, Saltbush Specialist:** 12 months of ABN and GST, 12 months of BAS or an accountant’s letter, up to 80% LVR."
+]
+},
+{
+"h": "It must still be true and affordable",
+"p": [
+"Alt doc is **not** ‘no questions asked’. Responsible lending still applies. If a client declares $150,000 but the BAS shows sales of $160,000, the figure is not believable. Say so."
+]
+},
+{
+"h": "The price",
+"p": [
+"Higher rate, lower LVR and sometimes a fee. Often the better advice is to finish the tax returns first. Make a plan to refinance to a prime loan later."
+]
+}
+],
+"example": {
+"h": "Testing a declared income",
+"p": [
+"Declared income **$120,000**. Four BAS: G1 of $88,000, $93,500, $79,200, $102,300. Total **$363,000** including GST.",
+"Without GST: $363,000 ÷ 1.1 = **$330,000**.",
+"Declared ÷ sales: **36.36%**. For a tradesperson who works alone with few costs, 36% is believable. For a shop that buys stock, it would be high."
+],
+"check": "Take GST off before you compare sales with income. It is not the client’s money."
+},
+"glossary": [
+[
+"GST",
+"Goods and services tax of 10%."
+],
+[
+"G1",
+"Total sales on a BAS."
+],
+[
+"Alt doc",
+"Lending that uses other proof of income in place of full tax returns."
+],
+[
+"Declaration",
+"A signed statement by the client."
+],
+[
+"Accountant’s letter",
+"A letter that confirms facts such as income or trading."
+]
+],
+"practice": [
+{
+"id": "8-6-p1",
+"q": "G1 is $66,000 including GST. Sales without GST?",
+"n": 60000.0,
+"u": "$",
+"calc": "66000/1.1",
+"hint": "÷ 1.1.",
+"why": "$66,000 ÷ 1.1 = $60,000.",
+"traps": [
+{
+"v": 59400.0,
+"m": "Taking off 10% is not the same. Divide by 1.1."
+}
+]
+},
+{
+"id": "8-6-p2",
+"q": "Four quarters of sales without GST: $58,000, $61,000, $64,000 and $69,000. Yearly sales?",
+"n": 252000.0,
+"u": "$",
+"calc": "58000+61000+64000+69000",
+"hint": "Add all four.",
+"why": "The total is $252,000."
+},
+{
+"id": "8-6-p3",
+"q": "What trend do those four quarters show?",
+"o": [
+"Steady growth",
+"A fall",
+"No change",
+"A seasonal drop"
+],
+"hint": "Read left to right.",
+"why": "Each quarter is higher."
+},
+{
+"id": "8-6-p4",
+"q": "A café declares $140,000 income on $190,000 of sales. What do you think?",
+"o": [
+"Not believable, because a café has large costs",
+"Fine",
+"Too low",
+"It proves the profit"
+],
+"hint": "Food, rent, wages.",
+"why": "That would leave only $50,000 for all costs."
+}
+],
+"whys": [
+{
+"id": "8-6-w1",
+"q": "Why does responsible lending still apply to an alt doc loan?",
+"model": "Because the client still has to repay it. Different documents do not change the risk of hardship, so you must still ask, check and assess. If the declared income does not fit the evidence, the loan could be unsuitable.",
+"checks": [
+"Says the client must still repay",
+"Says you must still check",
+"Ends with unsuitable"
+]
+},
+{
+"id": "8-6-w2",
+"q": "When might you advise a client not to take an alt doc loan yet?",
+"model": "When their tax returns can be finished soon. A full doc loan usually has a lower rate and higher LVR, so waiting a few weeks could save a lot. I would compare the cost of waiting with the cost of the dearer loan.",
+"checks": [
+"Says returns could be finished",
+"Says what is cheaper about full doc",
+"Compares the two"
+]
+}
+],
+"cheat": [
+"Sales without GST = G1 ÷ 1.1.",
+"BAS shows sales, not profit.",
+"Alt doc = different proof, same honesty.",
+"Test: does the income fit the sales and the industry?",
+"Plan the move back to a prime loan."
+],
+"links": [
+[
+"ATO: BAS",
+"https://www.ato.gov.au"
+]
+],
+"test": [
+{
+"id": "8-6-t1",
+"q": "G1 is $121,000 including GST. Sales without GST?",
+"n": 110000.0,
+"u": "$",
+"calc": "121000/1.1",
+"hint": "÷ 1.1.",
+"why": "$121,000 ÷ 1.1 = $110,000."
+},
+{
+"id": "8-6-t2",
+"q": "How much GST is inside that $121,000?",
+"n": 11000.0,
+"u": "$",
+"calc": "121000/11",
+"hint": "÷ 11.",
+"why": "$121,000 ÷ 11 = $11,000."
+},
+{
+"id": "8-6-t3",
+"q": "Declared income $96,000, sales $240,000 without GST. Percentage?",
+"n": 40.0,
+"u": "%",
+"calc": "96000/240000*100",
+"hint": "÷ sales.",
+"why": "$96,000 ÷ $240,000 = 40%."
+},
+{
+"id": "8-6-t4",
+"q": "Which client fits Saltbush’s alt doc rule?",
+"o": [
+"ABN and GST for 20 months, four BAS, 75% LVR",
+"ABN for 5 months",
+"90% LVR",
+"A PAYG nurse"
+],
+"hint": "12 months and 80%.",
+"why": "All three tests are met."
+},
+{
+"id": "8-6-t5",
+"q": "The BAS are late and were all lodged yesterday. What do you check?",
+"o": [
+"Whether any tax is owed, and if bank statements support them",
+"Nothing",
+"The font",
+"The client’s star sign"
+],
+"hint": "Why now?",
+"why": "Late lodgement can mean tax debt. Check with bank credits."
+},
+{
+"id": "8-6-t6",
+"q": "Prime rate 6.5%, alt doc 8.0%. Loan $500,000. Extra interest a year?",
+"n": 7500.0,
+"u": "$",
+"calc": "500000*.015",
+"hint": "The 1.5% gap.",
+"why": "$500,000 × 1.5% = $7,500."
+},
+{
+"id": "8-6-t7",
+"q": "That client’s returns could be ready in 5 weeks, and there is no deadline. Best advice?",
+"o": [
+"Finish the returns and apply for a full doc loan",
+"Take alt doc today",
+"Skip tax",
+"Guess the income"
+],
+"hint": "Compare the cost.",
+"why": "Waiting is cheap here, and alt doc costs about $7,500 a year more."
+},
+{
+"id": "8-6-t8",
+"q": "A client asks you which income figure to declare so it passes. What do you say?",
+"o": [
+"‘It must be your real income. Let’s see what the BAS supports.’",
+"‘Put $150,000.’",
+"‘Whatever works.’",
+"‘Ask the lender to guess.’"
+],
+"hint": "Whose declaration?",
+"why": "Telling a client what to declare is misrepresentation."
+}
+]
+},
+{
+"id": "8-7",
+"title": "A whole business file",
+"topic": "pandl",
+"mins": 90,
+"goal": "Work out lending income from a company and its owner.",
+"lesson": [
+{
+"h": "Work order",
+"p": [
+"**1.** Map the structure. **2.** Check both NOAs. **3.** Adjust each year. **4.** Trend. **5.** Share of ownership. **6.** Company health. **7.** Recent BAS. **8.** Income figure and note."
+]
+},
+{
+"h": "Write the income paragraph",
+"p": [
+"Say the structure, the years used, the adjustments with reasons, the trend, the method and the result."
+]
+},
+{
+"h": "Ask the accountant well",
+"p": [
+"One email, numbered questions, each tied to a line: ‘**1.** FY26 depreciation rose from $8,200 to $21,500. Was this a one-off purchase?’"
+]
+}
+],
+"example": {
+"h": "An income paragraph",
+"p": [
+"‘Jas trades as a sole trader plumber, ABN since 2019. Adjusted income FY25 $82,000 and FY26 $90,000, after adding back depreciation (not cash) and van interest (loan counted in debts), and removing an $8,000 insurance payout. Income is rising, so the average of **$86,000** is used. Latest BAS supports current trading.’"
+],
+"check": "Could the assessor rebuild your number from your paragraph? Then it is done."
+},
+"glossary": [
+[
+"Lending income",
+"The income figure a lender will use."
+],
+[
+"Company health",
+"Whether the company has cash, pays its tax and can keep trading."
+]
+],
+"practice": [
+{
+"id": "8-7-p1",
+"q": "What is the company’s adjusted profit for FY25?",
+"n": 49200.0,
+"u": "$",
+"calc": "41000+8200",
+"hint": "Net profit plus depreciation.",
+"why": "$41,000 + $8,200 = $49,200."
+},
+{
+"id": "8-7-p2",
+"q": "What is the adjusted profit for FY26?",
+"n": 64500.0,
+"u": "$",
+"calc": "52000+21500-9000",
+"hint": "Add depreciation, take out the one-off grant.",
+"why": "$52,000 + $21,500 − $9,000 = $64,500.",
+"traps": [
+{
+"v": 82500.0,
+"m": "The grant is one-off income. Take it out."
+}
+]
+},
+{
+"id": "8-7-p3",
+"q": "What is Erin’s total for FY25: wage plus adjusted profit?",
+"n": 124200.0,
+"u": "$",
+"calc": "75000+49200",
+"hint": "She owns 100%.",
+"why": "$75,000 + $49,200 = $124,200."
+},
+{
+"id": "8-7-p4",
+"q": "What is her total for FY26?",
+"n": 144500.0,
+"u": "$",
+"calc": "80000+64500",
+"hint": "Wage plus adjusted profit.",
+"why": "$80,000 + $64,500 = $144,500."
+},
+{
+"id": "8-7-p5",
+"q": "Income is rising. What average do you use?",
+"n": 134350.0,
+"u": "$",
+"calc": "(124200+144500)/2",
+"hint": "Add, ÷ 2.",
+"why": "$268,700 ÷ 2 = $134,350."
+}
+],
+"whys": [
+{
+"id": "8-7-w1",
+"q": "Write two numbered questions for Erin’s accountant.",
+"model": "1. Depreciation rose from $8,200 in FY25 to $21,500 in FY26. Was this a one-off equipment purchase, and is more planned? 2. The FY26 profit includes a $9,000 government grant. Can you confirm it will not repeat?",
+"checks": [
+"Each question names a line and amount",
+"Asks one-off or ongoing",
+"Is numbered and short"
+]
+},
+{
+"id": "8-7-w2",
+"q": "Is the company healthy enough to count its profit? Explain.",
+"model": "Yes. Erin owns 100%, there is $68,000 in the bank, tax is up to date and profit rose in both years. So the company could pay the profit out. I would still ask the accountant to confirm it in writing.",
+"checks": [
+"Mentions ownership",
+"Mentions cash or tax",
+"Gives a clear conclusion"
+]
+}
+],
+"cheat": [
+"Map, NOAs, adjust, trend, share, health, BAS, note.",
+"Paragraph: structure, years, adjustments, trend, method, result.",
+"Numbered questions to the accountant.",
+"A reason for every add-back."
+],
+"links": [
+[
+"ABN Lookup",
+"https://abr.business.gov.au"
+]
+],
+"test": [
+{
+"id": "8-7-t1",
+"q": "What comes first with a business file?",
+"o": [
+"Map the structure",
+"Average the profits",
+"Order a valuation",
+"Call the seller"
+],
+"hint": "Know what you are looking at.",
+"why": "The map tells you which documents you need."
+},
+{
+"id": "8-7-t2",
+"q": "Wage $85,000. Profit $30,000, depreciation $6,000, 100% owner. Total?",
+"n": 121000.0,
+"u": "$",
+"calc": "85000+30000+6000",
+"hint": "All three.",
+"why": "$85,000 + $30,000 + $6,000 = $121,000."
+},
+{
+"id": "8-7-t3",
+"q": "FY25 total $118,000, FY26 total $97,000. Which figure do you use?",
+"n": 97000.0,
+"u": "$",
+"calc": "97000",
+"hint": "Falling.",
+"why": "Use the latest, lower year: $97,000."
+},
+{
+"id": "8-7-t4",
+"q": "Which question to an accountant is best?",
+"o": [
+"‘Motor vehicle costs rose by $14,000 in FY26. What caused this?’",
+"‘Is the business good?’",
+"‘Can you help?’",
+"‘Please send everything.’"
+],
+"hint": "Specific line.",
+"why": "It names a line, a year and an amount."
+},
+{
+"id": "8-7-t5",
+"q": "Returns are 14 months old. What do you ask for?",
+"o": [
+"Recent BAS or interim accounts",
+"Older returns",
+"A payslip from 2019",
+"Nothing"
+],
+"hint": "What has happened since?",
+"why": "You need to see current trading."
+},
+{
+"id": "8-7-t6",
+"q": "The NOA shows less income than the return. What do you do?",
+"o": [
+"Stop and ask why",
+"Use the return",
+"Use the higher",
+"Ignore it"
+],
+"hint": "They should match.",
+"why": "The ATO’s figure differs, so something is wrong."
+},
+{
+"id": "8-7-t7",
+"q": "50% owner. Her wage is $60,000. Company adjusted profit is $90,000. Total using her share?",
+"n": 105000.0,
+"u": "$",
+"calc": "60000+45000",
+"hint": "Half of the profit.",
+"why": "$60,000 + $45,000 = $105,000."
+},
+{
+"id": "8-7-t8",
+"q": "Your paragraph says only ‘income $134,350’. What is missing?",
+"o": [
+"How you got there and why",
+"The client’s photo",
+"Nothing",
+"The bank’s address"
+],
+"hint": "Can they rebuild it?",
+"why": "Show years, adjustments and method."
+}
+],
+"file": "F15"
+}
+],
+"exam": {
+"id": "8-exam",
+"title": "Business income exam",
+"minutes": 55,
+"file": "F16",
+"questions": [
+{
+"id": "8-x1",
+"topic": "structure",
+"q": "Who owns a company?",
+"o": [
+"Shareholders",
+"Directors",
+"Employees",
+"The ATO"
+],
+"hint": "Own or run?",
+"why": "Shareholders own it, and directors run it."
+},
+{
+"id": "8-x2",
+"topic": "pandl",
+"q": "Sales $420,000, cost of goods $189,000, overheads $151,000. Net profit?",
+"n": 80000.0,
+"u": "$",
+"calc": "420000-189000-151000",
+"hint": "Take both off.",
+"why": "$420,000 − $189,000 − $151,000 = $80,000."
+},
+{
+"id": "8-x3",
+"topic": "pandl",
+"q": "Gross margin for that business?",
+"n": 55.0,
+"u": "%",
+"calc": "231000/420000*100",
+"hint": "Gross profit ÷ sales.",
+"why": "$231,000 ÷ $420,000 = 55%."
+},
+{
+"id": "8-x4",
+"topic": "pandl",
+"q": "Net profit $73,000, depreciation $12,500, one-off legal cost $6,500 (proved). Adjusted?",
+"n": 92000.0,
+"u": "$",
+"calc": "73000+12500+6500",
+"hint": "Both costs can go back.",
+"why": "$73,000 + $12,500 + $6,500 = $92,000."
+},
+{
+"id": "8-x5",
+"topic": "pandl",
+"q": "Which cost is not an add-back?",
+"o": [
+"Shop rent",
+"Depreciation",
+"A proved one-off cost",
+"Extra super"
+],
+"hint": "Real and ongoing.",
+"why": "Rent will be due next year too."
+},
+{
+"id": "8-x6",
+"topic": "structure",
+"q": "Wage $72,000, profit $40,000, dividend $25,000 paid from profit, 100% owner. Total?",
+"n": 112000.0,
+"u": "$",
+"calc": "112000",
+"hint": "Dividend is inside profit.",
+"why": "$72,000 + $40,000 = $112,000.",
+"traps": [
+{
+"v": 137000.0,
+"m": "You counted the dividend twice."
+}
+]
+},
+{
+"id": "8-x7",
+"topic": "altdoc",
+"q": "G1 $143,000 including GST. Sales without GST?",
+"n": 130000.0,
+"u": "$",
+"calc": "143000/1.1",
+"hint": "÷ 1.1.",
+"why": "$143,000 ÷ 1.1 = $130,000."
+},
+{
+"id": "8-x8",
+"topic": "altdoc",
+"q": "What is true about alt doc loans?",
+"o": [
+"Income must still be true and affordable",
+"No checks are needed",
+"They are always cheaper",
+"They are for PAYG clients"
+],
+"hint": "Different proof.",
+"why": "Responsible lending still applies."
+},
+{
+"id": "8-x9",
+"topic": "structure",
+"q": "A trust gives $55,000 to Borrower 1, $45,000 to Borrower 2 and $15,000 to a cousin. Usually counted?",
+"n": 100000.0,
+"u": "$",
+"calc": "100000",
+"hint": "Borrowers only.",
+"why": "$55,000 + $45,000 = $100,000."
+},
+{
+"id": "8-x10",
+"topic": "pandl",
+"file": 1,
+"q": "What is the adjusted trust profit for FY25?",
+"n": 110000.0,
+"u": "$",
+"calc": "98000+12000",
+"hint": "Add depreciation.",
+"why": "$98,000 + $12,000 = $110,000."
+},
+{
+"id": "8-x11",
+"topic": "pandl",
+"file": 1,
+"q": "What is the adjusted trust profit for FY26?",
+"n": 91500.0,
+"u": "$",
+"calc": "81000+10500",
+"hint": "Add depreciation.",
+"why": "$81,000 + $10,500 = $91,500."
+},
+{
+"id": "8-x12",
+"topic": "pandl",
+"file": 1,
+"q": "Which year do you use, and why?",
+"o": [
+"FY26, because income is falling",
+"FY25, because it is higher",
+"The average",
+"Neither"
+],
+"hint": "Trend.",
+"why": "Falling means the latest, lower year."
+},
+{
+"id": "8-x13",
+"topic": "structure",
+"file": 1,
+"q": "In FY26, how much of the trust’s profit went to the two borrowers?",
+"n": 66000.0,
+"u": "$",
+"calc": "40000+26000",
+"hint": "Read the distributions.",
+"why": "$40,000 + $26,000 = $66,000. The rest went to their adult son."
+},
+{
+"id": "8-x14",
+"topic": "altdoc",
+"file": 1,
+"q": "What are the last two quarters’ sales in total, without GST?",
+"n": 185000.0,
+"u": "$",
+"calc": "(104500+99000)/1.1",
+"hint": "Add, then ÷ 1.1.",
+"why": "$203,500 ÷ 1.1 = $185,000."
+},
+{
+"id": "8-x15",
+"topic": "altdoc",
+"file": 1,
+"q": "The same two quarters a year before totalled $209,000 without GST. How much have sales fallen?",
+"n": 24000.0,
+"u": "$",
+"calc": "209000-185000",
+"hint": "Subtract.",
+"why": "$209,000 − $185,000 = $24,000."
+},
+{
+"id": "8-x16",
+"topic": "structure",
+"file": 1,
+"q": "How much does the trust owe the ATO?",
+"n": 31400.0,
+"u": "$",
+"calc": "31400",
+"hint": "Look at the tax account.",
+"why": "It owes $31,400, with no payment plan."
+},
+{
+"id": "8-x17",
+"topic": "structure",
+"file": 1,
+"q": "Which are major issues?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Falling profit and sales",
+"The ATO debt with no plan",
+"$15,000 went to a son who is not a borrower",
+"The trustee is a company",
+"The business is 9 years old"
+],
+"hint": "Three change the decision.",
+"why": "A company trustee and a long history are normal or good."
+},
+{
+"id": "8-x18",
+"topic": "pandl",
+"file": 1,
+"q": "Your verdict?",
+"o": [
+"More information needed: falling trade and ATO debt must be explained",
+"Ready to submit",
+"Approve with FY25 income",
+"No issues"
+],
+"hint": "Open questions.",
+"why": "The trend, the tax debt and the distributions need answers first."
+}
+]
+},
+"files": {
+"F15": {
+"title": "File 15: Erin Blake, Blake Joinery Pty Ltd",
+"docs": [
+{
+"name": "Structure",
+"head": "Company search summary (fictional)",
+"meta": [
+"Blake Joinery Pty Ltd"
+],
+"rows": [
+[
+"Registered",
+"March 2018"
+],
+[
+"Director",
+"Erin Blake"
+],
+[
+"Shares",
+"100 of 100 held by Erin Blake"
+],
+[
+"Business",
+"Kitchen joinery, 4 staff"
+]
+]
+},
+{
+"name": "Company P&L",
+"head": "Profit and loss",
+"meta": [
+"Years ended 30 June"
+],
+"table": {
+"cols": [
+"Line",
+"FY 2024–25",
+"FY 2025–26"
+],
+"rows": [
+[
+"Sales",
+"612,000",
+"688,000"
+],
+[
+"Government grant (one-off)",
+"0",
+"9,000"
+],
+[
+"Cost of goods",
+"281,000",
+"309,000"
+],
+[
+"Wages, staff",
+"148,000",
+"163,000"
+],
+[
+"Wage, Erin Blake",
+"75,000",
+"80,000"
+],
+[
+"Depreciation",
+"8,200",
+"21,500"
+],
+[
+"Other overheads",
+"58,800",
+"71,500"
+],
+[
+"Net profit",
+"41,000",
+"52,000"
+]
+]
+}
+},
+{
+"name": "Company health",
+"head": "Summary at 31 December 2026",
+"meta": [
+"Prepared for training"
+],
+"rows": [
+[
+"Cash at bank",
+"$68,000"
+],
+[
+"ATO",
+"Up to date, nothing owing"
+],
+[
+"Equipment loan",
+"None"
+],
+[
+"BAS, last 2 quarters",
+"Sales up 6% on last year"
+]
+]
+}
+]
+},
+"F16": {
+"title": "File 16: Dimitri and Ana Petrou, Petrou Family Trust",
+"docs": [
+{
+"name": "Structure",
+"head": "Trust summary (fictional)",
+"meta": [
+"Petrou Family Trust, family restaurant"
+],
+"rows": [
+[
+"Trustee",
+"Petrou Foods Pty Ltd (directors Dimitri and Ana)"
+],
+[
+"Type",
+"Discretionary trust"
+],
+[
+"Trading since",
+"2017"
+],
+[
+"Borrowers",
+"Dimitri and Ana Petrou"
+]
+]
+},
+{
+"name": "Trust P&L",
+"head": "Profit and loss",
+"meta": [
+"Years ended 30 June"
+],
+"table": {
+"cols": [
+"Line",
+"FY 2024–25",
+"FY 2025–26"
+],
+"rows": [
+[
+"Sales",
+"455,000",
+"421,000"
+],
+[
+"Cost of goods",
+"159,000",
+"155,000"
+],
+[
+"Wages, staff",
+"108,000",
+"104,000"
+],
+[
+"Rent",
+"48,000",
+"51,000"
+],
+[
+"Depreciation",
+"12,000",
+"10,500"
+],
+[
+"Other overheads",
+"30,000",
+"19,500"
+],
+[
+"Net profit",
+"98,000",
+"81,000"
+]
+]
+}
+},
+{
+"name": "Distributions",
+"head": "Who received the FY 2025–26 profit",
+"meta": [
+"Trust tax return"
+],
+"rows": [
+[
+"Dimitri",
+"$40,000"
+],
+[
+"Ana",
+"$26,000"
+],
+[
+"Theo (adult son, not a borrower)",
+"$15,000"
+]
+]
+},
+{
+"name": "BAS and tax",
+"head": "BAS summary and ATO account",
+"meta": [
+"Last two quarters"
+],
+"rows": [
+[
+"G1, July to September 2026",
+"$104,500 including GST"
+],
+[
+"G1, October to December 2026",
+"$99,000 including GST"
+],
+[
+"Same two quarters in 2025",
+"$209,000 without GST"
+],
+[
+"ATO account",
+"$31,400 owing, no payment plan"
+]
+]
+}
+]
+}
+}
+}

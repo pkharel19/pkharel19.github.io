@@ -1,0 +1,1977 @@
+{
+"id": 10,
+"title": "Deal craft",
+"intro": "Put it together: structure a deal, pick the lender, write the note, spot fraud and get to settlement.",
+"chapters": [
+{
+"id": "10-1",
+"title": "Structuring a deal",
+"topic": "deal",
+"mins": 90,
+"goal": "Turn a client’s goals into a loan structure you can defend.",
+"lesson": [
+{
+"h": "Start from goals, not products",
+"p": [
+"First the goals. Then the problems. Then the structure. If you start from a product, you will bend the client to fit it."
+]
+},
+{
+"h": "The seven choices",
+"p": [
+"**Who** borrows. **How much.** **What security.** **How many splits.** **Fixed or variable.** **P&I or interest only.** **Features**, such as offset."
+]
+},
+{
+"h": "Why split a loan",
+"p": [
+"One **split** can be fixed for certainty and one variable for extra repayments and offset. Another reason is **purpose**: keep home debt and investment debt apart, because the tax treatment can differ. Mixing them makes the accountant’s work hard."
+]
+},
+{
+"h": "Test the structure",
+"p": [
+"Check the LVR, LMI, serviceability, DTI and funds left. Then ask: ‘What happens if they sell, have a baby or lose a job?’"
+]
+},
+{
+"h": "One recommendation",
+"p": [
+"Give one structure, with your reason. Two half-ideas leave the client more confused."
+]
+}
+],
+"example": {
+"h": "Kiran and Asha",
+"p": [
+"Goals: certainty for three years while Asha studies, and freedom to pay extra. Loan **$520,000**. Savings left **$24,000**.",
+"**Structure:** $340,000 fixed for 3 years, $180,000 variable with offset. Both P&I.",
+"Share fixed: **65.38%**.",
+"**Why:** most of the repayment is certain. The $24,000 in offset cuts interest on the variable part, and extra repayments go there too.",
+"**Downside:** break costs on the fixed part if they sell early. They plan to stay 6 years."
+],
+"check": "Goal, structure, reason, downside. All four, every time."
+},
+"glossary": [
+[
+"Loan split",
+"One loan divided into parts with different terms."
+],
+[
+"Structure",
+"How the loan is set up."
+],
+[
+"Loan purpose",
+"What the borrowed money is used for."
+]
+],
+"practice": [
+{
+"id": "10-1-p1",
+"q": "Loan $600,000, 60% fixed. How much is fixed?",
+"n": 360000.0,
+"u": "$",
+"calc": "600000*.6",
+"hint": "× 60%.",
+"why": "$600,000 × 60% = $360,000."
+},
+{
+"id": "10-1-p2",
+"q": "The other part has $35,000 in offset. On what amount is interest charged for that part?",
+"n": 205000.0,
+"u": "$",
+"calc": "240000-35000",
+"hint": "Variable part minus offset.",
+"why": "$240,000 − $35,000 = $205,000."
+},
+{
+"id": "10-1-p3",
+"q": "A client wants certainty and also wants to pay $1,000 extra a month. What fits?",
+"o": [
+"A split: part fixed, part variable",
+"100% fixed",
+"100% variable",
+"Interest only"
+],
+"hint": "Two goals.",
+"why": "Each part serves one goal."
+},
+{
+"id": "10-1-p4",
+"q": "A client borrows $60,000 against their home to buy shares. How should it be set up?",
+"o": [
+"As a separate split, so the purpose is clear",
+"Mixed into the home loan",
+"On a credit card",
+"Undocumented"
+],
+"hint": "Purpose.",
+"why": "A separate split keeps investment debt apart. Tax advice comes from the accountant."
+}
+],
+"whys": [
+{
+"id": "10-1-w1",
+"q": "Why should home debt and investment debt be kept in separate splits?",
+"model": "Because the purpose of borrowed money can change its tax treatment, mixing them makes it hard to show which interest belongs to what. Separate splits keep a clear record for the client’s accountant.",
+"checks": [
+"Says purpose matters",
+"Says mixing causes confusion",
+"Mentions the accountant or records"
+]
+},
+{
+"id": "10-1-w2",
+"q": "Why give one recommendation and not three options with no view?",
+"model": "Because the client came for advice, a list leaves the hard part to them. My job is to compare the options and say which fits their goals best and why, while still showing what else I looked at.",
+"checks": [
+"Says the client needs advice",
+"Says you compare and choose",
+"Mentions showing the other options"
+]
+}
+],
+"cheat": [
+"Goals, problems, structure, test, recommend.",
+"Seven choices: who, how much, security, splits, rate, repayment, features.",
+"Split for certainty and freedom, or for purpose.",
+"Always name the downside."
+],
+"links": [
+[
+"Moneysmart: choosing a home loan",
+"https://moneysmart.gov.au/home-loans/choosing-a-home-loan"
+]
+],
+"test": [
+{
+"id": "10-1-t1",
+"q": "Loan $480,000, fixed part $300,000. Share fixed?",
+"n": 62.5,
+"u": "%",
+"calc": "300000/480000*100",
+"hint": "÷ whole loan.",
+"why": "$300,000 ÷ $480,000 = 62.5%."
+},
+{
+"id": "10-1-t2",
+"q": "What comes first?",
+"o": [
+"The client’s goals",
+"The lender’s special offer",
+"The commission",
+"The term"
+],
+"hint": "Start from the person.",
+"why": "Goals drive everything else."
+},
+{
+"id": "10-1-t3",
+"q": "Which goal points to an offset?",
+"o": [
+"Keeping savings handy",
+"Never changing the repayment",
+"The lowest fee",
+"A shorter name"
+],
+"hint": "Savings beside the loan.",
+"why": "An offset rewards money kept in the account."
+},
+{
+"id": "10-1-t4",
+"q": "A client plans to sell in a year. What should you avoid?",
+"o": [
+"A long fixed rate",
+"Variable",
+"Offset",
+"P&I"
+],
+"hint": "Break costs.",
+"why": "Ending a fixed loan early can be costly."
+},
+{
+"id": "10-1-t5",
+"q": "Variable split $200,000 at 6.4%, offset $50,000. Yearly interest?",
+"n": 9600.0,
+"u": "$",
+"calc": "150000*.064",
+"hint": "Split minus offset.",
+"why": "$150,000 × 6.4% = $9,600."
+},
+{
+"id": "10-1-t6",
+"q": "You rate Capacity ‘strong’ but the file has a $90 shortfall. What is wrong?",
+"o": [
+"A shortfall means Capacity is weak until fixed",
+"Nothing",
+"Character is weak",
+"The LVR is wrong"
+],
+"hint": "Match the words to the numbers.",
+"why": "The rating must follow the result."
+},
+{
+"id": "10-1-t7",
+"q": "What belongs beside every recommendation?",
+"o": [
+"The reason and the downside",
+"A slogan",
+"A commission figure",
+"A photo"
+],
+"hint": "Honest advice.",
+"why": "The client should know both."
+},
+{
+"id": "10-1-t8",
+"q": "Interest only for a couple with no plan to repay the principal. What do you say?",
+"o": [
+"It does not fit their goals, so recommend P&I",
+"Fine",
+"Cheaper for ever",
+"Best for all"
+],
+"hint": "What happens to the debt?",
+"why": "The debt never falls during IO."
+}
+]
+},
+{
+"id": "10-2",
+"title": "Choosing the lender",
+"topic": "deal",
+"mins": 85,
+"goal": "Match a file to a lender’s rules, and prove the choice was fair.",
+"lesson": [
+{
+"h": "Policy before price",
+"p": [
+"A cheap loan that gets declined is the most expensive one. First cut the list to lenders whose **policy** fits. Then compare **cost**. Then **features** and **speed**."
+]
+},
+{
+"h": "The training lenders",
+"p": [
+"**Kurrajong Bank:** best rate, strict. **Harbourline Mutual:** flexible on casuals, probation and small units, up to 90% LVR. **Saltbush Specialist:** alt doc and past credit problems, up to 80%, higher rate. Open **Tools, Lender policies** to see the full table."
+]
+},
+{
+"h": "Use a grid",
+"p": [
+"List the client’s awkward points down the side and lenders across the top. Yes or no. Any ‘no’ needs a fix, or that lender is out."
+]
+},
+{
+"h": "Ask the BDM well",
+"p": [
+"One message: the scenario in three lines, one clear question, and ‘Please confirm by email.’ Keep the reply."
+]
+},
+{
+"h": "Record it",
+"p": [
+"‘Compared three. A was out on probation. B and C fit. B was $640 a year cheaper and has an offset, which the client wants.’"
+]
+}
+],
+"example": {
+"h": "A casual nurse",
+"p": [
+"Casual for **8 months**, overtime **$9,000** a year, unit of **44 m²**, LVR **88%** with LMI.",
+"**Kurrajong:** casual no (12 months), size no (50 m²). **Out.**",
+"**Harbourline:** casual yes (6 months), size yes (40 m²), LVR yes (90%). Counts 100% of overtime for health workers. **Fits.**",
+"**Saltbush:** LVR no (80%). **Out.**",
+"Only one lender fits, and that is a full answer to ‘why this lender?’"
+],
+"check": "Did you reach your lender by crossing others out for a written reason?"
+},
+"glossary": [
+[
+"Policy fit",
+"The file meets the lender’s rules."
+],
+[
+"Scenario",
+"A short summary of a deal to test with a lender."
+],
+[
+"Turnaround time",
+"How long a lender takes to answer."
+]
+],
+"practice": [
+{
+"id": "10-2-p1",
+"q": "Client: 4-month probation, 3 years in the same industry, 85% LVR. Who clearly fits?",
+"o": [
+"Harbourline",
+"Saltbush",
+"Nobody",
+"All three"
+],
+"hint": "Probation rule.",
+"why": "Harbourline accepts probation with 2 years in the same industry. Saltbush stops at 80%."
+},
+{
+"id": "10-2-p2",
+"q": "Client: self-employed for 15 months, 76% LVR. Who fits?",
+"o": [
+"Saltbush",
+"Kurrajong",
+"Harbourline",
+"None"
+],
+"hint": "Two years or one?",
+"why": "Saltbush takes alt doc from 12 months, up to 80%."
+},
+{
+"id": "10-2-p3",
+"q": "Lender B is 0.15% cheaper on $540,000. Yearly saving?",
+"n": 810.0,
+"u": "$",
+"calc": "540000*.0015",
+"hint": "× 0.15%.",
+"why": "$540,000 × 0.15% = $810."
+},
+{
+"id": "10-2-p4",
+"q": "Which BDM message is best?",
+"o": [
+"‘Casual nurse, 8 months, 88% LVR, 44 m² unit. Is the unit size okay at this LVR? Please confirm by email.’",
+"‘Can you do this?’",
+"‘Call me.’",
+"‘Is policy flexible?’"
+],
+"hint": "Scenario, question, proof.",
+"why": "It gives the facts and asks one thing."
+}
+],
+"whys": [
+{
+"id": "10-2-w1",
+"q": "Why check policy fit before price?",
+"model": "Because the lowest rate means nothing if the lender declines the loan. A decline costs time, leaves an enquiry on the credit report and could make the client miss a finance date. So you compare price only between lenders that would say yes.",
+"checks": [
+"Says a decline is possible",
+"Names a cost of a decline",
+"Ends with comparing only those that fit"
+]
+},
+{
+"id": "10-2-w2",
+"q": "Write a two-sentence reason for choosing Harbourline for the casual nurse.",
+"model": "Harbourline is the only lender of the three that accepts 8 months of casual work, a 44 m² unit and 88% LVR together. It also counts all of her overtime, which gives her the room she needs to afford the repayments comfortably.",
+"checks": [
+"Names the rules it meets",
+"Says the others do not",
+"Links to the client’s benefit"
+]
+}
+],
+"cheat": [
+"Policy, then cost, then features and speed.",
+"Grid: awkward points against lenders.",
+"BDM: three lines, one question, by email.",
+"Record who was out, and why."
+],
+"links": [
+[
+"ASIC: RG 273",
+"https://asic.gov.au/regulatory-resources/find-a-document/regulatory-guides/rg-273-mortgage-brokers-best-interests-duty/"
+]
+],
+"test": [
+{
+"id": "10-2-t1",
+"q": "Unit of 48 m², LVR 79%, PAYG, clean credit. Who is out?",
+"o": [
+"Kurrajong, on unit size",
+"Harbourline",
+"Saltbush",
+"Nobody"
+],
+"hint": "50 m².",
+"why": "48 is below Kurrajong’s minimum."
+},
+{
+"id": "10-2-t2",
+"q": "Paid defaults of $2,400 in total, LVR 78%. Who fits?",
+"o": [
+"Saltbush",
+"Kurrajong",
+"Harbourline",
+"Kurrajong and Harbourline"
+],
+"hint": "Past credit problems.",
+"why": "Saltbush accepts paid defaults to 80%."
+},
+{
+"id": "10-2-t3",
+"q": "Two lenders fit. One is $300 a year cheaper, the other approves in 2 days. Finance is due in 4 days and the cheaper one takes 9. Who?",
+"o": [
+"The fast one, with the reason recorded",
+"The cheap one",
+"Neither",
+"Both"
+],
+"hint": "What does the client need?",
+"why": "Missing the date could cost far more than $300."
+},
+{
+"id": "10-2-t4",
+"q": "0.35% difference on $610,000. Yearly cost?",
+"n": 2135.0,
+"u": "$",
+"calc": "610000*.0035",
+"hint": "× 0.35%.",
+"why": "$610,000 × 0.35% = $2,135."
+},
+{
+"id": "10-2-t5",
+"q": "What is the proof of a BDM’s answer?",
+"o": [
+"An email kept on file",
+"Your memory",
+"A phone log with no details",
+"A smile"
+],
+"hint": "Written.",
+"why": "If the assessor disagrees, you can show it."
+},
+{
+"id": "10-2-t6",
+"q": "LVR 93% including LMI, PAYG, standard house. Who fits?",
+"o": [
+"Kurrajong",
+"Harbourline",
+"Saltbush",
+"None"
+],
+"hint": "Maximum LVRs: 95, 90, 80.",
+"why": "Only Kurrajong goes above 90%."
+},
+{
+"id": "10-2-t7",
+"q": "You always use the same lender. What could an auditor ask?",
+"o": [
+"How do you know it was best for each client?",
+"Why are you loyal?",
+"Nothing",
+"Can I have a pen?"
+],
+"hint": "Best interests.",
+"why": "You need evidence for each client."
+},
+{
+"id": "10-2-t8",
+"q": "A lender changed its policy yesterday. What do you do?",
+"o": [
+"Check the current policy on the day you submit",
+"Use your old notes",
+"Hope",
+"Ask the client"
+],
+"hint": "Policies move.",
+"why": "Always use the current version."
+}
+]
+},
+{
+"id": "10-3",
+"title": "The submission note",
+"topic": "note",
+"mins": 90,
+"goal": "Write a note that lets an assessor say yes without calling you.",
+"lesson": [
+{
+"h": "Who reads it",
+"p": [
+"A busy assessor, maybe the 20th file of the day. Give them the answer first, then the proof. No story they do not need."
+]
+},
+{
+"h": "Eleven headings",
+"p": [
+"Deal summary. Applicants. Requirements and objectives. Employment and income. Expenses and debts. Serviceability. Funds to complete. Security. Credit history. Risks and mitigants. Why this lender, and conditions. The **Submission note** tool has all of them."
+]
+},
+{
+"h": "Strong lines have numbers",
+"p": [
+"**Weak:** ‘Good savings.’ **Strong:** ‘Saved $1,800 a month for 9 months, statements attached.’ **Weak:** ‘Stable job.’ **Strong:** ‘Permanent, 6 years, same employer.’"
+]
+},
+{
+"h": "Risks before they ask",
+"p": [
+"Name the weak points yourself. An assessor trusts a note that is honest. Each risk gets its **own** mitigant that answers **that** risk."
+]
+},
+{
+"h": "Conditions",
+"p": [
+"If the deal depends on something, it is a **condition**: ‘Visa 0846 to be closed before settlement, letter to follow.’ Leaving it out is the most common mistake."
+]
+},
+{
+"h": "Last check",
+"p": [
+"Each figure in the note must match a document and the calculator. One wrong number makes the assessor doubt the rest."
+]
+}
+],
+"example": {
+"h": "One risk, done properly",
+"p": [
+"**Risk:** ‘LVR of 92% including LMI leaves a small cushion.’",
+"**But:** ‘Standard 3-bedroom house in a city of 200,000. Valuation matched the price, and all ratings are 2.’",
+"**So:** ‘Easy to sell if needed, and within the 95% cap.’",
+"Compare a poor mitigant: ‘But the client has a good job.’ True, but it answers a different risk."
+],
+"check": "Cover the mitigant with your hand. Read the risk. Would this fact calm **that** worry?"
+},
+"glossary": [
+[
+"Submission note",
+"The summary sent to the lender with an application."
+],
+[
+"RFI",
+"Request for information: the lender asks for more."
+],
+[
+"Condition",
+"Something that must happen before or at settlement."
+]
+],
+"practice": [
+{
+"id": "10-3-p1",
+"q": "Which is the strongest line?",
+"o": [
+"‘Rent of $540 a week paid on time for 26 months, ledger attached.’",
+"‘Good tenant.’",
+"‘Always pays.’",
+"‘Nice person.’"
+],
+"hint": "Number and proof.",
+"why": "It can be checked."
+},
+{
+"id": "10-3-p2",
+"q": "The surplus passes only if a card is closed. Where must this appear?",
+"o": [
+"As a condition, as well as in serviceability",
+"Nowhere",
+"Only in your head",
+"In the security section"
+],
+"hint": "The deal depends on it.",
+"why": "A condition makes sure it happens."
+},
+{
+"id": "10-3-p3",
+"q": "Risk: ‘Surplus is only $95 a month.’ Which mitigant answers it?",
+"o": [
+"‘But they hold $31,000 in savings after settlement and rent today is higher than the new repayment.’",
+"‘But the house is brick.’",
+"‘But the credit report is clean.’",
+"‘But they are first home buyers.’"
+],
+"hint": "What helps a thin budget?",
+"why": "Spare savings and proof they already pay more."
+},
+{
+"id": "10-3-p4",
+"q": "The note says income $104,500. The calculator says $105,400. What do you do?",
+"o": [
+"Find the right figure and fix it before sending",
+"Send it",
+"Round both",
+"Use the higher"
+],
+"hint": "Swapped digits.",
+"why": "One wrong figure damages trust in the rest."
+}
+],
+"whys": [
+{
+"id": "10-3-w1",
+"q": "Rewrite as a strong line: ‘The client has good savings.’ Facts: $48,600 balance, $1,500 a month for 14 months, no large deposits.",
+"model": "The client has $48,600 in genuine savings, built by regular transfers of $1,500 a month over 14 months, with no large or unexplained deposits. Statements attached.",
+"checks": [
+"Gives the balance",
+"Gives the pattern with numbers",
+"Mentions the statements"
+]
+},
+{
+"id": "10-3-w2",
+"q": "Why tell the assessor about a weak point they might not notice?",
+"model": "Because they will probably find it, and then they will wonder what else was left out. If I raise it first with a good answer, the file is easier to trust, and it avoids a question that would delay the client.",
+"checks": [
+"Says they will likely find it",
+"Mentions trust",
+"Ends with a benefit to the client or timing"
+]
+}
+],
+"cheat": [
+"Answer first, then proof.",
+"Eleven headings, no blanks.",
+"Strong line = number + proof.",
+"Risk, but, facts, so.",
+"Anything the deal depends on is a condition.",
+"Every figure matches a document."
+],
+"links": [
+[
+"ASIC: Responsible lending",
+"https://www.asic.gov.au/responsiblelending"
+]
+],
+"test": [
+{
+"id": "10-3-t1",
+"q": "What goes in the deal summary?",
+"o": [
+"Purpose, loan, LVR, LMI, product",
+"The client’s life story",
+"The agent’s name only",
+"The weather"
+],
+"hint": "The deal in two lines.",
+"why": "It tells the assessor what you want."
+},
+{
+"id": "10-3-t2",
+"q": "Which word should you avoid in a mitigant?",
+"o": [
+"‘Hopefully’",
+"‘Statements’",
+"‘But’",
+"‘Attached’"
+],
+"hint": "Fact or wish?",
+"why": "A mitigant is a fact, not a hope."
+},
+{
+"id": "10-3-t3",
+"q": "Which belong under conditions?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Store card to be closed",
+"Car loan to be paid out at settlement",
+"Updated payslip before formal approval",
+"The client’s age",
+"The valuation figure"
+],
+"hint": "Must happen.",
+"why": "Three are things that still have to be done."
+},
+{
+"id": "10-3-t4",
+"q": "You copied a risk from the last file by mistake. What is the danger?",
+"o": [
+"The assessor sees it does not match and doubts the whole note",
+"None",
+"It looks thorough",
+"The rate rises"
+],
+"hint": "Trust.",
+"why": "Write each note fresh."
+},
+{
+"id": "10-3-t5",
+"q": "What is an RFI?",
+"o": [
+"A lender’s request for more information",
+"A refund",
+"A rate discount",
+"A type of valuation"
+],
+"hint": "What does a good note avoid?",
+"why": "Each RFI costs the client time."
+},
+{
+"id": "10-3-t6",
+"q": "Where do you explain a $620 default?",
+"o": [
+"Credit history, and in risks and mitigants",
+"Security",
+"Funds to complete",
+"Nowhere"
+],
+"hint": "Two places.",
+"why": "State it as a fact, then answer it as a risk."
+},
+{
+"id": "10-3-t7",
+"q": "How should the income section end?",
+"o": [
+"With the total used and how it was worked out",
+"With a joke",
+"With HEM",
+"With the LVR"
+],
+"hint": "The figure they need.",
+"why": "The assessor needs the total and the method."
+},
+{
+"id": "10-3-t8",
+"q": "Your note is 4 pages for a simple PAYG loan. What should you do?",
+"o": [
+"Cut it to what the assessor needs",
+"Add more",
+"Use smaller text",
+"Send it"
+],
+"hint": "Busy reader.",
+"why": "Simple deals deserve short notes."
+}
+]
+},
+{
+"id": "10-4",
+"title": "Fraud detection",
+"topic": "fraud",
+"mins": 85,
+"goal": "See the signs of fraud, and do the right thing calmly.",
+"lesson": [
+{
+"h": "Kinds of fraud",
+"p": [
+"**Identity:** not who they say. **Income:** false payslips or letters. **Asset:** false savings or hidden loans. **Property:** inflated price or a false sale. **Insider:** someone in the business helps."
+]
+},
+{
+"h": "Signs in documents",
+"p": [
+"Totals that do not add up. Round numbers each time. Fonts that change. A PDF made by editing software. Tax far too low for the pay. An employer with no website, a mobile number and a new ABN."
+]
+},
+{
+"h": "Signs in behaviour",
+"p": [
+"Great hurry. A third person who answers for the client. Documents that appear as soon as you ask, always perfect. Anger at simple questions."
+]
+},
+{
+"h": "Check the source",
+"p": [
+"Look up the employer yourself. Call the number on **their website**, not the one on the letter. Check the ABN. Compare payslip with bank credits and the ATO income statement."
+]
+},
+{
+"h": "What to do",
+"p": [
+"**Stop** the file. **Keep** everything as it is. **Do not** tell the client you suspect fraud. **Report** to your licensee or compliance manager. They decide the next step."
+]
+},
+{
+"h": "Never become part of it",
+"p": [
+"If you help ‘fix’ a document, or look away, you can lose your job, your career and face criminal charges. No client or target is worth it."
+]
+}
+],
+"example": {
+"h": "Checking a payslip in two minutes",
+"p": [
+"Gross **$4,615.38**, tax **$420.00**, net **$4,195.38**, fortnightly.",
+"Yearly: $4,615.38 × 26 = **$119,999.88**. Tax on $120,000 for 2026–27, with Medicare: **$28,920**, or about **$1,112.31** a fortnight.",
+"The payslip shows $420. That is far too low. The sums add up, but the tax does not make sense.",
+"Next: compare the bank credit and the ATO income statement. Then stop and report."
+],
+"check": "Two tests for any payslip: does it add up, and does the tax make sense?"
+},
+"glossary": [
+[
+"Fraud",
+"Lying or hiding facts to get money or an advantage."
+],
+[
+"Tip off",
+"Warn someone that they are suspected."
+],
+[
+"Metadata",
+"Hidden details of a file, such as what software made it."
+],
+[
+"Compliance manager",
+"The person who makes sure rules are followed."
+]
+],
+"practice": [
+{
+"id": "10-4-p1",
+"q": "Gross $3,000, tax $520, net shown as $2,580. What should net be?",
+"n": 2480.0,
+"u": "$",
+"calc": "3000-520",
+"hint": "Subtract.",
+"why": "$3,000 − $520 = $2,480. The payslip is $100 out."
+},
+{
+"id": "10-4-p2",
+"q": "The employer’s letter has only a mobile number. How do you verify?",
+"o": [
+"Find the business yourself and call its public number",
+"Call the mobile on the letter",
+"Ask the client to call",
+"Trust it"
+],
+"hint": "Who would answer the mobile?",
+"why": "A false letter can have a friend’s number."
+},
+{
+"id": "10-4-p3",
+"q": "Which set is the most worrying?",
+"o": [
+"New ABN, no website, perfect round pay, tax too low",
+"Old company, landline, odd cents",
+"A missing middle name",
+"A creased payslip"
+],
+"hint": "Count the signs.",
+"why": "Four signs together point to a false employer."
+},
+{
+"id": "10-4-p4",
+"q": "You are almost sure a statement was edited. What do you say to the client?",
+"o": [
+"‘We are still checking your file. I will be in touch.’",
+"‘We know it is fake.’",
+"‘Please send a better one.’",
+"‘You are in trouble.’"
+],
+"hint": "Do not tip off.",
+"why": "Be polite and neutral, and report inside the business."
+}
+],
+"whys": [
+{
+"id": "10-4-w1",
+"q": "Why should you call a number you found yourself?",
+"model": "Because someone who makes a false letter can also write a false phone number on it, and a friend may answer. A number from the company’s own website or a public listing is much more likely to reach the real employer.",
+"checks": [
+"Says the letter’s number could be false",
+"Says who might answer",
+"Ends with the independent source"
+]
+},
+{
+"id": "10-4-w2",
+"q": "Your manager says: ‘It’s a big deal, just let it through.’ What do you do, and why?",
+"model": "I do not let it through. I keep the documents, write down what I saw and report it to compliance or the licensee. If I ignore it I become part of the fraud, and the lender, the public and even the client could be harmed.",
+"checks": [
+"Says no",
+"Says who you report to",
+"Gives the reason"
+]
+}
+],
+"cheat": [
+"Add up the payslip. Test the tax.",
+"Verify employers from an independent source.",
+"Compare three: payslip, bank, ATO income statement.",
+"Stop, keep, do not tip off, report.",
+"Never fix or look away."
+],
+"links": [
+[
+"AUSTRAC",
+"https://www.austrac.gov.au"
+],
+[
+"Scamwatch",
+"https://www.scamwatch.gov.au"
+]
+],
+"test": [
+{
+"id": "10-4-t1",
+"q": "Gross $5,000, tax $1,210, salary sacrifice $300. Net should be?",
+"n": 3490.0,
+"u": "$",
+"calc": "5000-1210-300",
+"hint": "Take both off.",
+"why": "$5,000 − $1,510 = $3,490."
+},
+{
+"id": "10-4-t2",
+"q": "Payslips are $2,500.00, $2,500.00, $2,500.00, but the bank shows $1,980, $2,310 and $1,875. What does it suggest?",
+"o": [
+"The payslips may be false",
+"A bonus",
+"Overtime",
+"A bank error"
+],
+"hint": "They should match.",
+"why": "The real credits change and are lower."
+},
+{
+"id": "10-4-t3",
+"q": "Which behaviours are warning signs?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"A third person answers every question",
+"Anger at a simple check",
+"Extreme hurry with no reason",
+"Asking what LVR means",
+"Wanting a copy of the PA"
+],
+"hint": "Three are worrying.",
+"why": "Asking questions and wanting records are good signs."
+},
+{
+"id": "10-4-t4",
+"q": "A buyer and seller are cousins, and the price is $150,000 above similar homes. What is the risk?",
+"o": [
+"An inflated price to get a bigger loan",
+"A good deal",
+"Low rent",
+"A short term"
+],
+"hint": "Who gains?",
+"why": "The extra loan money could be shared."
+},
+{
+"id": "10-4-t5",
+"q": "Where do you record your concern?",
+"o": [
+"In a factual note to your licensee, kept confidential",
+"In an email to the client",
+"On social media",
+"Nowhere"
+],
+"hint": "Facts, private.",
+"why": "Keep to facts and follow the process."
+},
+{
+"id": "10-4-t6",
+"q": "A colleague’s files all use the same employer letter layout for different companies. What do you do?",
+"o": [
+"Report it to compliance",
+"Copy the layout",
+"Ask for a share",
+"Ignore it"
+],
+"hint": "Insider?",
+"why": "It may be fraud inside the business."
+},
+{
+"id": "10-4-t7",
+"q": "Which comparison is the strongest test of income?",
+"o": [
+"Payslip, bank credits and ATO income statement",
+"Payslip and business card",
+"Letter and logo",
+"Payslip and a photo"
+],
+"hint": "Three sources.",
+"why": "They come from different places."
+},
+{
+"id": "10-4-t8",
+"q": "You were wrong, and the document was real. Was reporting a mistake?",
+"o": [
+"No, you raised a fair concern properly",
+"Yes",
+"You will be fired",
+"Tell the client"
+],
+"hint": "Good faith.",
+"why": "Checking is the job. A calm report harms nobody."
+}
+]
+},
+{
+"id": "10-5",
+"title": "From approval to settlement",
+"topic": "settle",
+"mins": 80,
+"goal": "Keep a deal safe from conditional approval to the day the money moves.",
+"lesson": [
+{
+"h": "Conditional approval",
+"p": [
+"Read **every** condition the same day. Make a list: what, who, by when. Some are for the client, some for you, some for the lender."
+]
+},
+{
+"h": "The finance date",
+"p": [
+"The contract may have a **finance clause** with a date. If approval is not firm by then, the client must act: ask for more time or leave the contract. **Miss it and the deposit may be lost.** Put the date in your calendar on day one, with a reminder a week before. Legal questions go to the conveyancer."
+]
+},
+{
+"h": "Keep nothing changing",
+"p": [
+"Tell the client: no new debts, no job change, no big withdrawals until settlement. Lenders may check again before paying."
+]
+},
+{
+"h": "Loan documents",
+"p": [
+"The client signs the **loan contract** and **mortgage**. Help them read the main points: amount, rate, term, fees. Names must match ID exactly. The lender **certifies** the documents, then books settlement."
+]
+},
+{
+"h": "Settlement day",
+"p": [
+"Most settlements happen online. The lender pays, the title changes and the client gets keys. Check **funds to complete** two days before. A shortfall on the day is a disaster."
+]
+},
+{
+"h": "After",
+"p": [
+"Call the client. Check the first repayment date, the offset link and the closed cards. Plan a review in 12 months."
+]
+}
+],
+"example": {
+"h": "A conditions list",
+"p": [
+"Approved 2 March. Finance clause **9 March**. Settlement **30 March**.",
+"**1.** Updated payslip: client, 4 March. **2.** Visa closed: client, 5 March. **3.** Valuation: lender, 6 March. **4.** Building insurance from 30 March: client, 20 March.",
+"Items 1 to 3 must be done before the **9th**. Item 4 can wait, but not past settlement."
+],
+"check": "Sort the list by date, not by how easy each item is."
+},
+"glossary": [
+[
+"Finance clause",
+"A contract term that depends on loan approval by a date."
+],
+[
+"Certified documents",
+"Signed papers the lender has checked and accepted."
+],
+[
+"Settlement agent",
+"The person who completes the exchange."
+],
+[
+"Cooling-off period",
+"A short time when a buyer may be able to withdraw. Rules differ by state."
+]
+],
+"practice": [
+{
+"id": "10-5-p1",
+"q": "Which condition is most urgent? Finance date is Friday.",
+"o": [
+"The valuation, which is not booked yet",
+"Insurance for next month",
+"Setting up the offset",
+"A thank-you card"
+],
+"hint": "What does approval depend on?",
+"why": "Without a valuation there is no unconditional approval by Friday."
+},
+{
+"id": "10-5-p2",
+"q": "Two weeks before settlement the client buys a car on finance. What do you do?",
+"o": [
+"Tell the lender and re-run the numbers now",
+"Hope nobody sees",
+"Cancel the car for them",
+"Wait until after"
+],
+"hint": "Something changed.",
+"why": "The approval was based on the old position."
+},
+{
+"id": "10-5-p3",
+"q": "Price $600,000 + costs $25,000 − loan $540,000 − deposit paid $30,000. What is needed at settlement?",
+"n": 55000.0,
+"u": "$",
+"calc": "600000+25000-540000-30000",
+"hint": "Take off what is already covered.",
+"why": "$625,000 − $570,000 = $55,000."
+},
+{
+"id": "10-5-p4",
+"q": "The loan contract says ‘Sara Jon’, her passport says ‘Sara John’. What do you do?",
+"o": [
+"Get it corrected before signing",
+"Sign it anyway",
+"Change the passport",
+"Write the missing letter in"
+],
+"hint": "Exact names.",
+"why": "Wrong names delay or stop settlement."
+}
+],
+"whys": [
+{
+"id": "10-5-w1",
+"q": "Why must the finance date be watched so closely?",
+"model": "Because after that date the client may have to buy even if the loan fails. If approval is not firm and nobody asked for more time, they could lose their deposit or face a claim from the seller.",
+"checks": [
+"Says the protection ends",
+"Says what they could lose",
+"Mentions asking for more time"
+]
+},
+{
+"id": "10-5-w2",
+"q": "Why tell clients not to change jobs or borrow before settlement?",
+"model": "Because the approval was given on the facts at that time. If income or debts change, the lender can check again and withdraw, and by then the client may have a contract they must complete.",
+"checks": [
+"Says approval depends on the facts",
+"Says the lender can re-check",
+"Ends with the harm"
+]
+}
+],
+"cheat": [
+"Conditions: what, who, by when.",
+"Finance date in the calendar on day one.",
+"No new debts, job changes or big withdrawals.",
+"Names exact. Funds checked two days before.",
+"After settlement: first repayment, offset, closures, review."
+],
+"links": [
+[
+"Moneysmart: home loans",
+"https://moneysmart.gov.au/home-loans"
+]
+],
+"test": [
+{
+"id": "10-5-t1",
+"q": "What makes an approval unconditional?",
+"o": [
+"All the conditions are met",
+"The client is happy",
+"The deposit is paid",
+"The contract is signed"
+],
+"hint": "Nothing left.",
+"why": "The lender has no more requirements."
+},
+{
+"id": "10-5-t2",
+"q": "Price $545,000, costs $21,000, loan $490,500, deposit paid $27,250. Needed at settlement?",
+"n": 48250.0,
+"u": "$",
+"calc": "545000+21000-490500-27250",
+"hint": "Price + costs − loan − deposit paid.",
+"why": "$566,000 − $517,750 = $48,250."
+},
+{
+"id": "10-5-t3",
+"q": "The client has $46,000. What is left after settlement?",
+"n": -2250.0,
+"u": "$",
+"calc": "46000-48250",
+"hint": "Available minus needed.",
+"why": "$46,000 − $48,250 = −$2,250. They are short, so act now."
+},
+{
+"id": "10-5-t4",
+"q": "You find this three days before settlement. First step?",
+"o": [
+"Call the client and the conveyancer today",
+"Wait",
+"Email the lender next week",
+"Cancel everything"
+],
+"hint": "Time.",
+"why": "Early calls leave room for options, such as a gift with a letter."
+},
+{
+"id": "10-5-t5",
+"q": "Who advises on ending a contract under the finance clause?",
+"o": [
+"The conveyancer or solicitor",
+"You",
+"The BDM",
+"The valuer"
+],
+"hint": "Legal.",
+"why": "It is legal advice."
+},
+{
+"id": "10-5-t6",
+"q": "When must building insurance usually start?",
+"o": [
+"By settlement, or earlier if the state’s rules say so",
+"A year later",
+"Never",
+"After the first repayment"
+],
+"hint": "The lender needs it.",
+"why": "Ask the conveyancer about your state."
+},
+{
+"id": "10-5-t7",
+"q": "After settlement, which call matters most in the first month?",
+"o": [
+"Checking the first repayment and offset are working",
+"Selling a credit card",
+"Asking for a gift",
+"None"
+],
+"hint": "Small errors grow.",
+"why": "It catches set-up mistakes early."
+},
+{
+"id": "10-5-t8",
+"q": "What goes on your settlement checklist?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Funds ready",
+"Names correct",
+"Insurance in place",
+"The client’s favourite team",
+"Your commission"
+],
+"hint": "Three can stop settlement.",
+"why": "Each of them can delay or stop the day."
+}
+]
+},
+{
+"id": "10-6",
+"title": "A whole deal, start to finish",
+"topic": "note",
+"mins": 95,
+"goal": "Structure, match, write and protect one full deal.",
+"lesson": [
+{
+"h": "Bring it together",
+"p": [
+"Goals. Numbers. Risks. Lender. Structure. Note. Conditions. You have done each part. Now do them in one sitting, without hints if you can."
+]
+},
+{
+"h": "Time yourself",
+"p": [
+"A good analyst can first-check a simple file in about an hour. At the start it may take a day. Speed comes from a fixed order, not from rushing."
+]
+},
+{
+"h": "Ask for feedback",
+"p": [
+"Show your note to someone senior. Ask one question: ‘What would make you say no?’"
+]
+}
+],
+"example": {
+"h": "The first-hour plan",
+"p": [
+"**10 min:** read the application and goals. **20 min:** documents against claims. **15 min:** numbers. **10 min:** risks and lenders. **5 min:** list of questions.",
+"At the end you have a list of questions and a likely lender. The note comes after the answers."
+],
+"check": "If you are stuck for more than 5 minutes, write the question down and move on."
+},
+"glossary": [
+[
+"First check",
+"A quick, full look at a file before detailed work."
+],
+[
+"Workflow",
+"The fixed order in which you do a job."
+]
+],
+"practice": [
+{
+"id": "10-6-p1",
+"q": "What is the base loan?",
+"n": 613000.0,
+"u": "$",
+"calc": "680000-(96000-29000)",
+"hint": "Costs come out of savings first.",
+"why": "$96,000 − $29,000 = $67,000. $680,000 − $67,000 = $613,000."
+},
+{
+"id": "10-6-p2",
+"q": "What is the total LVR with $16,200 of LMI added?",
+"n": 92.53,
+"u": "%",
+"calc": "(613000+16200)/680000*100",
+"hint": "Add LMI, ÷ value.",
+"why": "$629,200 ÷ $680,000 = 92.53%."
+},
+{
+"id": "10-6-p3",
+"q": "What is their monthly result at Kurrajong, as the file stands? (Use a minus sign for a shortfall)",
+"n": -53.98,
+"u": "$",
+"calc": "10476.67-4250-570-420-5290.65",
+"hint": "Net income minus living, cards, car loan and the tested loan.",
+"why": "$10,476.67 − $10,530.65 = −$53.98."
+},
+{
+"id": "10-6-p4",
+"q": "They close the $10,000 card they do not use. New result?",
+"n": 326.02,
+"u": "$",
+"calc": "-53.98+380",
+"hint": "3.8% of $10,000.",
+"why": "−$53.98 + $380 = $326.02."
+},
+{
+"id": "10-6-p5",
+"q": "Which lender fits?",
+"o": [
+"Kurrajong, with the card closed",
+"Harbourline, up to 90%",
+"Saltbush, up to 80%",
+"None"
+],
+"hint": "Total LVR is above 90%.",
+"why": "Only Kurrajong goes above 90%."
+}
+],
+"whys": [
+{
+"id": "10-6-w1",
+"q": "Write the risks and mitigants section: two risks, each with its own mitigant.",
+"model": "Risk 1: the LVR is 92.53% with LMI, but it is a standard house in a large city, and the valuation matched the price with low ratings. Risk 2: the surplus is $326.02 after the card is closed, but they have paid $2,950 a month in rent and saved $2,000 a month, which shows they can carry the repayment.",
+"checks": [
+"Two different risks",
+"Each mitigant answers its own risk",
+"Uses numbers",
+"Names evidence"
+]
+},
+{
+"id": "10-6-w2",
+"q": "Write the recommendation and conditions.",
+"model": "I recommend Kurrajong: it is the only one of the three lenders that allows a total LVR of 92.53%. Structure: $400,000 fixed for 3 years for certainty and the rest variable with offset for extra repayments. Conditions: Mastercard 7710 closed before settlement with a letter, and an updated payslip for Liam.",
+"checks": [
+"Lender with reason",
+"Structure linked to goals",
+"The card closure as a condition"
+]
+}
+],
+"cheat": [
+"Goals, numbers, risks, lender, structure, note, conditions.",
+"Fixed order beats rushing.",
+"Ask: what would make you say no?",
+"Stuck? Write the question, move on."
+],
+"links": [
+[
+"Use the Submission note tool in this app, then compare with a colleague",
+"https://asic.gov.au/regulatory-resources/find-a-document/regulatory-guides/rg-273-mortgage-brokers-best-interests-duty/"
+]
+],
+"test": [
+{
+"id": "10-6-t1",
+"q": "What should you have after the first hour?",
+"o": [
+"A list of questions and a likely lender",
+"A finished approval",
+"A signed contract",
+"A commission"
+],
+"hint": "First check.",
+"why": "Answers come next, then the note."
+},
+{
+"id": "10-6-t2",
+"q": "Savings $77,000, costs $23,500, price $590,000. Base loan?",
+"n": 536500.0,
+"u": "$",
+"calc": "590000-(77000-23500)",
+"hint": "Costs first.",
+"why": "$77,000 − $23,500 = $53,500. $590,000 − $53,500 = $536,500."
+},
+{
+"id": "10-6-t3",
+"q": "With $12,900 LMI added, total LVR?",
+"n": 93.12,
+"u": "%",
+"calc": "(536500+12900)/590000*100",
+"hint": "Add, ÷ value.",
+"why": "$549,400 ÷ $590,000 = 93.12%."
+},
+{
+"id": "10-6-t4",
+"q": "Which lender allows that LVR?",
+"o": [
+"Kurrajong",
+"Harbourline",
+"Saltbush",
+"All"
+],
+"hint": "93%.",
+"why": "It is over 90%, so only Kurrajong."
+},
+{
+"id": "10-6-t5",
+"q": "The surplus depends on a card closing. You wrote the note but not the condition. What could happen?",
+"o": [
+"The loan is approved on a result that is not true yet",
+"Nothing",
+"The LVR drops",
+"The rate falls"
+],
+"hint": "It depends on it.",
+"why": "The assessor may find it, or the client may keep the card."
+},
+{
+"id": "10-6-t6",
+"q": "Who is the best person to read your note?",
+"o": [
+"Someone senior who will challenge it",
+"The client’s cousin",
+"Nobody",
+"The seller"
+],
+"hint": "Hard questions help.",
+"why": "A fresh, skilled reader sees gaps."
+},
+{
+"id": "10-6-t7",
+"q": "What makes you faster without more risk?",
+"o": [
+"The same order every time",
+"Skipping checks",
+"Guessing",
+"Copying old notes"
+],
+"hint": "Habit.",
+"why": "A fixed order means you forget less."
+},
+{
+"id": "10-6-t8",
+"q": "Which question is best to ask about your own file?",
+"o": [
+"What would make me say no?",
+"Is it pretty?",
+"Is it long?",
+"Who else has seen it?"
+],
+"hint": "Think like the assessor.",
+"why": "It shows the weak points before they do."
+}
+],
+"file": "F19"
+}
+],
+"exam": {
+"id": "10-exam",
+"title": "Deal craft exam",
+"minutes": 60,
+"file": "F20",
+"questions": [
+{
+"id": "10-x1",
+"topic": "deal",
+"q": "A client wants certainty and an offset. What fits?",
+"o": [
+"Part fixed, part variable with offset",
+"All fixed",
+"Interest only",
+"A credit card"
+],
+"hint": "Two goals.",
+"why": "A split serves both."
+},
+{
+"id": "10-x2",
+"topic": "deal",
+"q": "What is checked first when choosing a lender?",
+"o": [
+"Policy fit",
+"Logo",
+"Commission",
+"App rating"
+],
+"hint": "Would they say yes?",
+"why": "Price only matters if the loan is accepted."
+},
+{
+"id": "10-x3",
+"topic": "note",
+"q": "Which is a proper mitigant for ‘3 months in the job’?",
+"o": [
+"‘But 8 years in the same trade, shown by letters.’",
+"‘But a 20% deposit.’",
+"‘But a nice house.’",
+"‘But low DTI.’"
+],
+"hint": "Same risk.",
+"why": "It answers the job risk."
+},
+{
+"id": "10-x4",
+"topic": "note",
+"q": "Where does ‘car loan to be paid out at settlement’ go?",
+"o": [
+"Conditions",
+"Applicants",
+"Security",
+"Goals"
+],
+"hint": "It must happen.",
+"why": "The deal depends on it."
+},
+{
+"id": "10-x5",
+"topic": "fraud",
+"q": "Gross $3,800, tax $760, net shown $3,140. What should net be?",
+"n": 3040.0,
+"u": "$",
+"calc": "3800-760",
+"hint": "Subtract.",
+"why": "$3,800 − $760 = $3,040."
+},
+{
+"id": "10-x6",
+"topic": "fraud",
+"q": "You suspect a false payslip. What do you do?",
+"o": [
+"Stop, keep it, report, do not tip off",
+"Ask for a new one",
+"Fix it",
+"Ignore it"
+],
+"hint": "Four steps.",
+"why": "Report through your licensee."
+},
+{
+"id": "10-x7",
+"topic": "settle",
+"q": "Price $510,000, costs $19,000, loan $459,000, deposit paid $25,500. Needed at settlement?",
+"n": 44500.0,
+"u": "$",
+"calc": "510000+19000-459000-25500",
+"hint": "Price + costs − loan − deposit.",
+"why": "$529,000 − $484,500 = $44,500."
+},
+{
+"id": "10-x8",
+"topic": "settle",
+"q": "The finance date is tomorrow and the approval is still conditional. What does the client need now?",
+"o": [
+"Advice from their conveyancer today",
+"A new car",
+"Patience",
+"A lower rate"
+],
+"hint": "Legal date.",
+"why": "They may need to ask for more time or use the clause."
+},
+{
+"id": "10-x9",
+"topic": "deal",
+"file": 1,
+"q": "What is the base loan for Zara and Tom?",
+"n": 511000.0,
+"u": "$",
+"calc": "560000-(71000-22000)",
+"hint": "Costs first.",
+"why": "$71,000 − $22,000 = $49,000. $560,000 − $49,000 = $511,000."
+},
+{
+"id": "10-x10",
+"topic": "deal",
+"file": 1,
+"q": "What base LVR will the lender use?",
+"n": 91.25,
+"u": "%",
+"calc": "511000/560000*100",
+"hint": "Price and valuation are equal.",
+"why": "$511,000 ÷ $560,000 = 91.25%."
+},
+{
+"id": "10-x11",
+"topic": "deal",
+"file": 1,
+"q": "The cap is 95%. How much room is there for LMI?",
+"n": 21000.0,
+"u": "$",
+"calc": "560000*.95-511000",
+"hint": "Largest total loan minus base loan.",
+"why": "$532,000 − $511,000 = $21,000."
+},
+{
+"id": "10-x12",
+"topic": "deal",
+"file": 1,
+"q": "What is the monthly result as the file stands, with all LMI added?",
+"n": 650.62,
+"u": "$",
+"calc": "9626.67-3600-304-650-4422.05",
+"hint": "Net minus living, cards, car and the tested loan.",
+"why": "$9,626.67 − $8,976.05 = $650.62."
+},
+{
+"id": "10-x13",
+"topic": "deal",
+"file": 1,
+"q": "Which lenders are out, and why?",
+"o": [
+"Harbourline (over 90%) and Saltbush (over 80%)",
+"Kurrajong (over 90%)",
+"None",
+"All, on income"
+],
+"hint": "Maximum LVRs.",
+"why": "The total LVR is above 90%."
+},
+{
+"id": "10-x14",
+"topic": "fraud",
+"file": 1,
+"q": "What should Tom’s net pay be, from his gross and tax?",
+"n": 2195.31,
+"u": "$",
+"calc": "2692.31-497",
+"hint": "Subtract.",
+"why": "$2,692.31 − $497 = $2,195.31."
+},
+{
+"id": "10-x15",
+"topic": "fraud",
+"file": 1,
+"q": "What does Tom’s payslip show?",
+"o": [
+"The net pay does not add up by $100",
+"It is correct",
+"The tax is missing",
+"It is monthly"
+],
+"hint": "Compare your sum.",
+"why": "The payslip says $2,295.31."
+},
+{
+"id": "10-x16",
+"topic": "fraud",
+"file": 1,
+"q": "What does the bank show for Tom?",
+"o": [
+"$2,195.31, which matches the correct sum and not the payslip",
+"$2,295.31",
+"Nothing",
+"$2,692.31"
+],
+"hint": "Read the salary credit.",
+"why": "The bank supports the sum, so the payslip itself is wrong."
+},
+{
+"id": "10-x17",
+"topic": "fraud",
+"file": 1,
+"q": "What do you do about it?",
+"o": [
+"Stop, keep the document and raise it with your licensee",
+"Use the payslip",
+"Correct the payslip",
+"Tell Tom it is fake"
+],
+"hint": "Mistake or altered?",
+"why": "You cannot tell which, so follow the process."
+},
+{
+"id": "10-x18",
+"topic": "settle",
+"file": 1,
+"q": "The finance date is 22 January and this is open on 19 January. What else is urgent?",
+"o": [
+"The clients should speak to their conveyancer about the date",
+"Ordering furniture",
+"The offset set-up",
+"The 12-month review"
+],
+"hint": "Three days.",
+"why": "They need to protect their position while it is checked."
+}
+]
+},
+"files": {
+"F19": {
+"title": "File 19: Liam and Grace Tan",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Applicants: Liam (33) and Grace Tan (32)",
+"Purpose: buy a first home to live in"
+],
+"rows": [
+[
+"Price",
+"$680,000"
+],
+[
+"Savings",
+"$96,000, saved $2,000 a month"
+],
+[
+"Costs",
+"$29,000"
+],
+[
+"Goals",
+"Certainty for 3 years. Able to pay extra. Plan to stay 7 years or more"
+],
+[
+"Rent now",
+"$2,950 a month"
+]
+]
+},
+{
+"name": "Income",
+"head": "Income summary (checked)",
+"meta": [
+"Permanent, both over 2 years"
+],
+"rows": [
+[
+"Liam",
+"Gross $96,000, net $6,230.00 a month"
+],
+[
+"Grace",
+"Gross $61,000, net $4,246.67 a month"
+],
+[
+"Total net",
+"$10,476.67 a month"
+]
+]
+},
+{
+"name": "Costs and debts",
+"head": "Expenses and debts (checked)",
+"meta": [
+"From statements"
+],
+"rows": [
+[
+"Living expenses, higher figure",
+"$4,250 a month"
+],
+[
+"Visa 3321",
+"Limit $5,000, used"
+],
+[
+"Mastercard 7710",
+"Limit $10,000, balance $0, not used"
+],
+[
+"Car loan",
+"$420 a month, balance $15,400"
+]
+]
+},
+{
+"name": "Property and loan",
+"head": "Valuation and lender figures",
+"meta": [
+"Prepared for training"
+],
+"rows": [
+[
+"Valuation",
+"$680,000, 3-bedroom house, large city, ratings all 2"
+],
+[
+"LMI premium",
+"$16,200"
+],
+[
+"Total loan tested at 9.5%",
+"$5,290.65 a month"
+],
+[
+"Credit reports",
+"Clean"
+]
+]
+}
+]
+},
+"F20": {
+"title": "File 20: Zara Hill and Tom Avery",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Applicants: Zara Hill (30) and Tom Avery (31)",
+"Purpose: buy a first home"
+],
+"rows": [
+[
+"Price",
+"$560,000"
+],
+[
+"Savings",
+"$71,000"
+],
+[
+"Costs",
+"$22,000"
+],
+[
+"Finance date",
+"22 January 2027"
+],
+[
+"Lender planned",
+"Kurrajong Bank (maximum 95% including LMI)"
+]
+]
+},
+{
+"name": "Income",
+"head": "Income summary",
+"meta": [
+"January 2027"
+],
+"rows": [
+[
+"Zara",
+"Gross $72,000, net $4,870.00 a month, checked"
+],
+[
+"Tom",
+"Gross $70,000 stated, net $4,756.67 a month used, still to be checked"
+],
+[
+"Total net used",
+"$9,626.67 a month"
+]
+]
+},
+{
+"name": "Tom payslip",
+"head": "Ridgeline Signs Pty Ltd (fictional)",
+"meta": [
+"Pay date 7 January 2027, fortnightly"
+],
+"table": {
+"cols": [
+"Item",
+"This pay"
+],
+"rows": [
+[
+"Base salary",
+"2,692.31"
+],
+[
+"Tax withheld",
+"−497.00"
+],
+[
+"Net pay",
+"2,295.31"
+]
+]
+}
+},
+{
+"name": "Tom bank account",
+"head": "Example Bank (fictional): everyday",
+"meta": [
+"Tom Avery",
+"January 2027"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"01 Jan",
+"Opening balance",
+"",
+"",
+"1,204.60"
+],
+[
+"05 Jan",
+"RENT SHARE",
+"450.00",
+"",
+"754.60"
+],
+[
+"07 Jan",
+"SALARY RIDGELINE",
+"",
+"2,195.31",
+"2,949.91"
+],
+[
+"12 Jan",
+"CAR LOAN",
+"650.00",
+"",
+"2,299.91"
+]
+]
+}
+},
+{
+"name": "Costs and loan",
+"head": "Checked figures",
+"meta": [
+"From statements"
+],
+"rows": [
+[
+"Living expenses, higher figure",
+"$3,600 a month"
+],
+[
+"Cards",
+"Total limits $8,000"
+],
+[
+"Car loan",
+"$650 a month"
+],
+[
+"Valuation",
+"$560,000"
+],
+[
+"LMI premium",
+"$14,900"
+],
+[
+"Total loan tested at 9.5%",
+"$4,422.05 a month"
+]
+]
+}
+]
+}
+}
+}

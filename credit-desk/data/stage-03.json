@@ -1,0 +1,2362 @@
+{
+"id": 3,
+"title": "Expenses and debts",
+"intro": "What the client spends and owes, how lenders count it, and how to find what was left out.",
+"chapters": [
+{
+"id": "3-1",
+"title": "Living expenses and HEM",
+"topic": "living",
+"mins": 75,
+"goal": "Choose the right living expense figure every time.",
+"lesson": [
+{
+"h": "Two figures, use the higher",
+"p": [
+"Lenders compare two numbers. The first is what the client **declares** they spend. The second is a **benchmark** called **HEM** (Household Expenditure Measure). It estimates modest spending for a family of that size, income and area.",
+"The lender uses the **higher** one. If a client says $1,800 and HEM says $2,900, the lender uses $2,900."
+]
+},
+{
+"h": "Why not trust the client",
+"p": [
+"People guess low. They forget yearly bills, gifts and repairs. HEM is a floor that stops an unrealistic budget from making a loan look affordable."
+]
+},
+{
+"h": "What sits outside HEM",
+"p": [
+"Some costs are not in the basic benchmark, so lenders add them **on top**: private school fees, childcare, child support paid, body corporate fees, and rent the client will keep paying. Policies differ, so check the list."
+]
+},
+{
+"h": "Monthly and yearly",
+"p": [
+"Put everything into **monthly** before you add. A $9,600 yearly school fee is $800 a month. Adding $9,600 to a monthly budget is the classic slip."
+]
+}
+],
+"example": {
+"h": "A family of four",
+"p": [
+"Declared: **$3,100** a month. HEM: **$3,450** a month. Private school fees: **$13,200 a year**.",
+"Step 1. Higher figure: **$3,450**.",
+"Step 2. School fees a month: $13,200 ÷ 12 = **$1,100**.",
+"Step 3. Total: $3,450 + $1,100 = **$4,550** a month."
+],
+"check": "Before you add, read each figure aloud with its period: ‘a month’, ‘a year’. If they differ, convert."
+},
+"glossary": [
+[
+"HEM",
+"Household Expenditure Measure: a benchmark for modest living costs."
+],
+[
+"Declared expenses",
+"What the client says they spend."
+],
+[
+"Benchmark",
+"A standard figure used to compare."
+],
+[
+"Discretionary spending",
+"Spending the client can choose to cut, such as eating out."
+],
+[
+"Fixed cost",
+"A cost that cannot easily be cut, such as school fees under contract."
+]
+],
+"practice": [
+{
+"id": "3-1-p1",
+"q": "Declared $2,400 a month, HEM $2,850. Which does the lender use?",
+"o": [
+"$2,850",
+"$2,400",
+"$2,625",
+"$5,250"
+],
+"hint": "The higher.",
+"why": "Lenders use the higher of the two."
+},
+{
+"id": "3-1-p2",
+"q": "Childcare is $145 a week. Monthly cost?",
+"n": 628.33,
+"u": "$",
+"calc": "145*52/12",
+"hint": "× 52 ÷ 12.",
+"why": "$145 × 52 ÷ 12 = $628.33.",
+"traps": [
+{
+"v": 580.0,
+"m": "Four weeks a month misses four weeks a year."
+}
+]
+},
+{
+"id": "3-1-p3",
+"q": "HEM $2,850, childcare $628.33 on top. Total monthly living expenses?",
+"n": 3478.33,
+"u": "$",
+"calc": "2850+145*52/12",
+"hint": "Add the monthly figures.",
+"why": "$2,850 + $628.33 = $3,478.33."
+},
+{
+"id": "3-1-p4",
+"q": "Bank statements show real spending of $3,900 a month. Declared is $2,900 and HEM is $3,100. What now?",
+"o": [
+"Ask about the gap and update the declared figure",
+"Use $2,900",
+"Use $3,100 and say nothing",
+"Average all three"
+],
+"hint": "You have seen evidence.",
+"why": "You cannot ignore what the statements show. Ask, update and then use the highest supported figure."
+}
+],
+"whys": [
+{
+"id": "3-1-w1",
+"q": "Why do lenders use the higher of HEM and declared expenses?",
+"model": "Because clients often forget costs or guess low, a low figure could make a loan look affordable when it is not. HEM sets a minimum, and if the client really spends more, the higher figure shows the true cost. So the lender always tests the safer number.",
+"checks": [
+"Says people underestimate",
+"Says HEM is a minimum",
+"Ends with the safer number or protecting the client"
+]
+},
+{
+"id": "3-1-w2",
+"q": "Why are school fees added on top of HEM?",
+"model": "Because HEM only covers modest, everyday spending. Private school fees are a large extra cost that many families do not have, and they must be paid every term, so leaving them out would overstate the money left for the loan.",
+"checks": [
+"Says what HEM covers",
+"Says school fees are extra",
+"Ends with the effect on money left"
+]
+}
+],
+"cheat": [
+"Use the higher of HEM and declared.",
+"Add outside items: childcare, school fees, child support, strata.",
+"Everything monthly before adding.",
+"Weekly to monthly: × 52 ÷ 12. Yearly to monthly: ÷ 12.",
+"Statements beat guesses. Ask about any gap."
+],
+"links": [
+[
+"Moneysmart budget planner",
+"https://moneysmart.gov.au/budgeting/budget-planner"
+]
+],
+"test": [
+{
+"id": "3-1-t1",
+"q": "HEM $3,200, declared $3,600, school fees $8,400 a year on top. Monthly total?",
+"n": 4300.0,
+"u": "$",
+"calc": "3600+8400/12",
+"hint": "Higher figure, plus monthly fees.",
+"why": "$3,600 + $700 = $4,300.",
+"traps": [
+{
+"v": 3900.0,
+"m": "Use the higher figure, $3,600."
+},
+{
+"v": 12000.0,
+"m": "Yearly fees were added to a monthly figure."
+}
+]
+},
+{
+"id": "3-1-t2",
+"q": "Childcare $220 a week. Monthly?",
+"n": 953.33,
+"u": "$",
+"calc": "220*52/12",
+"hint": "× 52 ÷ 12.",
+"why": "$220 × 52 ÷ 12 = $953.33."
+},
+{
+"id": "3-1-t3",
+"q": "What does HEM measure?",
+"o": [
+"Modest living costs for a similar household",
+"The client’s exact spending",
+"The value of the home",
+"The bank’s profit"
+],
+"hint": "It is a benchmark.",
+"why": "It estimates modest spending by household type."
+},
+{
+"id": "3-1-t4",
+"q": "Which costs are usually added on top of HEM?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Private school fees",
+"Child support paid",
+"Childcare",
+"Groceries",
+"Phone"
+],
+"hint": "Three are not everyday basics for all families.",
+"why": "Groceries and phone are normal living costs. The others are extra."
+},
+{
+"id": "3-1-t5",
+"q": "A client says: ‘I can live on $900 a month.’ HEM is $1,750. What do you use?",
+"o": [
+"$1,750",
+"$900",
+"$1,325",
+"$2,650"
+],
+"hint": "Floor.",
+"why": "HEM is the floor."
+},
+{
+"id": "3-1-t6",
+"q": "Yearly car registration and insurance total $2,160. Monthly?",
+"n": 180.0,
+"u": "$",
+"calc": "2160/12",
+"hint": "÷ 12.",
+"why": "$2,160 ÷ 12 = $180."
+},
+{
+"id": "3-1-t7",
+"q": "Takeaway of $350 a month is already inside the bank statement total you used. What do you do?",
+"o": [
+"Do not add it again",
+"Add it again",
+"Double it",
+"Remove rent"
+],
+"hint": "Count once.",
+"why": "It is already inside the total. Adding it again double counts it."
+},
+{
+"id": "3-1-t8",
+"q": "A colleague says, ‘Just lower the expenses so it passes.’ What is this?",
+"o": [
+"Misrepresentation, so refuse",
+"Good service",
+"Shading",
+"Normal practice"
+],
+"hint": "Is it true?",
+"why": "Changing true figures to get approval is misrepresentation."
+}
+]
+},
+{
+"id": "3-2",
+"title": "Credit cards and limits",
+"topic": "debts",
+"mins": 70,
+"goal": "Count a card by its limit, and use limits to fix a deal.",
+"lesson": [
+{
+"h": "The limit, not the balance",
+"p": [
+"A client can spend up to the **limit** tomorrow. So lenders count the limit, even if the balance is zero.",
+"**Training rule: 3.8% of the limit each month.** Many real lenders use a figure around 3% to 4%."
+]
+},
+{
+"h": "Overdrafts and store cards",
+"p": [
+"Store cards and bank **overdrafts** work the same way: count the limit. They are easy to miss because clients do not think of them as debts."
+]
+},
+{
+"h": "The easiest fix in lending",
+"p": [
+"An unused $15,000 card costs **$570 a month** in the calculator. Closing it, or cutting the limit, frees that room for the home loan. The client loses nothing they were using.",
+"Ask for proof: a closure letter or a statement showing the new limit."
+]
+},
+{
+"h": "Reading the conduct",
+"p": [
+"Red flags: always near the limit, only the **minimum payment**, **cash advances**, and late fees. These point to Character and Capacity."
+]
+}
+],
+"example": {
+"h": "Two cards",
+"p": [
+"Card A: limit **$12,000**, balance $0. Card B: limit **$6,000**, balance $2,300.",
+"Total limits: **$18,000**. Monthly commitment: $18,000 × 3.8% = **$684**.",
+"Close Card A: $6,000 × 3.8% = **$228**. Freed: **$456** a month."
+],
+"check": "The monthly figure should be far smaller than the limit. If you wrote $18,000 as the monthly cost, stop."
+},
+"glossary": [
+[
+"Credit limit",
+"The most a client can owe on a card."
+],
+[
+"Overdraft",
+"A limit that lets an account go below zero."
+],
+[
+"Minimum payment",
+"The smallest amount that keeps a card up to date."
+],
+[
+"Cash advance",
+"Taking cash from a credit card. It is costly and often a warning sign."
+],
+[
+"Maxed out",
+"At or very near the limit."
+]
+],
+"practice": [
+{
+"id": "3-2-p1",
+"q": "Card limit $9,000, balance $400. Monthly commitment at 3.8%?",
+"n": 342.0,
+"u": "$",
+"calc": "9000*.038",
+"hint": "Use the limit.",
+"why": "$9,000 × 3.8% = $342.",
+"traps": [
+{
+"v": 15.2,
+"m": "You used the balance. Lenders use the limit."
+},
+{
+"v": 9000.0,
+"m": "That is the limit, not the monthly cost."
+}
+]
+},
+{
+"id": "3-2-p2",
+"q": "The client cuts it to $3,000. New monthly commitment?",
+"n": 114.0,
+"u": "$",
+"calc": "3000*.038",
+"hint": "3.8% of the new limit.",
+"why": "$3,000 × 3.8% = $114."
+},
+{
+"id": "3-2-p3",
+"q": "How much room does that free up each month?",
+"n": 228.0,
+"u": "$",
+"calc": "6000*.038",
+"hint": "Old minus new.",
+"why": "$342 − $114 = $228."
+},
+{
+"id": "3-2-p4",
+"q": "A card has a $20,000 limit and has not been used for 3 years. What is the best question?",
+"o": [
+"Would you be happy to close it or reduce the limit?",
+"Why are you hiding it?",
+"Can you spend more on it?",
+"Can we leave it off the form?"
+],
+"hint": "It costs room for nothing.",
+"why": "Closing an unused card can fix a shortfall. Leaving it off would be false."
+}
+],
+"whys": [
+{
+"id": "3-2-w1",
+"q": "Why does a card with a $0 balance still reduce what a client can borrow?",
+"model": "Because the client can use the whole limit at any time without asking the lender. If they did, they would owe repayments on it, so the lender counts a monthly cost on the full limit and that leaves less for the home loan.",
+"checks": [
+"Says the full limit can be used any time",
+"Says it would create a repayment",
+"Ends with less borrowing room"
+]
+},
+{
+"id": "3-2-w2",
+"q": "Why is ‘always paying the minimum’ a warning sign?",
+"model": "Because it means the balance hardly falls and interest keeps growing. It suggests the client has no spare money each month, so a new home loan repayment could push them into trouble.",
+"checks": [
+"Says the balance hardly falls",
+"Says there is no spare money",
+"Links it to the new loan"
+]
+}
+],
+"cheat": [
+"Count the limit, not the balance.",
+"Monthly = limit × 3.8% (training rule).",
+"Overdrafts and store cards count too.",
+"Unused card? Close it or cut the limit, with proof.",
+"Warnings: maxed out, minimum only, cash advances."
+],
+"links": [
+[
+"Moneysmart: credit cards",
+"https://moneysmart.gov.au/credit-cards"
+]
+],
+"test": [
+{
+"id": "3-2-t1",
+"q": "Limits of $5,000, $8,000 and $2,000. Monthly at 3.8%?",
+"n": 570.0,
+"u": "$",
+"calc": "15000*.038",
+"hint": "Add the limits first.",
+"why": "$15,000 × 3.8% = $570.",
+"traps": [
+{
+"v": 15000.0,
+"m": "That is the total limit. Multiply by 3.8%."
+}
+]
+},
+{
+"id": "3-2-t2",
+"q": "An overdraft limit of $4,000, never used. Monthly at 3.8%?",
+"n": 152.0,
+"u": "$",
+"calc": "4000*.038",
+"hint": "Same as a card.",
+"why": "$4,000 × 3.8% = $152."
+},
+{
+"id": "3-2-t3",
+"q": "A file is $310 a month short. The client has an unused $10,000 card. How much room does closing it create?",
+"n": 380.0,
+"u": "$",
+"calc": "10000*.038",
+"hint": "3.8% of the limit.",
+"why": "$10,000 × 3.8% = $380, which covers the $310."
+},
+{
+"id": "3-2-t4",
+"q": "What proves a card is closed?",
+"o": [
+"A closure letter or final statement",
+"The client says so",
+"The card cut in half in a photo",
+"A budget"
+],
+"hint": "Independent and dated.",
+"why": "The lender wants a document from the card provider."
+},
+{
+"id": "3-2-t5",
+"q": "Which pattern worries a lender most?",
+"o": [
+"Three cash advances and the card at its limit",
+"Balance paid in full each month",
+"A low limit",
+"One purchase a month"
+],
+"hint": "Signs of running short.",
+"why": "Cash advances at the limit suggest the client needs cash to get by."
+},
+{
+"id": "3-2-t6",
+"q": "A client has five cards, all paid on time. What is the main issue?",
+"o": [
+"The total limits reduce capacity",
+"Character is ruined",
+"The property value falls",
+"LMI is refunded"
+],
+"hint": "Add them up.",
+"why": "Conduct is fine, but the limits still count."
+},
+{
+"id": "3-2-t7",
+"q": "A card costs $456 a month at 3.8%. What is its limit?",
+"n": 12000.0,
+"u": "$",
+"calc": "456/.038",
+"hint": "Work backwards: divide.",
+"why": "$456 ÷ 3.8% = $12,000."
+},
+{
+"id": "3-2-t8",
+"q": "The application says limit $5,000. The statement says $15,000. What do you do?",
+"o": [
+"Use $15,000 and correct the form",
+"Use $5,000",
+"Average them",
+"Ignore both"
+],
+"hint": "The document wins.",
+"why": "The statement is the proof. Update the application."
+}
+]
+},
+{
+"id": "3-3",
+"title": "Personal loans, car loans and leases",
+"topic": "debts",
+"mins": 75,
+"goal": "Turn any repayment into a monthly figure, and know what to do with loans that are nearly finished.",
+"lesson": [
+{
+"h": "Repayment, not balance",
+"p": [
+"For **serviceability** (can they afford it each month?) you count the **monthly repayment**. For **DTI** (how big are all the debts?) you count the **balance**. Write both down the first time you see the loan."
+]
+},
+{
+"h": "Convert to monthly",
+"p": [
+"Weekly × 52 ÷ 12. Fortnightly × 26 ÷ 12. Do not multiply fortnightly by 2."
+]
+},
+{
+"h": "Nearly finished",
+"p": [
+"If a loan ends in a few months, some lenders will ignore it. Each has its own cut-off, such as under 3 or 6 months left. Your job: check the statement for the end date, check the policy, and ask whether the client can pay it out before settlement."
+]
+},
+{
+"h": "Balloons and leases",
+"p": [
+"A **balloon** is a large amount left at the end of a car loan. Ask how the client will pay it. A **novated lease** shows on the payslip and not in the bank."
+]
+}
+],
+"example": {
+"h": "Kim’s commitments",
+"p": [
+"Car loan: **$265 a fortnight**, balance $19,400. Personal loan: **$95 a week**, balance $6,200.",
+"Car: $265 × 26 ÷ 12 = **$574.17**. Personal: $95 × 52 ÷ 12 = **$411.67**.",
+"Monthly total: **$985.83**. Balance total for DTI: **$25,600**."
+],
+"check": "Two columns: repayment and balance. Never put a balance in the repayment column."
+},
+"glossary": [
+[
+"Personal loan",
+"A loan with no property behind it, for any purpose."
+],
+[
+"Secured loan",
+"A loan with an asset behind it, such as a car."
+],
+[
+"Balloon payment",
+"A large last payment at the end of a loan."
+],
+[
+"Payout figure",
+"The exact amount needed to close a loan on a given day."
+],
+[
+"Serviceability",
+"Whether income covers all costs and repayments."
+]
+],
+"practice": [
+{
+"id": "3-3-p1",
+"q": "Car loan repayment $312 a fortnight. Monthly?",
+"n": 676.0,
+"u": "$",
+"calc": "312*26/12",
+"hint": "× 26 ÷ 12.",
+"why": "$312 × 26 ÷ 12 = $676.",
+"traps": [
+{
+"v": 624.0,
+"m": "Doubling misses two pays a year."
+}
+]
+},
+{
+"id": "3-3-p2",
+"q": "Personal loan $88 a week. Monthly?",
+"n": 381.33,
+"u": "$",
+"calc": "88*52/12",
+"hint": "× 52 ÷ 12.",
+"why": "$88 × 52 ÷ 12 = $381.33."
+},
+{
+"id": "3-3-p3",
+"q": "A car loan has $900 left at $450 a month. What should you do?",
+"o": [
+"Check the lender’s cut-off and the payout figure",
+"Leave it off the form",
+"Count it for 30 years without asking",
+"Tell the client to miss payments"
+],
+"hint": "Two months left.",
+"why": "It may be ignored or paid out, but only with proof and within policy."
+},
+{
+"id": "3-3-p4",
+"q": "For DTI, which figure from a car loan do you use?",
+"o": [
+"The balance owed",
+"The monthly repayment",
+"The car’s value",
+"The interest rate"
+],
+"hint": "DTI compares total debt with income.",
+"why": "DTI uses what is owed."
+}
+],
+"whys": [
+{
+"id": "3-3-w1",
+"q": "Why can paying out a small personal loan help more than a slightly bigger deposit?",
+"model": "Because the loan’s repayment is counted every month, clearing it removes that cost from the calculator. A small extra deposit only trims the home loan repayment a little, so the same cash can create more room when it clears the loan.",
+"checks": [
+"Says the repayment disappears",
+"Compares it with a small change in the home loan",
+"Ends with more room"
+]
+},
+{
+"id": "3-3-w2",
+"q": "Why must an undeclared car loan be taken seriously even if it is small?",
+"model": "Because it adds a repayment that was left out of the calculation, and it makes the lender wonder what else was not said. So you must ask, correct the form and keep the client’s explanation on file.",
+"checks": [
+"Names the repayment",
+"Names the trust issue",
+"Says what the analyst does"
+]
+}
+],
+"cheat": [
+"Serviceability: monthly repayment. DTI: balance.",
+"Fortnightly × 26 ÷ 12. Weekly × 52 ÷ 12.",
+"Nearly finished? Statement, policy, payout figure.",
+"Ask about balloons.",
+"Novated lease is on the payslip."
+],
+"links": [
+[
+"Moneysmart: car loans",
+"https://moneysmart.gov.au/loans/car-loans"
+]
+],
+"test": [
+{
+"id": "3-3-t1",
+"q": "Car loan $198 a week. Monthly?",
+"n": 858.0,
+"u": "$",
+"calc": "198*52/12",
+"hint": "× 52 ÷ 12.",
+"why": "$198 × 52 ÷ 12 = $858."
+},
+{
+"id": "3-3-t2",
+"q": "Repayments: $410 a month, $150 a fortnight. Monthly total?",
+"n": 735.0,
+"u": "$",
+"calc": "410+150*26/12",
+"hint": "Convert the second one.",
+"why": "$410 + $325 = $735.",
+"traps": [
+{
+"v": 560.0,
+"m": "Convert the fortnightly one to monthly first."
+}
+]
+},
+{
+"id": "3-3-t3",
+"q": "Balances: car $22,300, personal loan $8,750, card limit $5,000. Debt total to use in DTI?",
+"n": 36050.0,
+"u": "$",
+"calc": "22300+8750+5000",
+"hint": "Balances for loans, limit for the card.",
+"why": "$22,300 + $8,750 + $5,000 = $36,050."
+},
+{
+"id": "3-3-t4",
+"q": "A car loan has a $9,000 balloon due in 14 months. Why does it matter?",
+"o": [
+"The client must find $9,000 soon after buying",
+"It lowers the repayment for ever",
+"It is income",
+"It cancels the loan"
+],
+"hint": "What happens in 14 months?",
+"why": "They may need savings or a new loan, just after taking on a mortgage."
+},
+{
+"id": "3-3-t5",
+"q": "Where do you find a novated lease?",
+"o": [
+"Payslip deductions",
+"Council rates",
+"The contract of sale",
+"The valuation"
+],
+"hint": "It is paid through salary.",
+"why": "It comes out before pay arrives."
+},
+{
+"id": "3-3-t6",
+"q": "$14,500 personal loan at $395 a month. The client uses savings to clear it. Monthly room gained?",
+"n": 395.0,
+"u": "$",
+"calc": "395",
+"hint": "Which figure leaves the calculator?",
+"why": "The repayment goes, so $395 a month."
+},
+{
+"id": "3-3-t7",
+"q": "Policy ignores loans with under 3 months left. The statement shows 5 months left. What do you do?",
+"o": [
+"Count it, or have it paid out with proof",
+"Ignore it",
+"Change the statement",
+"Call it a card"
+],
+"hint": "5 is more than 3.",
+"why": "It does not meet the rule today."
+},
+{
+"id": "3-3-t8",
+"q": "Which column does ‘$18,200 balance’ belong in?",
+"o": [
+"Debt total for DTI",
+"Monthly commitments",
+"Living expenses",
+"Income"
+],
+"hint": "Size of debt, not monthly cost.",
+"why": "Balances measure size, repayments measure monthly cost."
+}
+]
+},
+{
+"id": "3-4",
+"title": "HELP, BNPL and child support",
+"topic": "debts",
+"mins": 80,
+"goal": "Count the commitments people forget.",
+"lesson": [
+{
+"h": "HELP study debt",
+"p": [
+"**HELP** (once called HECS) is repaid through tax, and only when income is above a threshold. For 2026–27 the threshold is **$69,528**. Above it, up to $129,717, the repayment is **15 cents for each dollar over $69,528**.",
+"It usually does not appear on a credit report. You find it on payslips, on tax documents, or by asking.",
+"Two rule changes help clients. Banks leave HELP out of **DTI** reporting. And a bank may ignore the repayment if the debt should be paid off within about 12 months."
+]
+},
+{
+"h": "Buy now, pay later",
+"p": [
+"**BNPL** is real credit. Since 10 June 2025 providers need a credit licence. Lenders count it, or ask for it to be closed. Many small accounts suggest the client runs short before payday."
+]
+},
+{
+"h": "Child support paid",
+"p": [
+"It is a fixed cost outside HEM. It may not stop until the child is 18. Check the assessment, not just the client’s memory."
+]
+},
+{
+"h": "Tax debt",
+"p": [
+"An ATO debt or payment plan is a commitment too. It matters most for self-employed clients."
+]
+}
+],
+"example": {
+"h": "HELP on $95,000",
+"p": [
+"Income **$95,000**. Threshold **$69,528**.",
+"Over the threshold: $95,000 − $69,528 = **$25,472**.",
+"Repayment: × 15% = **$3,820.80** a year, or **$318.40** a month.",
+"The size of the debt does not change this. $8,000 or $80,000 owing gives the same repayment this year."
+],
+"check": "HELP works like tax: take the threshold off first. 15% of the whole income is far too much."
+},
+"glossary": [
+[
+"HELP",
+"Higher Education Loan Program: government study loans, repaid through tax."
+],
+[
+"Threshold",
+"The income level where something starts to apply."
+],
+[
+"BNPL",
+"Buy now, pay later: credit that splits a purchase into parts."
+],
+[
+"Indexation",
+"A yearly rise in a debt to match living costs."
+],
+[
+"Payment plan",
+"An agreement to pay a debt in parts, often with the ATO."
+]
+],
+"practice": [
+{
+"id": "3-4-p1",
+"q": "Income $85,000 with a HELP debt. Yearly repayment for 2026–27?",
+"n": 2320.8,
+"u": "$",
+"calc": "(85000-69528)*.15",
+"hint": "15% of the part above $69,528.",
+"why": "$85,000 − $69,528 = $15,472. × 15% = $2,320.80.",
+"traps": [
+{
+"v": 12750.0,
+"m": "You charged 15% on the whole income. Take the threshold off first."
+}
+]
+},
+{
+"id": "3-4-p2",
+"q": "What is that a month?",
+"n": 193.4,
+"u": "$",
+"calc": "(85000-69528)*.15/12",
+"hint": "÷ 12.",
+"why": "$2,320.80 ÷ 12 = $193.40."
+},
+{
+"id": "3-4-p3",
+"q": "Income is $64,000. What is the compulsory HELP repayment?",
+"o": [
+"$0",
+"$9,600",
+"$829",
+"$5,529"
+],
+"hint": "Compare it with $69,528.",
+"why": "Income is below the threshold, so nothing is due."
+},
+{
+"id": "3-4-p4",
+"q": "Child support paid is $165 a week. Monthly?",
+"n": 715.0,
+"u": "$",
+"calc": "165*52/12",
+"hint": "× 52 ÷ 12.",
+"why": "$165 × 52 ÷ 12 = $715."
+}
+],
+"whys": [
+{
+"id": "3-4-w1",
+"q": "Why does a big HELP debt and a small one cost the same each month?",
+"model": "Because HELP repayments depend on income, not on how much is owed. Two people on $95,000 repay the same amount this year, so the lender looks at the repayment. The size only matters if the debt is nearly finished.",
+"checks": [
+"Says repayments depend on income",
+"Says the lender uses the repayment",
+"Mentions a debt that is nearly paid off"
+]
+},
+{
+"id": "3-4-w2",
+"q": "Two concerns with heavy, undeclared BNPL use?",
+"model": "First, each account has repayments that reduce what the client can afford. Second, not declaring them raises a trust question, and using many at once suggests the client runs short of money. So you ask, add them to the debts and consider closing them.",
+"checks": [
+"Names affordability",
+"Names honesty or money habits",
+"Says what you do next"
+]
+}
+],
+"cheat": [
+"HELP 2026–27: 15% of income over $69,528, up to $129,717.",
+"HELP is income-based. Look on the payslip and ask.",
+"BNPL is credit. Declare it or close it.",
+"Child support paid is outside HEM.",
+"Ask about ATO debts and payment plans."
+],
+"links": [
+[
+"ATO: study loan thresholds and rates",
+"https://www.ato.gov.au/tax-rates-and-codes/study-and-training-support-loans-rates-and-repayment-thresholds"
+],
+[
+"APRA: HELP debt guidance",
+"https://www.apra.gov.au/news-and-publications/clarifying-treatment-help-debt-obligations-response-consultation"
+],
+[
+"ASIC: RG 281 Low cost credit contracts",
+"https://www.asic.gov.au/regulatory-resources/find-a-document/regulatory-guides/rg-281-low-cost-credit-contracts"
+]
+],
+"test": [
+{
+"id": "3-4-t1",
+"q": "Income $110,000 with HELP. Yearly repayment for 2026–27?",
+"n": 6070.8,
+"u": "$",
+"calc": "(110000-69528)*.15",
+"hint": "Threshold first.",
+"why": "$40,472 × 15% = $6,070.80.",
+"traps": [
+{
+"v": 16500.0,
+"m": "You charged 15% on the whole income."
+}
+]
+},
+{
+"id": "3-4-t2",
+"q": "Income $78,000 with HELP. Monthly repayment?",
+"n": 105.9,
+"u": "$",
+"calc": "(78000-69528)*.15/12",
+"hint": "Then ÷ 12.",
+"why": "$8,472 × 15% ÷ 12 = $105.90."
+},
+{
+"id": "3-4-t3",
+"q": "Where will you usually NOT see HELP?",
+"o": [
+"On a credit report",
+"On a payslip",
+"On tax documents",
+"In the fact find"
+],
+"hint": "It is a government debt.",
+"why": "HELP is not normally listed on a credit report."
+},
+{
+"id": "3-4-t4",
+"q": "A HELP debt of $2,100 will be gone at the next tax return. What might a bank do?",
+"o": [
+"Leave the repayment out, if its policy allows",
+"Decline the loan",
+"Double the repayment",
+"Count it as a card"
+],
+"hint": "Near-term.",
+"why": "Regulator guidance lets banks ignore a HELP repayment expected to end within about 12 months."
+},
+{
+"id": "3-4-t5",
+"q": "What does BNPL count as?",
+"o": [
+"A debt",
+"A gift",
+"Savings",
+"Insurance"
+],
+"hint": "Money owed.",
+"why": "It is credit and must be declared."
+},
+{
+"id": "3-4-t6",
+"q": "Child support paid $840 a month, plus childcare $560 a month, plus HEM $2,300. Total monthly expenses?",
+"n": 3700.0,
+"u": "$",
+"calc": "840+560+2300",
+"hint": "Both sit on top of HEM.",
+"why": "$2,300 + $840 + $560 = $3,700."
+},
+{
+"id": "3-4-t7",
+"q": "A self-employed client has a $14,000 ATO payment plan. What do you do?",
+"o": [
+"Count it and check the lender’s policy on tax debt",
+"Ignore it",
+"Treat it as income",
+"Remove it from the tax portal"
+],
+"hint": "It is owed.",
+"why": "Many lenders are strict about tax debt, so raise it early."
+},
+{
+"id": "3-4-t8",
+"q": "Pick the commitments a client is most likely to forget.",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"BNPL accounts",
+"HELP debt",
+"An unused overdraft",
+"Their salary",
+"Their savings"
+],
+"hint": "Three are debts.",
+"why": "People often do not think of these as debts."
+}
+]
+},
+{
+"id": "3-5",
+"title": "Existing home loans and refinancing",
+"topic": "refi",
+"mins": 85,
+"goal": "Work out equity, avoid double counting, and test if a refinance is worth it.",
+"lesson": [
+{
+"h": "What a refinance is",
+"p": [
+"A **refinance** means a new loan pays out the old one. The client may want a lower rate, cash, or one simple repayment. The old loan ends, so count **only the new one**. Counting both is **double counting**."
+]
+},
+{
+"h": "Equity and cash out",
+"p": [
+"**Equity** is value minus debt. **Cash out** means borrowing some of it. Lenders want to know the **purpose**, and for larger amounts they want proof, such as a builder’s quote."
+]
+},
+{
+"h": "Is it worth it?",
+"p": [
+"Changing loans costs money: discharge fee, setup fees, maybe **break costs** on a fixed loan, and LMI again if the LVR is over 80%.",
+"**Months to recover = total costs ÷ monthly saving.** If the client plans to sell before then, they lose."
+]
+},
+{
+"h": "Loans that stay",
+"p": [
+"If an existing loan is **not** being paid out, such as on a rental property, it must be counted. Lenders usually test it with a buffer too, not at today’s repayment."
+]
+},
+{
+"h": "Conduct",
+"p": [
+"Ask for 6 months of statements on the loan being paid out. Missed repayments are a serious Character flag."
+]
+}
+],
+"example": {
+"h": "Should Joel refinance?",
+"p": [
+"Value **$700,000**, loan **$504,000**. LVR: **72%**. Equity: **$196,000**.",
+"New rate saves **$142 a month**. Costs: $350 discharge, $600 setup, $0 break costs. Total **$950**.",
+"Months to recover: $950 ÷ $142 = **6.69**, so about 7 months.",
+"He plans to stay for 5 years. It is worth it."
+],
+"check": "A saving is only real after the costs are recovered. Always work out the months."
+},
+"glossary": [
+[
+"Refinance",
+"Replace one loan with a new one."
+],
+[
+"Cash out",
+"Extra borrowing against the equity in a property."
+],
+[
+"Discharge fee",
+"What the old lender charges to close the loan."
+],
+[
+"Double counting",
+"Counting the same cost twice by mistake."
+],
+[
+"Debt consolidation",
+"Rolling several debts into one loan."
+],
+[
+"Arrears",
+"Repayments that are overdue."
+]
+],
+"practice": [
+{
+"id": "3-5-p1",
+"q": "Value $640,000, loan $448,000. Equity?",
+"n": 192000.0,
+"u": "$",
+"calc": "640000-448000",
+"hint": "Value minus debt.",
+"why": "$640,000 − $448,000 = $192,000."
+},
+{
+"id": "3-5-p2",
+"q": "The client refinances $448,000 and takes $32,000 cash out. New loan?",
+"n": 480000.0,
+"u": "$",
+"calc": "448000+32000",
+"hint": "Add them.",
+"why": "$448,000 + $32,000 = $480,000."
+},
+{
+"id": "3-5-p3",
+"q": "New LVR on the $640,000 home?",
+"n": 75.0,
+"u": "%",
+"calc": "480000/640000*100",
+"hint": "New loan ÷ value.",
+"why": "$480,000 ÷ $640,000 = 75%."
+},
+{
+"id": "3-5-p4",
+"q": "Costs $1,260, saving $105 a month. Months to recover?",
+"n": 12.0,
+"u": "#",
+"calc": "1260/105",
+"hint": "Costs ÷ saving.",
+"why": "$1,260 ÷ $105 = 12 months."
+},
+{
+"id": "3-5-p5",
+"q": "The old home loan repayment is $2,900. It is being paid out by the new loan. Do you count it?",
+"o": [
+"No, because only the new loan will remain",
+"Yes, both",
+"Yes, at half",
+"Only if fixed"
+],
+"hint": "Will it exist after settlement?",
+"why": "Counting both would be double counting."
+}
+],
+"whys": [
+{
+"id": "3-5-w1",
+"q": "Why does a lender ask what cash out is for?",
+"model": "Because the extra debt is real even if the cash is spent badly. Some uses, such as improving the home, support its value, while others, such as gambling or paying tax, raise the risk. So the purpose tells the lender about the client and the deal.",
+"checks": [
+"Says debt rises",
+"Gives a good and a risky use",
+"Ends with what the purpose tells the lender"
+]
+},
+{
+"id": "3-5-w2",
+"q": "What is the downside of rolling a $15,000 car loan into a 30-year home loan?",
+"model": "The monthly cost falls because the debt is spread over 30 years, but interest is paid for much longer. So the client can pay more in total, and a car that lasts 8 years is still being paid off long after.",
+"checks": [
+"Says the monthly cost falls",
+"Says interest runs for longer",
+"Ends with a higher total cost"
+]
+}
+],
+"cheat": [
+"Equity = value − debt.",
+"Refinance: count the new loan only.",
+"Loans that stay: count them, usually with a buffer.",
+"Months to recover = costs ÷ monthly saving.",
+"Cash out needs a purpose, and often proof.",
+"Over 80% LVR: LMI may be charged again."
+],
+"links": [
+[
+"Moneysmart: switching home loans",
+"https://moneysmart.gov.au/home-loans/switching-home-loans"
+]
+],
+"test": [
+{
+"id": "3-5-t1",
+"q": "Value $820,000, loan $533,000. LVR?",
+"n": 65.0,
+"u": "%",
+"calc": "533000/820000*100",
+"hint": "Loan ÷ value.",
+"why": "$533,000 ÷ $820,000 = 65%."
+},
+{
+"id": "3-5-t2",
+"q": "At 80% LVR on $820,000, what is the largest loan?",
+"n": 656000.0,
+"u": "$",
+"calc": "820000*.8",
+"hint": "× 80%.",
+"why": "$820,000 × 80% = $656,000."
+},
+{
+"id": "3-5-t3",
+"q": "So how much cash out is possible with a $533,000 loan?",
+"n": 123000.0,
+"u": "$",
+"calc": "820000*.8-533000",
+"hint": "Largest loan minus current loan.",
+"why": "$656,000 − $533,000 = $123,000."
+},
+{
+"id": "3-5-t4",
+"q": "Costs $2,400, saving $96 a month. Months to recover?",
+"n": 25.0,
+"u": "#",
+"calc": "2400/96",
+"hint": "Costs ÷ saving.",
+"why": "$2,400 ÷ $96 = 25 months."
+},
+{
+"id": "3-5-t5",
+"q": "It takes 25 months to recover the costs. The client will sell in 12. What do you recommend?",
+"o": [
+"Do not refinance",
+"Refinance now",
+"Refinance twice",
+"Take more cash out"
+],
+"hint": "Compare 12 with 25.",
+"why": "They would sell before breaking even."
+},
+{
+"id": "3-5-t6",
+"q": "A client keeps a rental property loan and buys a home. What happens to the rental loan?",
+"o": [
+"It is counted, usually with a buffer",
+"It is ignored",
+"It is counted as income",
+"It cancels the rent"
+],
+"hint": "Does it remain?",
+"why": "It stays after settlement, so it counts."
+},
+{
+"id": "3-5-t7",
+"q": "Six months of statements show two dishonoured repayments. What is this?",
+"o": [
+"A serious flag to explain before applying",
+"Normal",
+"A reason to hide the statements",
+"A valuation problem"
+],
+"hint": "Loan conduct.",
+"why": "Missing home loan payments worries every lender."
+},
+{
+"id": "3-5-t8",
+"q": "$40,000 cash out ‘for personal use’. Best next step?",
+"o": [
+"Ask for the specific purpose and proof",
+"Submit as it is",
+"Write ‘renovation’ anyway",
+"Refuse the client"
+],
+"hint": "Vague is not enough.",
+"why": "Lenders want a clear purpose. Never invent one."
+}
+]
+},
+{
+"id": "3-6",
+"title": "Spotting hidden debts",
+"topic": "hidden",
+"mins": 85,
+"goal": "Use statements, payslips and credit reports together to find what is missing.",
+"lesson": [
+{
+"h": "Three places to look",
+"p": [
+"**Bank statements:** repayments, transfers and fees. **Payslips:** leases, HELP, child support. **Credit report:** accounts, limits and enquiries. One source is never enough."
+]
+},
+{
+"h": "Clues on a statement",
+"p": [
+"Regular amounts on the same day. Names with ‘finance’, ‘credit’, ‘pay’ or ‘loan’. Transfers to an account you have not seen. A card autopay when no card is declared."
+]
+},
+{
+"h": "An enquiry is a clue too",
+"p": [
+"A credit **enquiry** last month means the client applied somewhere. They may have a new loan that is too fresh to show. Ask: ‘What was this for, and did it go ahead?’"
+]
+},
+{
+"h": "What is missing can be a clue",
+"p": [
+"If the client declares a car loan, but no repayment shows on the statements, there must be **another bank account**. Ask for it."
+]
+},
+{
+"h": "Four steps when you find one",
+"p": [
+"**Ask** the client kindly. **Get** a statement. **Add** it to the debts. **Re-run** the numbers. Then write a note."
+]
+}
+],
+"example": {
+"h": "Reading six lines",
+"p": [
+"‘ZIPZAP PAY $60’ every fortnight: BNPL. ‘CRESTLINE FIN $388’ on the 3rd: a loan. ‘CARD 4417 AUTOPAY’: a credit card. ‘TFR TO 88102’ $500 monthly: another account. ‘ATO PMT PLAN $250’: a tax debt. ‘NETFLIX’: living expenses.",
+"Five of the six need a question. None is a reason to accuse anyone."
+],
+"check": "Ask with facts: ‘I can see $388 to Crestline on the 3rd of each month. Can you tell me about it?’"
+},
+"glossary": [
+[
+"Enquiry",
+"A record that someone applied for credit."
+],
+[
+"Undisclosed debt",
+"A debt the client did not tell you about."
+],
+[
+"Autopay",
+"An automatic payment set up by the client."
+],
+[
+"Payday lender",
+"A lender of small, short, costly loans."
+]
+],
+"practice": [
+{
+"id": "3-6-p1",
+"q": "The statement shows ‘SWIFTLEND $142’ every week. Nothing is declared. What is it most likely?",
+"o": [
+"A loan repayment",
+"Rent",
+"Salary",
+"A refund"
+],
+"hint": "Regular amount, lender-like name.",
+"why": "A weekly payment to a lender suggests a small loan."
+},
+{
+"id": "3-6-p2",
+"q": "What does $142 a week cost a month?",
+"n": 615.33,
+"u": "$",
+"calc": "142*52/12",
+"hint": "× 52 ÷ 12.",
+"why": "$142 × 52 ÷ 12 = $615.33."
+},
+{
+"id": "3-6-p3",
+"q": "A client declares a $350 car loan, but the statements show no repayment. What do you ask for?",
+"o": [
+"Statements for the other account it is paid from",
+"Nothing",
+"A new car",
+"A higher salary"
+],
+"hint": "It must be paid from somewhere.",
+"why": "The missing payment points to another account."
+},
+{
+"id": "3-6-p4",
+"q": "Pick the steps after you find a hidden debt.",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Ask the client about it",
+"Get a statement for it",
+"Add it to the debts and re-run the numbers",
+"Delete the line from the statement",
+"Say nothing until approval"
+],
+"hint": "Three honest steps.",
+"why": "Ask, prove, add, re-run, and note it."
+}
+],
+"whys": [
+{
+"id": "3-6-w1",
+"q": "Why should the analyst find hidden debts before the lender does?",
+"model": "Because the lender will check the same documents. If it finds the debt first, it may decline the loan and doubt everything else, while the analyst can still fix, explain or restructure it. So early checking protects the client and the broker.",
+"checks": [
+"Says the lender checks too",
+"Says what the lender may do",
+"Says what you can still do early"
+]
+},
+{
+"id": "3-6-w2",
+"q": "A credit report shows an enquiry from a car lender 3 weeks ago. Why ask about it?",
+"model": "Because an enquiry means the client applied for credit, a new car loan may already exist but be too recent to show. That repayment would reduce what they can afford, so you ask whether it went ahead and get the contract if it did.",
+"checks": [
+"Says what an enquiry means",
+"Says the loan may not show yet",
+"Ends with the question or next step"
+]
+}
+],
+"cheat": [
+"Three sources: statements, payslips, credit report.",
+"Same amount, same day, lender-like name: ask.",
+"Declared but not visible? There is another account.",
+"Enquiry: what was it for, and did it go ahead?",
+"Ask, prove, add, re-run, note."
+],
+"links": [
+[
+"OAIC: information on your credit report",
+"https://www.oaic.gov.au/privacy/your-privacy-rights/credit-reporting/information-on-your-credit-report"
+]
+],
+"test": [
+{
+"id": "3-6-t1",
+"q": "‘TFR TO XX9031’ $700 every month, no second account declared. What do you ask for?",
+"o": [
+"Statements for account XX9031",
+"The client’s passport",
+"A new payslip",
+"A valuation"
+],
+"hint": "Where is the money going?",
+"why": "It may be savings, a debt or another account with its own story."
+},
+{
+"id": "3-6-t2",
+"q": "Which statement lines need a question?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"LUMEN FINANCE $410",
+"AFTERSPLIT $45",
+"ATO PAYMENT PLAN $300",
+"GROCER $122",
+"SALARY $2,900"
+],
+"hint": "Three look like debts.",
+"why": "A loan, BNPL and a tax debt. Groceries and salary are normal."
+},
+{
+"id": "3-6-t3",
+"q": "Which source shows a card limit most clearly?",
+"o": [
+"The card statement or credit report",
+"The payslip",
+"The rates notice",
+"The contract"
+],
+"hint": "Who reports limits?",
+"why": "Both show limits."
+},
+{
+"id": "3-6-t4",
+"q": "How should you raise a hidden loan with a client?",
+"o": [
+"‘I can see $388 to Crestline each month. Can you tell me about it?’",
+"‘You lied to me.’",
+"‘I will have to report you.’",
+"Do not raise it"
+],
+"hint": "Facts first, no blame.",
+"why": "A calm, factual question gets a better answer."
+},
+{
+"id": "3-6-t5",
+"q": "You find a $215 a fortnight loan. The file had a $390 monthly surplus. What is the surplus now?",
+"n": -75.83,
+"u": "$",
+"calc": "390-215*26/12",
+"hint": "Convert to monthly first.",
+"why": "$215 × 26 ÷ 12 = $465.83. $390 − $465.83 = −$75.83. The file now has a shortfall.",
+"traps": [
+{
+"v": -40.0,
+"m": "You doubled the fortnightly amount. Use × 26 ÷ 12."
+}
+]
+},
+{
+"id": "3-6-t6",
+"q": "Four credit enquiries in six weeks suggest what?",
+"o": [
+"The client has been seeking credit, perhaps after being declined",
+"A pay rise",
+"A paid-off loan",
+"A higher valuation"
+],
+"hint": "Why would someone apply four times?",
+"why": "Many enquiries close together can mean declines or money pressure."
+},
+{
+"id": "3-6-t7",
+"q": "The client says the loan is their brother’s, but it leaves their account. What do you do?",
+"o": [
+"Get the contract to see who is legally responsible",
+"Ignore it",
+"Take their word",
+"Close the file"
+],
+"hint": "Who signed?",
+"why": "If the client signed, it is their debt."
+},
+{
+"id": "3-6-t8",
+"q": "You found and added a hidden debt. What is the last step?",
+"o": [
+"Write a file note on what you found and did",
+"Forget it",
+"Tell the seller",
+"Change the date"
+],
+"hint": "Proof of good work.",
+"why": "Notes show what you asked, the answer and what changed."
+}
+]
+},
+{
+"id": "3-7",
+"title": "A whole debts and expenses file",
+"topic": "hidden",
+"mins": 90,
+"goal": "Build the full monthly commitments for a real-looking file.",
+"lesson": [
+{
+"h": "Build one table",
+"p": [
+"Four columns: **item, monthly repayment, balance or limit, proof**. Fill a row for everything you see, even if it will be closed."
+]
+},
+{
+"h": "Then decide what stays",
+"p": [
+"Mark each debt: **stays**, **paid out** or **closed**. Only debts that stay go into the final calculation. Each one that goes needs proof and becomes a **condition**."
+]
+},
+{
+"h": "Three checks before you finish",
+"p": [
+"Did I convert everything to monthly? Did I count anything twice? Is there a debt on a document that is not in my table?"
+]
+}
+],
+"example": {
+"h": "One row done well",
+"p": [
+"‘Crestline Finance, $388.00 a month, $11,240 owing, statement dated 12 December. Not declared at first. Client says it was for a fridge and a laptop. **To be paid out from savings before settlement.** Condition: payout letter.’"
+],
+"check": "Could someone else rebuild your total from the table? If yes, it is a good table."
+},
+"glossary": [
+[
+"Commitment",
+"Any payment the client must make regularly."
+],
+[
+"Condition",
+"Something that must happen before or at settlement."
+],
+[
+"Payout letter",
+"A lender’s letter showing the amount to close a loan."
+]
+],
+"practice": [
+{
+"id": "3-7-p1",
+"q": "What is the higher living expense figure, before extras?",
+"n": 3050.0,
+"u": "$",
+"calc": "3050",
+"hint": "Compare HEM and declared.",
+"why": "HEM is $3,050 and declared is $2,700, so use $3,050."
+},
+{
+"id": "3-7-p2",
+"q": "What is childcare a month?",
+"n": 823.33,
+"u": "$",
+"calc": "190*52/12",
+"hint": "It is weekly.",
+"why": "$190 × 52 ÷ 12 = $823.33."
+},
+{
+"id": "3-7-p3",
+"q": "What is the declared credit card’s monthly commitment at 3.8%?",
+"n": 266.0,
+"u": "$",
+"calc": "7000*.038",
+"hint": "Use the limit on the card statement.",
+"why": "$7,000 × 3.8% = $266.",
+"traps": [
+{
+"v": 190.0,
+"m": "You used the limit on the application. The statement says $7,000."
+}
+]
+},
+{
+"id": "3-7-p4",
+"q": "What is the car loan a month?",
+"n": 598.0,
+"u": "$",
+"calc": "276*26/12",
+"hint": "Look at how often it is paid.",
+"why": "$276 × 26 ÷ 12 = $598."
+},
+{
+"id": "3-7-p5",
+"q": "Which debts on the statement were not declared?",
+"a": [
+0,
+1
+],
+"o": [
+"Paylark BNPL",
+"Silverline Finance",
+"The car loan",
+"The credit card"
+],
+"hint": "Compare with the application.",
+"why": "The car loan and card were declared. The other two were not."
+}
+],
+"whys": [
+{
+"id": "3-7-w1",
+"q": "Write the question you would send the client about Silverline Finance.",
+"model": "Hi Tess, I can see $165 going to Silverline Finance on 8 December, and it is not on your application yet. Could you tell me what it is for, and send a statement showing the balance and end date? It may be something we can pay out before settlement.",
+"checks": [
+"Gives the amount, name and date",
+"Asks for a document",
+"Is polite, with no blame"
+]
+},
+{
+"id": "3-7-w2",
+"q": "The card limit on the application is $5,000, but the statement says $7,000. Why does it matter?",
+"model": "Because lenders count the limit, the extra $2,000 adds $76 a month at 3.8%. It also shows the form does not match the documents, so I correct it before the lender finds it and starts to doubt the rest.",
+"checks": [
+"Gives the effect in numbers",
+"Mentions trust or accuracy",
+"Says what you do"
+]
+}
+],
+"cheat": [
+"Item, monthly, balance or limit, proof.",
+"Stays, paid out or closed.",
+"Anything leaving needs proof and a condition.",
+"Convert all, count once, miss none."
+],
+"links": [
+[
+"Moneysmart: get debt under control",
+"https://moneysmart.gov.au/managing-debt"
+]
+],
+"test": [
+{
+"id": "3-7-t1",
+"q": "Which debts go in the final calculation?",
+"o": [
+"Only those that stay after settlement",
+"All debts ever held",
+"None",
+"Only credit cards"
+],
+"hint": "What will the client still be paying?",
+"why": "Debts that are closed or paid out drop off, with proof."
+},
+{
+"id": "3-7-t2",
+"q": "HEM $2,600, child support paid $130 a week. Monthly total?",
+"n": 3163.33,
+"u": "$",
+"calc": "2600+130*52/12",
+"hint": "Add child support on top.",
+"why": "$2,600 + $563.33 = $3,163.33."
+},
+{
+"id": "3-7-t3",
+"q": "Commitments: card limit $6,000, loan $240 a month, BNPL $80 a fortnight. Monthly total?",
+"n": 641.33,
+"u": "$",
+"calc": "6000*.038+240+80*26/12",
+"hint": "Convert each one.",
+"why": "$228 + $240 + $173.33 = $641.33."
+},
+{
+"id": "3-7-t4",
+"q": "A loan will be paid out at settlement. What must be on the file?",
+"o": [
+"A payout figure, and a condition that it closes",
+"Nothing",
+"A photo",
+"A gift letter"
+],
+"hint": "Proof plus a promise.",
+"why": "The lender will make it a condition."
+},
+{
+"id": "3-7-t5",
+"q": "You see the same $500 transfer on two accounts, out of one and into the other. How often do you count it?",
+"o": [
+"It is one transfer, so never as income",
+"Twice",
+"As income",
+"As a debt"
+],
+"hint": "Same money, two statements.",
+"why": "Moving money between your own accounts is not income."
+},
+{
+"id": "3-7-t6",
+"q": "Table total is $1,912 a month. You then find a $48 a week loan. New total?",
+"n": 2120.0,
+"u": "$",
+"calc": "1912+48*52/12",
+"hint": "× 52 ÷ 12.",
+"why": "$1,912 + $208 = $2,120."
+},
+{
+"id": "3-7-t7",
+"q": "What makes a commitments table useful to an assessor?",
+"o": [
+"Each figure points to a document",
+"It is colourful",
+"It has no notes",
+"It leaves out small debts"
+],
+"hint": "Proof.",
+"why": "They can check each number fast."
+},
+{
+"id": "3-7-t8",
+"q": "The client closes two cards today. When can you leave them out?",
+"o": [
+"When you have proof of closure, or as a condition",
+"Right now",
+"Never",
+"After 5 years"
+],
+"hint": "Say or show?",
+"why": "Lenders need evidence, or they will make it a condition."
+}
+],
+"file": "F5"
+}
+],
+"exam": {
+"id": "3-exam",
+"title": "Expenses and debts exam",
+"minutes": 45,
+"file": "F6",
+"questions": [
+{
+"id": "3-x1",
+"topic": "living",
+"q": "HEM $2,950, declared $3,300, childcare $600 a month on top. Total?",
+"n": 3900.0,
+"u": "$",
+"calc": "3300+600",
+"hint": "Higher figure plus childcare.",
+"why": "$3,300 + $600 = $3,900.",
+"traps": [
+{
+"v": 3550.0,
+"m": "Use the higher figure, $3,300."
+}
+]
+},
+{
+"id": "3-x2",
+"topic": "living",
+"q": "School fees are $11,400 a year. Monthly?",
+"n": 950.0,
+"u": "$",
+"calc": "11400/12",
+"hint": "÷ 12.",
+"why": "$11,400 ÷ 12 = $950."
+},
+{
+"id": "3-x3",
+"topic": "debts",
+"q": "Card limits $10,000 and $4,000. Monthly at 3.8%?",
+"n": 532.0,
+"u": "$",
+"calc": "14000*.038",
+"hint": "Add, then × 3.8%.",
+"why": "$14,000 × 3.8% = $532."
+},
+{
+"id": "3-x4",
+"topic": "debts",
+"q": "Car loan $234 a fortnight. Monthly?",
+"n": 507.0,
+"u": "$",
+"calc": "234*26/12",
+"hint": "× 26 ÷ 12.",
+"why": "$234 × 26 ÷ 12 = $507.",
+"traps": [
+{
+"v": 468.0,
+"m": "Doubling misses two pays a year."
+}
+]
+},
+{
+"id": "3-x5",
+"topic": "debts",
+"q": "Income $90,000 with HELP. Yearly repayment for 2026–27?",
+"n": 3070.8,
+"u": "$",
+"calc": "(90000-69528)*.15",
+"hint": "15% of the part over $69,528.",
+"why": "$20,472 × 15% = $3,070.80.",
+"traps": [
+{
+"v": 13500.0,
+"m": "That is 15% of everything. Take the threshold off first."
+}
+]
+},
+{
+"id": "3-x6",
+"topic": "debts",
+"q": "Which balance matters for DTI but not for the monthly test?",
+"o": [
+"The amount still owed on a car loan",
+"The repayment",
+"HEM",
+"The salary"
+],
+"hint": "Size of debt.",
+"why": "DTI uses balances, and serviceability uses repayments."
+},
+{
+"id": "3-x7",
+"topic": "refi",
+"q": "Costs $1,530, saving $90 a month. Months to recover?",
+"n": 17.0,
+"u": "#",
+"calc": "1530/90",
+"hint": "Costs ÷ saving.",
+"why": "$1,530 ÷ $90 = 17 months."
+},
+{
+"id": "3-x8",
+"topic": "refi",
+"q": "Value $760,000, loan $540,000. Cash out available at 80% LVR?",
+"n": 68000.0,
+"u": "$",
+"calc": "760000*.8-540000",
+"hint": "80% of the value minus the loan.",
+"why": "$608,000 − $540,000 = $68,000."
+},
+{
+"id": "3-x9",
+"topic": "refi",
+"q": "The home loan being refinanced costs $3,050 a month. How do you treat it?",
+"o": [
+"Leave it out, because the new loan replaces it",
+"Count both",
+"Count half",
+"Count it as rent"
+],
+"hint": "Double counting.",
+"why": "Only the new loan remains."
+},
+{
+"id": "3-x10",
+"topic": "hidden",
+"q": "A declared loan does not show on the statements. What does that suggest?",
+"o": [
+"Another bank account",
+"The loan is paid off for sure",
+"The client has no income",
+"A bank error"
+],
+"hint": "Paid from where?",
+"why": "Ask for the other account."
+},
+{
+"id": "3-x11",
+"topic": "living",
+"file": 1,
+"q": "What are the household’s living expenses a month, with school fees?",
+"n": 4650.0,
+"u": "$",
+"calc": "3900+9000/12",
+"hint": "Higher figure, plus fees.",
+"why": "$3,900 + $750 = $4,650.",
+"traps": [
+{
+"v": 12900.0,
+"m": "Yearly fees were added to a monthly figure."
+}
+]
+},
+{
+"id": "3-x12",
+"topic": "debts",
+"file": 1,
+"q": "What is the card commitment a month at 3.8%, for both cards?",
+"n": 798.0,
+"u": "$",
+"calc": "21000*.038",
+"hint": "Use limits from the statements.",
+"why": "$12,000 + $9,000 = $21,000. × 3.8% = $798."
+},
+{
+"id": "3-x13",
+"topic": "debts",
+"file": 1,
+"q": "What is the personal loan a month?",
+"n": 420.33,
+"u": "$",
+"calc": "97*52/12",
+"hint": "It is paid weekly.",
+"why": "$97 × 52 ÷ 12 = $420.33."
+},
+{
+"id": "3-x14",
+"topic": "refi",
+"file": 1,
+"q": "What is the new loan amount if they refinance and take $25,000 cash out?",
+"n": 493000.0,
+"u": "$",
+"calc": "468000+25000",
+"hint": "Current loan plus cash.",
+"why": "$468,000 + $25,000 = $493,000."
+},
+{
+"id": "3-x15",
+"topic": "refi",
+"file": 1,
+"q": "What is the new LVR?",
+"n": 72.5,
+"u": "%",
+"calc": "493000/680000*100",
+"hint": "Use the valuation.",
+"why": "$493,000 ÷ $680,000 = 72.5%."
+},
+{
+"id": "3-x16",
+"topic": "hidden",
+"file": 1,
+"q": "What must you ask about?",
+"a": [
+0,
+1
+],
+"o": [
+"The $350 to Harrow Credit",
+"The transfer to XX2290",
+"The mortgage repayment",
+"The salary credits"
+],
+"hint": "Compare with the application.",
+"why": "Harrow Credit is not declared, and XX2290 is an account you have not seen."
+},
+{
+"id": "3-x17",
+"topic": "debts",
+"file": 1,
+"q": "If they close the unused card, how much room is freed a month?",
+"n": 342.0,
+"u": "$",
+"calc": "9000*.038",
+"hint": "Which card has no balance?",
+"why": "The $9,000 card is unused. $9,000 × 3.8% = $342."
+},
+{
+"id": "3-x18",
+"topic": "hidden",
+"file": 1,
+"q": "What is your verdict today?",
+"o": [
+"More information needed",
+"Ready to submit",
+"Does not fit any lender",
+"Approved"
+],
+"hint": "Are there open questions?",
+"why": "Harrow Credit and account XX2290 must be explained first."
+}
+]
+},
+"files": {
+"F5": {
+"title": "File 5: Tess and Aaron Kelly",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Applicants: Tess Kelly (32) and Aaron Kelly (34)",
+"Purpose: buy a home"
+],
+"rows": [
+[
+"Dependants",
+"One child, aged 2"
+],
+[
+"Declared living expenses",
+"$2,700 a month"
+],
+[
+"Childcare",
+"$190 a week"
+],
+[
+"Credit card",
+"Limit $5,000"
+],
+[
+"Car loan",
+"$276 a fortnight, balance $16,900"
+],
+[
+"Other debts",
+"None"
+]
+],
+"note": "HEM for this household (training figure): $3,050 a month. Childcare is added on top."
+},
+{
+"name": "Card statement",
+"head": "Example Bank (fictional): credit card",
+"meta": [
+"Tess Kelly",
+"Statement date 12 December 2026"
+],
+"rows": [
+[
+"Limit",
+"$7,000"
+],
+[
+"Balance",
+"$2,140"
+],
+[
+"Payment made",
+"$600 on 2 December"
+],
+[
+"Conduct",
+"No late fees, no cash advances"
+]
+]
+},
+{
+"name": "Everyday account",
+"head": "Example Bank (fictional): everyday",
+"meta": [
+"Tess and Aaron Kelly",
+"1 to 24 December 2026"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"01 Dec",
+"Opening balance",
+"",
+"",
+"3,120.55"
+],
+[
+"02 Dec",
+"SALARY T KELLY",
+"",
+"2,410.20",
+"5,530.75"
+],
+[
+"02 Dec",
+"CARD SERVICES PAYMENT",
+"600.00",
+"",
+"4,930.75"
+],
+[
+"03 Dec",
+"RENT",
+"1,180.00",
+"",
+"3,750.75"
+],
+[
+"04 Dec",
+"PAYLARK BNPL",
+"55.00",
+"",
+"3,695.75"
+],
+[
+"07 Dec",
+"LITTLE GUMS CHILDCARE",
+"190.00",
+"",
+"3,505.75"
+],
+[
+"08 Dec",
+"SILVERLINE FINANCE",
+"165.00",
+"",
+"3,340.75"
+],
+[
+"09 Dec",
+"SALARY A KELLY",
+"",
+"2,688.40",
+"6,029.15"
+],
+[
+"10 Dec",
+"DRIVEWELL CAR LOAN",
+"276.00",
+"",
+"5,753.15"
+],
+[
+"14 Dec",
+"LITTLE GUMS CHILDCARE",
+"190.00",
+"",
+"5,563.15"
+],
+[
+"16 Dec",
+"SALARY T KELLY",
+"",
+"2,410.20",
+"7,973.35"
+],
+[
+"17 Dec",
+"RENT",
+"1,180.00",
+"",
+"6,793.35"
+],
+[
+"18 Dec",
+"PAYLARK BNPL",
+"55.00",
+"",
+"6,738.35"
+],
+[
+"23 Dec",
+"SALARY A KELLY",
+"",
+"2,688.40",
+"9,426.75"
+],
+[
+"24 Dec",
+"DRIVEWELL CAR LOAN",
+"276.00",
+"",
+"9,150.75"
+]
+]
+}
+}
+]
+},
+"F6": {
+"title": "File 6: Marcus and Elena Ford",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Applicants: Marcus Ford (44) and Elena Ford (42)",
+"Purpose: refinance, lower rate, $25,000 for a new roof"
+],
+"rows": [
+[
+"Dependants",
+"Two children, aged 10 and 13"
+],
+[
+"Declared living expenses",
+"$3,900 a month"
+],
+[
+"School fees",
+"$9,000 a year"
+],
+[
+"Home loan",
+"Current lender, $468,000"
+],
+[
+"Credit cards",
+"Two: limits $12,000 and $9,000"
+],
+[
+"Personal loan",
+"$97 a week, balance $7,600"
+],
+[
+"Other debts",
+"None"
+]
+],
+"note": "HEM for this household (training figure): $3,650 a month. School fees are added on top."
+},
+{
+"name": "Card statements",
+"head": "Card summary",
+"meta": [
+"December 2026"
+],
+"rows": [
+[
+"Card ending 5521",
+"Limit $12,000, balance $3,870"
+],
+[
+"Card ending 0846",
+"Limit $9,000, balance $0, last used in 2024"
+]
+]
+},
+{
+"name": "Everyday account",
+"head": "Example Bank (fictional): everyday",
+"meta": [
+"Marcus and Elena Ford",
+"1 to 23 December 2026"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"01 Dec",
+"Opening balance",
+"",
+"",
+"5,230.10"
+],
+[
+"02 Dec",
+"SALARY M FORD",
+"",
+"3,340.75",
+"8,570.85"
+],
+[
+"03 Dec",
+"HOME LOAN REPAYMENT",
+"3,050.00",
+"",
+"5,520.85"
+],
+[
+"04 Dec",
+"PERSONAL LOAN",
+"97.00",
+"",
+"5,423.85"
+],
+[
+"07 Dec",
+"HARROW CREDIT",
+"350.00",
+"",
+"5,073.85"
+],
+[
+"09 Dec",
+"SALARY E FORD",
+"",
+"1,985.60",
+"7,059.45"
+],
+[
+"11 Dec",
+"PERSONAL LOAN",
+"97.00",
+"",
+"6,962.45"
+],
+[
+"15 Dec",
+"TRANSFER TO XX2290",
+"800.00",
+"",
+"6,162.45"
+],
+[
+"16 Dec",
+"SALARY M FORD",
+"",
+"3,340.75",
+"9,503.20"
+],
+[
+"18 Dec",
+"PERSONAL LOAN",
+"97.00",
+"",
+"9,406.20"
+],
+[
+"20 Dec",
+"CARD 5521 PAYMENT",
+"500.00",
+"",
+"8,906.20"
+],
+[
+"23 Dec",
+"SALARY E FORD",
+"",
+"1,985.60",
+"10,891.80"
+]
+]
+}
+},
+{
+"name": "Property",
+"head": "Valuation and quote summary",
+"meta": [
+"Prepared for training"
+],
+"rows": [
+[
+"Valuation",
+"$680,000"
+],
+[
+"Roof quote",
+"$24,600, licensed builder, dated 3 December 2026"
+],
+[
+"Home loan conduct",
+"6 months, no missed repayments"
+]
+]
+}
+]
+}
+}
+}

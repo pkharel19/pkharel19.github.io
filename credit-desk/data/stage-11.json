@@ -1,0 +1,5825 @@
+{
+"id": 11,
+"title": "Mock files",
+"intro": "Twenty whole files, like real work. Then the final assessment.",
+"chapters": [
+{
+"id": "11-1",
+"title": "Hannah: a first home",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M1",
+"goal": "A clean PAYG purchase. Build the full habit.",
+"brief": [
+"Hannah wants to buy her first home. The broker has collected everything and asks you to assess it for Kurrajong Bank.",
+"Work in order: cash, loan, LVR, LMI, servicing, risks, verdict."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-1-w1",
+"q": "Risks and mitigants: write the two main risks.",
+"model": "Risk 1: the surplus is thin at $60.40, but she saves $1,900 a month on top of her rent and has 5 years in a permanent job. Risk 2: LVR is 89.31% with LMI, but the house is standard, ratings are 2 and the valuation matched the price.",
+"checks": [
+"Two separate risks",
+"Each mitigant answers its own risk",
+"Uses numbers"
+]
+},
+{
+"id": "11-1-w2",
+"q": "Write the submission note’s deal summary and recommendation.",
+"model": "Purchase of an owner-occupied house for $520,000. Loan $464,400 including $8,900 LMI, 89.31% LVR, P&I over 30 years, variable, so she can pay extra. Passes with NSR 1.01 and DTI 4.8. Recommended: stable income, genuine savings and clean credit.",
+"checks": [
+"Purpose, loan, LVR and LMI",
+"Product linked to her goal",
+"Servicing figures",
+"A clear recommendation"
+]
+},
+{
+"id": "11-1-w3",
+"q": "Explain the result to Hannah in plain words.",
+"model": "Good news: the numbers work. The bank tests you at a higher rate than you will pay, and you pass with a little room. Please do not take on new debts before settlement, because the room is small.",
+"checks": [
+"No jargon",
+"True result",
+"Says what she must do"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-1-t1",
+"topic": "lvr",
+"q": "How much cash goes towards the price?",
+"n": 64500.0,
+"u": "$",
+"calc": "85000-20500",
+"hint": "Costs first.",
+"why": "$85,000 − $20,500 = $64,500."
+},
+{
+"id": "11-1-t2",
+"topic": "lvr",
+"q": "What base loan is needed?",
+"n": 455500.0,
+"u": "$",
+"calc": "455500",
+"hint": "Price minus that cash.",
+"why": "$520,000 − $64,500 = $455,500."
+},
+{
+"id": "11-1-t3",
+"topic": "lvr",
+"q": "Base LVR?",
+"n": 87.6,
+"u": "%",
+"calc": "455500/520000*100",
+"hint": "÷ value.",
+"why": "$455,500 ÷ $520,000 = 87.6%."
+},
+{
+"id": "11-1-t4",
+"topic": "lmi",
+"q": "Total LVR with LMI added?",
+"n": 89.31,
+"u": "%",
+"calc": "464400/520000*100",
+"hint": "Add the premium.",
+"why": "$464,400 ÷ $520,000 = 89.31%. Under 95%, so it passes."
+},
+{
+"id": "11-1-t5",
+"topic": "service",
+"q": "Surplus or shortfall a month?",
+"n": 60.4,
+"u": "$",
+"calc": "60.4",
+"hint": "Net minus living, card at 3.8% and the tested loan.",
+"why": "$6,343.33 − $2,150 − $228 − $3,904.93 = $60.40."
+},
+{
+"id": "11-1-t6",
+"topic": "dti",
+"q": "DTI? (2 decimals)",
+"n": 4.8,
+"u": "#",
+"calc": "(464400+6000)/98000",
+"hint": "Total loan plus card limit.",
+"why": "$470,400 ÷ $98,000 = 4.8 times."
+},
+{
+"id": "11-1-t7",
+"topic": "fivecs",
+"q": "Which C needs the most care?",
+"o": [
+"Capacity, because the surplus is thin",
+"Character",
+"Conditions",
+"Capital, because she has no savings history"
+],
+"hint": "Look at the last two results.",
+"why": "Everything else is strong, but the cushion is small."
+},
+{
+"id": "11-1-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Ready to submit, with the thin surplus explained",
+"Decline",
+"More information needed on debts",
+"Does not fit the LVR cap"
+],
+"hint": "Any open questions?",
+"why": "The file is complete and passes each test."
+}
+]
+},
+{
+"id": "11-2",
+"title": "Ruby and Jack: too many limits",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M2",
+"goal": "A couple with debts. Find the gap, then the cheapest honest fix.",
+"brief": [
+"Ruby and Jack have good incomes and a messy list of debts. The broker says: ‘It should be fine.’"
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-2-w1",
+"q": "Risks and mitigants: undeclared cards, and a surplus that depends on a fix.",
+"model": "Risk 1: two cards were not declared, but both have a zero balance and a clean history, and the clients say they had forgotten them. They are now on the form. Risk 2: the file fails until the cards close, but closing them frees $532 a month and gives a surplus of $317.26. Closure letters are a condition.",
+"checks": [
+"Names both risks",
+"Mitigants answer each one",
+"Uses numbers"
+]
+},
+{
+"id": "11-2-w2",
+"q": "List the conditions, and say why each is needed.",
+"model": "1. Store card closed before settlement, with letter. 2. Mastercard closed before settlement, with letter. The result is a pass only if both limits are gone. 3. Application updated to show every debt, so the form matches the credit reports.",
+"checks": [
+"Both closures",
+"Proof for each",
+"Says why the deal depends on them"
+]
+},
+{
+"id": "11-2-w3",
+"q": "Explain it to Ruby and Jack.",
+"model": "You have two cards you do not use. The bank still counts them, because you could use them tomorrow. Right now they put you about $214.74 a month over the limit. If you close both, the loan passes. Please send me the closure letters.",
+"checks": [
+"Kind, no blame",
+"Explains why unused cards count",
+"Clear next step"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-2-t1",
+"topic": "hidden",
+"q": "Which debts were not declared?",
+"a": [
+0,
+1
+],
+"o": [
+"Jack’s store card",
+"Ruby’s Mastercard",
+"The Visa",
+"The car loan"
+],
+"hint": "Compare the form with the credit report.",
+"why": "Two unused cards appear only on the credit reports."
+},
+{
+"id": "11-2-t2",
+"topic": "debts",
+"q": "Total card commitment a month at 3.8%, with every limit?",
+"n": 874.0,
+"u": "$",
+"calc": "874",
+"hint": "Three limits.",
+"why": "$23,000 × 3.8% = $874.",
+"traps": [
+{
+"v": 342.0,
+"m": "You used only the declared card."
+}
+]
+},
+{
+"id": "11-2-t3",
+"topic": "debts",
+"q": "Car loan a month?",
+"n": 645.67,
+"u": "$",
+"calc": "645.67",
+"hint": "× 26 ÷ 12.",
+"why": "$298 × 26 ÷ 12 = $645.67."
+},
+{
+"id": "11-2-t4",
+"topic": "lvr",
+"q": "Base loan?",
+"n": 597000.0,
+"u": "$",
+"calc": "597000",
+"hint": "Costs first.",
+"why": "$690,000 − $93,000 = $597,000."
+},
+{
+"id": "11-2-t5",
+"topic": "lmi",
+"q": "Total LVR with LMI?",
+"n": 88.45,
+"u": "%",
+"calc": "610300/690000*100",
+"hint": "Add LMI.",
+"why": "$610,300 ÷ $690,000 = 88.45%."
+},
+{
+"id": "11-2-t6",
+"topic": "service",
+"q": "Result a month as the file stands? (Use a minus sign for a shortfall)",
+"n": -214.74,
+"u": "$",
+"calc": "-214.74",
+"hint": "Net minus four things.",
+"why": "$10,986.66 − $4,550 − $874 − $645.67 − $5,131.73 = −$214.74."
+},
+{
+"id": "11-2-t7",
+"topic": "fix",
+"q": "Result if both unused cards are closed?",
+"n": 317.26,
+"u": "$",
+"calc": "317.26",
+"hint": "3.8% of $14,000 comes back.",
+"why": "−$214.74 + $532 = $317.26."
+},
+{
+"id": "11-2-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Ready once both unused cards are closed and declared",
+"Ready as it is",
+"Does not fit any lender",
+"Lower the living expenses"
+],
+"hint": "What makes it pass?",
+"why": "The fix is free, but it must be a condition."
+}
+]
+},
+{
+"id": "11-3",
+"title": "Peter: refinance and renovate",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M3",
+"goal": "A refinance with cash out, and a value that surprises the client.",
+"brief": [
+"Peter wants a lower rate and $60,000 for a kitchen and bathroom. He is sure his home is worth $760,000."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-3-w1",
+"q": "What would you ask Peter about the $18,500?",
+"model": "Your builder’s quote is for $41,500, and you asked for $60,000. What is the other $18,500 for? If it is for the kitchen, could you send a second quote? If you do not need it, a smaller loan would cost you less.",
+"checks": [
+"Gives both figures",
+"Asks for purpose and proof",
+"Offers the smaller loan"
+]
+},
+{
+"id": "11-3-w2",
+"q": "Risks and mitigants: LVR and cash out.",
+"model": "The value came in $50,000 below his estimate, but the LVR is still 79.15%, under 80%, so no LMI applies. The cash out is large, but $41,500 is supported by a licensed builder’s quote for work that should help the value. The rest needs proof before we submit.",
+"checks": [
+"Uses the real valuation",
+"Links cash out to proof",
+"Does not hide the missing part"
+]
+},
+{
+"id": "11-3-w3",
+"q": "Explain the lower valuation to Peter.",
+"model": "The valuer put your home at $710,000. It is lower than you hoped, but it does not stop the plan. You still stay under the 80% line, so there is no mortgage insurance to pay.",
+"checks": [
+"Kind",
+"Gives the figure",
+"Says what it means"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-3-t1",
+"topic": "refi",
+"q": "What LVR did Peter expect with the cash out?",
+"n": 73.95,
+"u": "%",
+"calc": "562000/760000*100",
+"hint": "Use his estimate.",
+"why": "$562,000 ÷ $760,000 = 73.95%."
+},
+{
+"id": "11-3-t2",
+"topic": "refi",
+"q": "What is the real LVR?",
+"n": 79.15,
+"u": "%",
+"calc": "562000/710000*100",
+"hint": "Use the valuation.",
+"why": "$562,000 ÷ $710,000 = 79.15%."
+},
+{
+"id": "11-3-t3",
+"topic": "refi",
+"q": "What is the largest loan at 80% LVR?",
+"n": 568000.0,
+"u": "$",
+"calc": "710000*.8",
+"hint": "× 80%.",
+"why": "$710,000 × 80% = $568,000."
+},
+{
+"id": "11-3-t4",
+"topic": "refi",
+"q": "How much of his request does not have a quote?",
+"n": 18500.0,
+"u": "$",
+"calc": "60000-41500",
+"hint": "Cash out minus the quote.",
+"why": "$60,000 − $41,500 = $18,500."
+},
+{
+"id": "11-3-t5",
+"topic": "service",
+"q": "Surplus with the full cash out?",
+"n": 177.73,
+"u": "$",
+"calc": "177.73",
+"hint": "Net minus living, card and loan.",
+"why": "$8,043.33 − $2,950 − $190 − $4,725.60 = $177.73."
+},
+{
+"id": "11-3-t6",
+"topic": "refi",
+"q": "Months to recover the switching costs?",
+"n": 8.0,
+"u": "#",
+"calc": "1480/185",
+"hint": "Costs ÷ saving.",
+"why": "$1,480 ÷ $185 = 8 months."
+},
+{
+"id": "11-3-t7",
+"topic": "refi",
+"q": "Is switching in his interests?",
+"o": [
+"Yes, he recovers the costs in 8 months and plans to stay 9 years",
+"No",
+"Only with LMI",
+"Only if he sells"
+],
+"hint": "Compare the times.",
+"why": "He stays far longer than 8 months."
+},
+{
+"id": "11-3-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"More information needed: purpose and proof for the last $18,500",
+"Ready",
+"Decline",
+"Needs LMI"
+],
+"hint": "What has no document?",
+"why": "The lender will ask what the rest is for."
+}
+]
+},
+{
+"id": "11-4",
+"title": "Amara: help from her parents",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M4",
+"goal": "A guarantor loan. Protect the parents as well as the buyer.",
+"brief": [
+"Amara has a strong income and little saved. Her parents have offered their home as security."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-4-w1",
+"q": "What honest options does Amara have?",
+"model": "She could borrow about $70,000 less, which means a lower price or more savings, or she could look for a lender whose policy suits her better. A bigger guarantee would not help, because the problem is the monthly budget and not the security.",
+"checks": [
+"Gives at least two real options",
+"Says why a bigger guarantee does not help",
+"Does not change true figures"
+]
+},
+{
+"id": "11-4-w2",
+"q": "What must happen to protect her parents?",
+"model": "They need their own lawyer, without Amara in the room. They should understand that $124,000 of their home is at risk, how they would cope with Grace’s small income, and how the guarantee can be released when the loan reaches 80%. Only then should they decide.",
+"checks": [
+"Independent advice",
+"The amount at risk",
+"How they get released"
+]
+},
+{
+"id": "11-4-w3",
+"q": "Explain the result to Amara.",
+"model": "Your parents’ help solves the deposit, and that is a big step. The part still missing is the monthly budget, which is a little short in the bank’s test. Let’s look at a slightly lower price, so you can buy safely and your parents are not exposed.",
+"checks": [
+"Kind",
+"Separates deposit from budget",
+"Gives a next step"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-4-t1",
+"topic": "guarantee",
+"q": "What limited guarantee brings the loan to 80% (simple sum)?",
+"n": 124000.0,
+"u": "$",
+"calc": "124000",
+"hint": "Loan − 80% of the value.",
+"why": "$620,000 − $496,000 = $124,000."
+},
+{
+"id": "11-4-t2",
+"topic": "guarantee",
+"q": "How much room do the parents have at 80%?",
+"n": 217000.0,
+"u": "$",
+"calc": "217000",
+"hint": "80% of their home − debt.",
+"why": "$672,000 − $455,000 = $217,000."
+},
+{
+"id": "11-4-t3",
+"topic": "guarantee",
+"q": "Is it enough?",
+"o": [
+"Yes",
+"No",
+"Only with LMI",
+"Only if Grace retires"
+],
+"hint": "Compare.",
+"why": "$217,000 is more than $124,000."
+},
+{
+"id": "11-4-t4",
+"topic": "savings",
+"q": "How much of her savings is left after costs?",
+"n": 7000.0,
+"u": "$",
+"calc": "21000-14000",
+"hint": "Subtract.",
+"why": "$21,000 − $14,000 = $7,000."
+},
+{
+"id": "11-4-t5",
+"topic": "service",
+"q": "What is the surplus before strata fees?",
+"n": -376.63,
+"u": "$",
+"calc": "-376.63",
+"hint": "Net minus living and loan. (Use a minus sign for a shortfall)",
+"why": "$7,136.67 − $2,300 − $5,213.30 = −$376.63."
+},
+{
+"id": "11-4-t6",
+"topic": "service",
+"q": "Strata fees are on top of HEM. What is the result now? (Use a minus sign for a shortfall)",
+"n": -589.96,
+"u": "$",
+"calc": "-376.63-640*4/12",
+"hint": "$640 a quarter is a yearly figure ÷ 12.",
+"why": "−$376.63 − $213.33 = −$589.96."
+},
+{
+"id": "11-4-t7",
+"topic": "guarantee",
+"q": "What is wrong with the legal advice plan?",
+"o": [
+"The parents must get independent advice without Amara",
+"They need no advice",
+"The broker should give it",
+"The lender’s lawyer is enough"
+],
+"hint": "Free choice.",
+"why": "Her presence could put pressure on them."
+},
+{
+"id": "11-4-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Does not pass serviceability as it stands. The guarantee does not fix that",
+"Ready to submit",
+"Passes because of the parents",
+"Needs a bigger guarantee"
+],
+"hint": "Security or income?",
+"why": "The monthly result is a shortfall."
+}
+]
+},
+{
+"id": "11-5",
+"title": "Lina: a casual nurse",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M5",
+"goal": "Casual income, overtime and a small unit. Which lender fits?",
+"brief": [
+"Lina is a casual nurse. She has found a unit she loves. Use the training lender policies in Tools."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-5-w1",
+"q": "Write the ‘why this lender’ section.",
+"model": "Harbourline is the only one of the three that fits. It accepts casuals after 6 months (Lina has 8), units from 40 m² (this is 45 m²) and up to 90% LVR. It also counts all of a nurse’s overtime. Kurrajong is out on time and size. Saltbush is out on LVR.",
+"checks": [
+"Names the rules met",
+"Says why others are out",
+"Uses her facts"
+]
+},
+{
+"id": "11-5-w2",
+"q": "Write the income section.",
+"model": "Lina has been a casual nurse for 8 months, after 4 years as a nurse at another hospital. Ordinary pay averages $1,600 a week, or $83,200 a year. Overtime is $10,920 a year, counted in full under Harbourline’s health worker rule. Total $94,120. Her latest week of $2,140 was not used, because it is higher than her average.",
+"checks": [
+"Average with workings",
+"Overtime rule",
+"Explains the week not used",
+"Mentions her history"
+]
+},
+{
+"id": "11-5-w3",
+"q": "Explain to Lina why you used less than her last payslip.",
+"model": "Your last week was a busy one, and that is great. The bank looks at your normal week across the year, because the loan must be paid in quiet weeks too. Your average still works well.",
+"checks": [
+"Kind",
+"Explains the average",
+"Says it still works"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-5-t1",
+"topic": "jobtype",
+"q": "Yearly ordinary income from the average?",
+"n": 83200.0,
+"u": "$",
+"calc": "83200",
+"hint": "YTD ÷ 26 × 52.",
+"why": "$41,600 ÷ 26 × 52 = $83,200.",
+"traps": [
+{
+"v": 111280.0,
+"m": "That is her best week. Use the average."
+}
+]
+},
+{
+"id": "11-5-t2",
+"topic": "variable",
+"q": "Yearly overtime, before any shading?",
+"n": 10920.0,
+"u": "$",
+"calc": "10920",
+"hint": "÷ 26 × 52.",
+"why": "$5,460 ÷ 26 × 52 = $10,920."
+},
+{
+"id": "11-5-t3",
+"topic": "deal",
+"q": "She has 8 months as a casual. Which lenders accept that?",
+"o": [
+"Harbourline (6 months)",
+"Kurrajong (12 months)",
+"Saltbush only",
+"All"
+],
+"hint": "Check each rule.",
+"why": "8 months is over 6 and under 12."
+},
+{
+"id": "11-5-t4",
+"topic": "property",
+"q": "Which living area do you use, and who accepts it?",
+"o": [
+"45 m², Harbourline",
+"53 m², Kurrajong",
+"45 m², Kurrajong",
+"53 m², nobody"
+],
+"hint": "Inside only.",
+"why": "45 is over Harbourline’s 40 and under Kurrajong’s 50."
+},
+{
+"id": "11-5-t5",
+"topic": "lvr",
+"q": "Base LVR?",
+"n": 86.48,
+"u": "%",
+"calc": "393500/455000*100",
+"hint": "÷ value.",
+"why": "$393,500 ÷ $455,000 = 86.48%."
+},
+{
+"id": "11-5-t6",
+"topic": "service",
+"q": "Harbourline counts 100% of a nurse’s overtime. Net income is $6,123.47 a month. Surplus after living, card, strata ($95) and the base loan?",
+"n": 655.71,
+"u": "$",
+"calc": "655.71",
+"hint": "Card $114, strata $95.",
+"why": "$6,123.47 − $1,950 − $114 − $95 − $3,308.76 = $655.71."
+},
+{
+"id": "11-5-t7",
+"topic": "lmi",
+"q": "Harbourline’s cap is 90% including LMI. How much room is there for LMI?",
+"n": 16000.0,
+"u": "$",
+"calc": "455000*.9-393500",
+"hint": "Largest loan minus base loan.",
+"why": "$409,500 − $393,500 = $16,000."
+},
+{
+"id": "11-5-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"More information needed: the LMI cost must be known to confirm the 90% cap",
+"Ready",
+"Decline, casual income",
+"Submit to Kurrajong"
+],
+"hint": "What is not costed?",
+"why": "The LVR is above 80%, so LMI applies and must fit the room."
+}
+]
+},
+{
+"id": "11-6",
+"title": "Jas: the plumber",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M6",
+"goal": "A sole trader with two different years.",
+"brief": [
+"Jas earns well and has been busy. Work out the income a lender would use, then test the loan."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-6-w1",
+"q": "What realistic options would you give Jas?",
+"model": "The gap is about $1,660.68 a month. Paying out the van and closing the card frees $672, which is not enough. He would also need to borrow much less, buy with a partner who shares the home, or wait for stronger FY27 results. I would show him each with numbers.",
+"checks": [
+"Gives the size of the gap",
+"Tests the small fixes honestly",
+"Offers a real plan"
+]
+},
+{
+"id": "11-6-w2",
+"q": "Write the income section.",
+"model": "Sole trader plumber, ABN since 2019. Adjusted income: FY25 $82,000 (profit plus depreciation), FY26 $90,000 (plus depreciation and van interest already counted in debts, less a one-off insurance payout). Income is rising, so the average of $86,000 is used. NOAs match, no ATO debt, and recent BAS sales are up 9%.",
+"checks": [
+"Both years with workings",
+"Reasons for add-backs",
+"Method",
+"Recent trading"
+]
+},
+{
+"id": "11-6-w3",
+"q": "Explain ‘not yet’ to Jas.",
+"model": "Your business is healthy and growing. The bank uses an average of your last two years, and on that figure this loan is too big. Here is what would change the answer, and when we can look again.",
+"checks": [
+"Respectful",
+"Clear reason",
+"A plan or date"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-6-t1",
+"topic": "pandl",
+"q": "Adjusted income for FY25?",
+"n": 82000.0,
+"u": "$",
+"calc": "82000",
+"hint": "Add depreciation.",
+"why": "$71,000 + $11,000 = $82,000."
+},
+{
+"id": "11-6-t2",
+"topic": "pandl",
+"q": "Adjusted income for FY26?",
+"n": 90000.0,
+"u": "$",
+"calc": "90000",
+"hint": "Two add-backs, one removal.",
+"why": "$86,000 + $9,000 + $3,000 − $8,000 = $90,000.",
+"traps": [
+{
+"v": 106000.0,
+"m": "The insurance payout comes out."
+}
+]
+},
+{
+"id": "11-6-t3",
+"topic": "pandl",
+"q": "Income to use?",
+"n": 86000.0,
+"u": "$",
+"calc": "86000",
+"hint": "Rising, so average.",
+"why": "($82,000 + $90,000) ÷ 2 = $86,000."
+},
+{
+"id": "11-6-t4",
+"topic": "altdoc",
+"q": "Last two quarters’ sales without GST?",
+"n": 120000.0,
+"u": "$",
+"calc": "132000/1.1",
+"hint": "÷ 1.1.",
+"why": "$132,000 ÷ 1.1 = $120,000."
+},
+{
+"id": "11-6-t5",
+"topic": "lvr",
+"q": "LVR?",
+"n": 77.05,
+"u": "%",
+"calc": "470000/610000*100",
+"hint": "÷ value.",
+"why": "$470,000 ÷ $610,000 = 77.05%."
+},
+{
+"id": "11-6-t6",
+"topic": "service",
+"q": "Result a month? (Use a minus sign for a shortfall)",
+"n": -1660.68,
+"u": "$",
+"calc": "-1660.68",
+"hint": "Living, van, card at $152, loan.",
+"why": "$5,663.33 − $2,700 − $520 − $152 − $3,952.01 = −$1,660.68."
+},
+{
+"id": "11-6-t7",
+"topic": "fix",
+"q": "What does this result mean?",
+"o": [
+"The loan is too big for this income, so look at real options",
+"It passes",
+"Use FY26 only, because it is higher",
+"Leave out the van"
+],
+"hint": "A large minus.",
+"why": "The gap is far too large for a small fix."
+},
+{
+"id": "11-6-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Does not fit at this loan size",
+"Ready",
+"Ready if the card is closed",
+"Needs LMI"
+],
+"hint": "Would $152 fix it?",
+"why": "Closing the card is not nearly enough."
+}
+]
+},
+{
+"id": "11-7",
+"title": "Dana: starting again",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M7",
+"goal": "Near prime. Is the past really over?",
+"brief": [
+"Dana had a hard 2024. Now she wants to buy again. Check if the story holds."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-7-w1",
+"q": "Write the credit history section with its mitigant.",
+"model": "Two defaults: $1,900 (May 2024) and $740 (July 2024). Both came from joint bills during a separation in 2024, but both were paid in November 2025, the separation agreement supports the dates, and there are 14 months of perfect repayments since. So they look like one event that has ended.",
+"checks": [
+"Facts with dates",
+"Cause with proof",
+"‘But’ and what changed",
+"Conclusion"
+]
+},
+{
+"id": "11-7-w2",
+"q": "Write the exit plan.",
+"model": "Keep every repayment on time. Review in July 2028, after about 18 months, and compare prime lenders. If a prime loan is available then, it could save about $6,739.20 a year. Dana has been told the cost of this loan in writing.",
+"checks": [
+"Steps",
+"Date",
+"Saving",
+"Client was told"
+]
+},
+{
+"id": "11-7-w3",
+"q": "Explain the higher rate to Dana.",
+"model": "This lender accepts what happened in 2024, and it charges more for that: about $6,739.20 a year more than a main bank. It is a stepping stone. If all goes well, we plan to move you to a cheaper loan in about 18 months.",
+"checks": [
+"Honest about cost",
+"No shame",
+"Gives the plan"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-7-t1",
+"topic": "lvr",
+"q": "LVR?",
+"n": 78.0,
+"u": "%",
+"calc": "421200/540000*100",
+"hint": "÷ value.",
+"why": "$421,200 ÷ $540,000 = 78%."
+},
+{
+"id": "11-7-t2",
+"topic": "nearprime",
+"q": "Risk fee at 1%?",
+"n": 4212.0,
+"u": "$",
+"calc": "4212",
+"hint": "1% of the loan.",
+"why": "$421,200 × 1% = $4,212."
+},
+{
+"id": "11-7-t3",
+"topic": "nearprime",
+"q": "LVR if the fee is added to the loan?",
+"n": 78.78,
+"u": "%",
+"calc": "(421200+4212)/540000*100",
+"hint": "Add it.",
+"why": "$425,412 ÷ $540,000 = 78.78%."
+},
+{
+"id": "11-7-t4",
+"topic": "service",
+"q": "Surplus a month on the base loan?",
+"n": 1223.18,
+"u": "$",
+"calc": "1223.18",
+"hint": "Living, card at $76, loan.",
+"why": "$7,476.67 − $2,450 − $76 − $3,727.49 = $1,223.18."
+},
+{
+"id": "11-7-t5",
+"topic": "nearprime",
+"q": "Extra interest a year compared with 6.5% prime?",
+"n": 6739.2,
+"u": "$",
+"calc": "421200*.016",
+"hint": "8.1% − 6.5% = 1.6%.",
+"why": "$421,200 × 1.6% = $6,739.20."
+},
+{
+"id": "11-7-t6",
+"topic": "nearprime",
+"q": "What supports ‘life event, not habit’?",
+"o": [
+"Dated separation, proof, and 14 clean months since",
+"A kind letter",
+"Two enquiries",
+"The card limit"
+],
+"hint": "Cause, end, proof.",
+"why": "The events fit the dates, and the record since is clean."
+},
+{
+"id": "11-7-t7",
+"topic": "deal",
+"q": "Why not Kurrajong?",
+"o": [
+"Two defaults totalling $2,640 are outside its rule",
+"The income is too low",
+"The house is too small",
+"She has a child"
+],
+"hint": "Policy table.",
+"why": "Kurrajong accepts only one small paid default."
+},
+{
+"id": "11-7-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Ready to submit to Saltbush, with an exit plan",
+"Decline",
+"Submit to Kurrajong and hope",
+"Wait 5 years"
+],
+"hint": "Does it fit a lender today?",
+"why": "It meets Saltbush’s rules, and the story is supported."
+}
+]
+},
+{
+"id": "11-8",
+"title": "Ben and Mia: building a home",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M8",
+"goal": "Construction. Follow the money to the last month.",
+"brief": [
+"Ben and Mia will rent while they build. Test the long-term loan and the worst month."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-8-w1",
+"q": "List the three open items and the fix for each.",
+"model": "1. Home building insurance: get the certificate before any money is paid. 2. The $19,800 kitchen: they have $12,500, so drop it, reduce it or show the extra cash. 3. LVR is just over 80%: put in $3,600 more, or accept LMI. The same cash cannot do both jobs.",
+"checks": [
+"All three items",
+"A fix for each",
+"Notices that the cash can be used only once"
+]
+},
+{
+"id": "11-8-w2",
+"q": "What risk does the last month show, and how would you answer it?",
+"model": "In the last months they pay $3,091 interest and $2,250 rent, so $5,341 a month. Net income is $12,290 and living costs are $3,900, which leaves about $2,897. Delays would hurt, so they should keep a cash buffer and not spend it on upgrades.",
+"checks": [
+"Adds rent and interest",
+"Compares with income",
+"Suggests a buffer"
+]
+},
+{
+"id": "11-8-w3",
+"q": "Explain the kitchen upgrade to Ben and Mia.",
+"model": "The bank approved the price in your contract, so extras are paid in cash. Right now you have $12,500 left, and that money also protects you if the build runs late. I would keep the standard kitchen and upgrade later.",
+"checks": [
+"Says who pays",
+"Mentions the safety buffer",
+"Gives a recommendation"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-8-t1",
+"topic": "construction",
+"q": "Land plus building contract?",
+"n": 712000.0,
+"u": "$",
+"calc": "310000+402000",
+"hint": "Add.",
+"why": "$310,000 + $402,000 = $712,000."
+},
+{
+"id": "11-8-t2",
+"topic": "construction",
+"q": "Loan needed?",
+"n": 562000.0,
+"u": "$",
+"calc": "562000",
+"hint": "Minus their own money.",
+"why": "$712,000 − $150,000 = $562,000."
+},
+{
+"id": "11-8-t3",
+"topic": "construction",
+"q": "LVR on the value the lender uses?",
+"n": 80.52,
+"u": "%",
+"calc": "562000/698000*100",
+"hint": "Lower of cost and value.",
+"why": "$562,000 ÷ $698,000 = 80.52%. Just over 80%."
+},
+{
+"id": "11-8-t4",
+"topic": "construction",
+"q": "How much less must they borrow to be at 80%?",
+"n": 3600.0,
+"u": "$",
+"calc": "562000-698000*.8",
+"hint": "Loan minus 80% of the value.",
+"why": "$562,000 − $558,400 = $3,600."
+},
+{
+"id": "11-8-t5",
+"topic": "construction",
+"q": "Interest in the last month, fully drawn?",
+"n": 3091.0,
+"u": "$",
+"calc": "3091",
+"hint": "× 6.6% ÷ 12.",
+"why": "$562,000 × 6.6% ÷ 12 = $3,091."
+},
+{
+"id": "11-8-t6",
+"topic": "construction",
+"q": "Last month’s rent and interest together?",
+"n": 5341.0,
+"u": "$",
+"calc": "3091+2250",
+"hint": "Add.",
+"why": "$3,091 + $2,250 = $5,341."
+},
+{
+"id": "11-8-t7",
+"topic": "construction",
+"q": "The kitchen upgrade is paid in cash. What is the gap after savings?",
+"n": 7300.0,
+"u": "$",
+"calc": "19800-12500",
+"hint": "Upgrade minus savings left.",
+"why": "$19,800 − $12,500 = $7,300."
+},
+{
+"id": "11-8-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"More information needed: builder’s insurance, the variation and the small LVR gap",
+"Ready",
+"Decline",
+"Approve with LMI and no questions"
+],
+"hint": "Count the open items.",
+"why": "Three things are not settled."
+}
+]
+},
+{
+"id": "11-9",
+"title": "Leah: what is missing?",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M9",
+"goal": "A tidy PAYG file. Read every line.",
+"brief": [
+"The broker’s message: ‘Leah is great, clean file, can you push it through today?’"
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-9-w1",
+"q": "Write your message to the broker.",
+"model": "I cannot send Leah’s file today. Her statements show a Riverton Finance loan ($168 a fortnight, opened September, $14,000) and a tax plan ($240). Neither is on the form. With both, the result is −$563.05 a month. I have drafted questions for her, and we need to know if the loan helped fund her deposit.",
+"checks": [
+"Clear no",
+"Facts and amounts",
+"Effect on the result",
+"Next step"
+]
+},
+{
+"id": "11-9-w2",
+"q": "Write your message to Leah.",
+"model": "Hi Leah, while checking your statements I saw $168 a fortnight to Riverton Finance and $240 to a tax office plan. Could you tell me about both, and send a statement for each? Also, what was the September loan used for? This helps me present your application properly.",
+"checks": [
+"No blame",
+"Amounts and names",
+"Asks for documents and purpose"
+]
+},
+{
+"id": "11-9-w3",
+"q": "Why not submit now and explain later?",
+"model": "Because the lender will see the same loan on the credit report. If we send a form we know is wrong, that is misrepresentation, and a decline would stay on Leah’s record as an enquiry. Asking first protects her, the broker and me.",
+"checks": [
+"Lender will find it",
+"Names misrepresentation",
+"Harm to the client"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-9-t1",
+"topic": "hidden",
+"q": "Which commitments did Leah not declare?",
+"a": [
+0,
+1
+],
+"o": [
+"Riverton Finance loan",
+"Tax office payment plan",
+"Gym",
+"Rent"
+],
+"hint": "Statement and credit report.",
+"why": "A loan and a tax plan are both missing from the form."
+},
+{
+"id": "11-9-t2",
+"topic": "debts",
+"q": "What does Riverton cost a month?",
+"n": 364.0,
+"u": "$",
+"calc": "364",
+"hint": "$168 a fortnight.",
+"why": "$168 × 26 ÷ 12 = $364.",
+"traps": [
+{
+"v": 336.0,
+"m": "Two payments in December is not the monthly average. Use × 26 ÷ 12."
+}
+]
+},
+{
+"id": "11-9-t3",
+"topic": "lvr",
+"q": "Base loan?",
+"n": 497000.0,
+"u": "$",
+"calc": "497000",
+"hint": "Costs first.",
+"why": "$585,000 − $88,000 = $497,000."
+},
+{
+"id": "11-9-t4",
+"topic": "service",
+"q": "Result using only what Leah declared?",
+"n": 40.95,
+"u": "$",
+"calc": "40.95",
+"hint": "Card at $190. (Use a minus sign for a shortfall)",
+"why": "$6,910 − $2,500 − $190 − $4,179.05 = $40.95."
+},
+{
+"id": "11-9-t5",
+"topic": "service",
+"q": "Result with everything included? (Use a minus sign for a shortfall)",
+"n": -563.05,
+"u": "$",
+"calc": "-563.05",
+"hint": "Take off Riverton and $240.",
+"why": "$40.95 − $364 − $240 = −$563.05."
+},
+{
+"id": "11-9-t6",
+"topic": "fivecs",
+"q": "Which Cs are affected?",
+"o": [
+"Character and Capacity",
+"Collateral only",
+"Capital only",
+"Conditions only"
+],
+"hint": "Honesty and affordability.",
+"why": "She did not declare them, and they cost money each month."
+},
+{
+"id": "11-9-t7",
+"topic": "savings",
+"q": "The $14,000 loan opened in September. What else must you check?",
+"o": [
+"Whether that money went into her savings",
+"The colour of the house",
+"Her age",
+"The gym"
+],
+"hint": "Borrowed deposit?",
+"why": "Part of the deposit might be borrowed."
+},
+{
+"id": "11-9-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"More information needed: stop and ask Leah",
+"Push it through",
+"Approve, then ask",
+"Decline without asking"
+],
+"hint": "What did the broker want?",
+"why": "The file is not clean, and a rush does not change that."
+}
+]
+},
+{
+"id": "11-10",
+"title": "Mei: her own company",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M10",
+"goal": "A director’s income, without counting money twice.",
+"brief": [
+"Mei owns a design company. She tells you she earns ‘about $155,000’."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-10-w1",
+"q": "Explain to Mei why her income is not $155,000.",
+"model": "Your $20,000 dividend came out of the company’s profit, and we have already counted that profit. Adding it again would count the same money twice. Also, the lender averages two years, which gives $124,500. It is still a strong result.",
+"checks": [
+"Explains double counting simply",
+"Gives the right figure",
+"Kind tone"
+]
+},
+{
+"id": "11-10-w2",
+"q": "How much less should she borrow, with the card cut to $2,000? Show your working.",
+"model": "After the card change the gap is about $126.13 a month. At about $84 a month for each $10,000, she needs to borrow about $20,000 less to pass with a little room. That could come from her savings or a lower price.",
+"checks": [
+"Uses the gap after the card",
+"Uses $84 per $10,000",
+"Gives a sensible figure",
+"Says where it comes from"
+]
+},
+{
+"id": "11-10-w3",
+"q": "Write the company health paragraph.",
+"model": "Lin Studio Pty Ltd is owned 100% by Mei. Profit rose from $31,000 to $46,000 after her wage. It has $71,000 in the bank, no equipment finance and no tax owing. Her accountant confirms the profit can be paid out without harm, so it is reasonable to count it.",
+"checks": [
+"Ownership",
+"Trend",
+"Cash and tax",
+"Accountant"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-10-t1",
+"topic": "structure",
+"q": "Total income for FY25?",
+"n": 114000.0,
+"u": "$",
+"calc": "114000",
+"hint": "Wage + profit + depreciation.",
+"why": "$76,000 + $31,000 + $7,000 = $114,000.",
+"traps": [
+{
+"v": 124000.0,
+"m": "The dividend is already inside the profit."
+}
+]
+},
+{
+"id": "11-10-t2",
+"topic": "structure",
+"q": "Total income for FY26?",
+"n": 135000.0,
+"u": "$",
+"calc": "135000",
+"hint": "Same method.",
+"why": "$80,000 + $46,000 + $9,000 = $135,000.",
+"traps": [
+{
+"v": 155000.0,
+"m": "The dividend is already inside the profit."
+}
+]
+},
+{
+"id": "11-10-t3",
+"topic": "structure",
+"q": "How did Mei get to $155,000?",
+"o": [
+"She added the $20,000 dividend on top of the profit",
+"She guessed",
+"She used sales",
+"She left out tax"
+],
+"hint": "$135,000 + $20,000.",
+"why": "The dividend was counted twice."
+},
+{
+"id": "11-10-t4",
+"topic": "pandl",
+"q": "Income to use?",
+"n": 124500.0,
+"u": "$",
+"calc": "124500",
+"hint": "Rising, so average.",
+"why": "($114,000 + $135,000) ÷ 2 = $124,500."
+},
+{
+"id": "11-10-t5",
+"topic": "lvr",
+"q": "LVR?",
+"n": 76.92,
+"u": "%",
+"calc": "600000/780000*100",
+"hint": "÷ value.",
+"why": "$600,000 ÷ $780,000 = 76.92%."
+},
+{
+"id": "11-10-t6",
+"topic": "service",
+"q": "Result a month? (Use a minus sign for a shortfall)",
+"n": -354.13,
+"u": "$",
+"calc": "-354.13",
+"hint": "Living, card at $304, loan.",
+"why": "$7,845 − $2,850 − $304 − $5,045.13 = −$354.13."
+},
+{
+"id": "11-10-t7",
+"topic": "fix",
+"q": "Result if the card limit is cut to $2,000?",
+"n": -126.13,
+"u": "$",
+"calc": "-354.13+6000*.038",
+"hint": "3.8% of $6,000 comes back.",
+"why": "−$354.13 + $228 = −$126.13."
+},
+{
+"id": "11-10-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Close, but still short: reduce the loan slightly and cut the card",
+"Ready",
+"Use $155,000",
+"Decline for good"
+],
+"hint": "Small gap.",
+"why": "A smaller loan plus the lower limit can close it."
+}
+]
+},
+{
+"id": "11-11",
+"title": "Sami: no tax returns yet",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M11",
+"goal": "Alt doc. Does the declared income make sense?",
+"brief": [
+"Sami’s returns are late. He wants an alt doc loan and has signed an income declaration."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-11-w1",
+"q": "Explain the problem to Sami.",
+"model": "Your sales last year were about $261,000, and the shop’s costs were about $187,000. That leaves around $74,000, and the form says $165,000. I cannot send a figure the papers do not support. Let’s get your tax returns finished, and then we will know your real position.",
+"checks": [
+"Shows the sums",
+"Says you cannot submit it",
+"Gives a next step",
+"No accusation"
+]
+},
+{
+"id": "11-11-w2",
+"q": "Test the loan on the supported income. What do you find?",
+"model": "On $74,000 a year his net income is about $4,983.33 a month. The tested repayment is $4,107.03, which leaves about $876.30 for a family of four. That is not affordable, so this loan would be unsuitable.",
+"checks": [
+"Uses the supported income",
+"Compares with the repayment",
+"Concludes it is unsuitable"
+]
+},
+{
+"id": "11-11-w3",
+"q": "What is a good plan for Sami?",
+"model": "1. Lodge FY25 and FY26 with his accountant, and check for tax owing. 2. Work out real income with any add-backs. 3. Look at a smaller loan, or wait while the shop grows. 4. Review in about 3 months.",
+"checks": [
+"Returns first",
+"Checks tax debt",
+"Realistic loan size",
+"A review date"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-11-t1",
+"topic": "altdoc",
+"q": "Total sales without GST?",
+"n": 261000.0,
+"u": "$",
+"calc": "261000",
+"hint": "Add four, ÷ 1.1.",
+"why": "$287,100 ÷ 1.1 = $261,000."
+},
+{
+"id": "11-11-t2",
+"topic": "pandl",
+"q": "Total shop costs?",
+"n": 187000.0,
+"u": "$",
+"calc": "88000+39000+46000+14000",
+"hint": "Four lines.",
+"why": "The costs add up to $187,000."
+},
+{
+"id": "11-11-t3",
+"topic": "altdoc",
+"q": "What is left for Sami?",
+"n": 74000.0,
+"u": "$",
+"calc": "261000-187000",
+"hint": "Sales minus costs.",
+"why": "$261,000 − $187,000 = $74,000."
+},
+{
+"id": "11-11-t4",
+"topic": "altdoc",
+"q": "What share of sales did he declare as income?",
+"n": 63.22,
+"u": "%",
+"calc": "165000/261000*100",
+"hint": "÷ sales without GST.",
+"why": "$165,000 ÷ $261,000 = 63.22%."
+},
+{
+"id": "11-11-t5",
+"topic": "altdoc",
+"q": "Is the declaration believable?",
+"o": [
+"No, the evidence supports about half of it",
+"Yes",
+"Yes, alt doc needs no proof",
+"Only the stock is wrong"
+],
+"hint": "Compare $165,000 with what is left.",
+"why": "His real costs leave far less than he declared."
+},
+{
+"id": "11-11-t6",
+"topic": "lvr",
+"q": "LVR?",
+"n": 78.0,
+"u": "%",
+"calc": "468000/600000*100",
+"hint": "÷ value.",
+"why": "$468,000 ÷ $600,000 = 78%."
+},
+{
+"id": "11-11-t7",
+"topic": "nccp",
+"q": "What can you not do?",
+"o": [
+"Tell Sami which figure to write so it passes",
+"Ask for returns",
+"Ask questions",
+"Explain the evidence"
+],
+"hint": "His statement, his truth.",
+"why": "That would be misrepresentation."
+},
+{
+"id": "11-11-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Does not fit: income is not supported. Finish the returns first",
+"Ready, alt doc",
+"Ready at a lower rate",
+"Submit to Kurrajong"
+],
+"hint": "Is it affordable on real income?",
+"why": "On about $74,000 a year the repayment alone would take most of his income."
+}
+]
+},
+{
+"id": "11-12",
+"title": "Owen: one more unit",
+"topic": "mock",
+"mock": 1,
+"mins": 110,
+"minutes": 65,
+"file": "M12",
+"goal": "An investor’s portfolio, tested as a lender would.",
+"brief": [
+"Owen says his properties ‘pay for themselves’. Use net salary plus 80% of rent, as this training lender does."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-12-w1",
+"q": "Explain the two views of his portfolio to Owen.",
+"model": "Today your rent of $4,896.67 a month covers interest of $4,810. The bank asks a harder question: what if rates rise 3%, some rent stops, and you start paying the loans off? On that test, with the new unit, you are $1,348.48 a month short.",
+"checks": [
+"Real figures",
+"Explains the bank’s test",
+"Gives the result"
+]
+},
+{
+"id": "11-12-w2",
+"q": "List the risks an assessor would raise.",
+"model": "1. A large shortfall when tested. 2. Three loans, two of them interest only, so repayments will rise. 3. Two inner city units, one with special levies. 4. He relies on a tax benefit that changes for the new unit from 1 July 2027.",
+"checks": [
+"Servicing",
+"Interest-only end",
+"Concentration or levies",
+"Tax change"
+]
+},
+{
+"id": "11-12-w3",
+"q": "What would you suggest?",
+"model": "Do not buy this unit now. Options: pay down debt, close the $10,000 card, consider selling Unit 2, and speak to his accountant about the new tax rules before choosing between new and established homes. Then review.",
+"checks": [
+"Clear advice",
+"At least two steps",
+"Refers the tax question"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-12-t1",
+"topic": "investor",
+"q": "Counted rent a month from all three, at 80%?",
+"n": 5858.67,
+"u": "$",
+"calc": "5858.67",
+"hint": "Add weekly rents, year, shade, month.",
+"why": "$1,690 × 52 × 80% ÷ 12 = $5,858.67."
+},
+{
+"id": "11-12-t2",
+"topic": "investor",
+"q": "Total tested repayments a month?",
+"n": 11233.82,
+"u": "$",
+"calc": "7466.79+3767.03",
+"hint": "Existing plus new.",
+"why": "$7,466.79 + $3,767.03 = $11,233.82."
+},
+{
+"id": "11-12-t3",
+"topic": "service",
+"q": "Result a month? (Use a minus sign for a shortfall)",
+"n": -1348.48,
+"u": "$",
+"calc": "-1348.48",
+"hint": "Salary + rent − living − card ($380) − loans.",
+"why": "$7,306.67 + $5,858.67 − $2,900 − $380 − $11,233.82 = −$1,348.48."
+},
+{
+"id": "11-12-t4",
+"topic": "investor",
+"q": "Real interest a month today on the two existing loans at 6.5%?",
+"n": 4810.0,
+"u": "$",
+"calc": "(472000+416000)*.065/12",
+"hint": "Interest only.",
+"why": "$888,000 × 6.5% ÷ 12 = $4,810."
+},
+{
+"id": "11-12-t5",
+"topic": "investor",
+"q": "Real rent a month today from the two existing homes?",
+"n": 4896.67,
+"u": "$",
+"calc": "(590+540)*52/12",
+"hint": "Full rent.",
+"why": "$1,130 × 52 ÷ 12 = $4,896.67."
+},
+{
+"id": "11-12-t6",
+"topic": "investor",
+"q": "So why does Owen feel they pay for themselves?",
+"o": [
+"Today’s rent covers today’s interest, before costs, principal or rate rises",
+"The calculator is broken",
+"He is lying",
+"He has no loans"
+],
+"hint": "Compare the last two answers.",
+"why": "Real life and the test measure different things."
+},
+{
+"id": "11-12-t7",
+"topic": "investor",
+"q": "What about his tax comment?",
+"o": [
+"The new unit is established and bought after the cut-off, so he must ask his accountant about July 2027",
+"He is right",
+"Tax refunds are income",
+"Losses are banned today"
+],
+"hint": "Date and type.",
+"why": "From 1 July 2027 its losses generally cannot reduce tax on his salary."
+},
+{
+"id": "11-12-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Does not fit at this loan size, and his tax assumption is wrong",
+"Ready",
+"Ready if rent is counted at 100%",
+"Approve on equity"
+],
+"hint": "Size of the gap.",
+"why": "The shortfall is large, and equity does not make repayments."
+}
+]
+},
+{
+"id": "11-13",
+"title": "Nathan: everything looks fine",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M13",
+"goal": "A simple purchase. Check the documents, not only the numbers.",
+"brief": [
+"Nathan needs approval by Friday. His brother-in-law answers most emails for him."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-13-w1",
+"q": "Write the factual note to your licensee.",
+"model": "Nathan Cole, Kestrel Build Group. 1. Payslip 8 January shows tax of $612, usual is about $915.38. 2. Net pay $3,388, bank credits $2,288, with cash deposits of $1,100. 3. Letter says employed since March 2023, ABN registered 4 months ago, mobile number only. 4. $84,000 from D Marsh on 2 December. File stopped. Client not told.",
+"checks": [
+"Facts with amounts and dates",
+"No accusation",
+"Says the file is stopped",
+"Says the client was not told"
+]
+},
+{
+"id": "11-13-w2",
+"q": "The broker says: ‘Friday is the deadline, just ask him for new payslips.’ Reply.",
+"model": "I cannot do that. There are several serious mismatches, and asking could tip him off. I have stopped the file and sent the facts to our licensee. They will tell us the next step. I will not submit it while this is open.",
+"checks": [
+"Firm",
+"Gives the reason",
+"Says who decides"
+]
+},
+{
+"id": "11-13-w3",
+"q": "Could Nathan be innocent? Why does that matter?",
+"model": "Yes. Someone may be using his name, or there may be an explanation I cannot see. That is why I write only facts, do not accuse him and let trained people decide. Being careful protects him as well as the lender.",
+"checks": [
+"Says it is possible",
+"Links to facts only",
+"Mentions protecting him"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-13-t1",
+"topic": "fraud",
+"q": "The usual tax and Medicare on $104,000 is $23,800 a year. About how much a fortnight?",
+"n": 915.38,
+"u": "$",
+"calc": "915.38",
+"hint": "÷ 26.",
+"why": "$23,800 ÷ 26 = $915.38. The payslip shows only $612."
+},
+{
+"id": "11-13-t2",
+"topic": "checks",
+"q": "By how much does the bank credit differ from the payslip’s net pay?",
+"n": 1100.0,
+"u": "$",
+"calc": "3388-2288",
+"hint": "Subtract.",
+"why": "$3,388 − $2,288 = $1,100. The cash deposits are the same amount."
+},
+{
+"id": "11-13-t3",
+"topic": "fraud",
+"q": "What is the problem with the start date?",
+"o": [
+"He has ‘worked there since 2023’, but the company is 4 months old",
+"None",
+"He is on probation",
+"It is a public holiday"
+],
+"hint": "Compare two notes.",
+"why": "The letter cannot be true as written."
+},
+{
+"id": "11-13-t4",
+"topic": "savings",
+"q": "How much of his savings did not come from D Marsh?",
+"n": 47000.0,
+"u": "$",
+"calc": "131000-84000",
+"hint": "Subtract.",
+"why": "$131,000 − $84,000 = $47,000."
+},
+{
+"id": "11-13-t5",
+"topic": "lvr",
+"q": "LVR?",
+"n": 80.0,
+"u": "%",
+"calc": "424000/530000*100",
+"hint": "÷ value.",
+"why": "$424,000 ÷ $530,000 = 80%."
+},
+{
+"id": "11-13-t6",
+"topic": "fraud",
+"q": "Pick the warning signs.",
+"a": [
+0,
+1,
+2,
+3
+],
+"o": [
+"Tax far too low",
+"New company, mobile number only",
+"Regular cash deposits that fill the gap",
+"A third person answers emails",
+"The LVR is 80%",
+"He rents"
+],
+"hint": "Four are signs.",
+"why": "Each could be explained alone. Together they are serious."
+},
+{
+"id": "11-13-t7",
+"topic": "fraud",
+"q": "What do you do now?",
+"o": [
+"Stop, keep everything, report to the licensee, and do not tip him off",
+"Ask for better payslips",
+"Tell him it looks fake",
+"Submit by Friday"
+],
+"hint": "The process.",
+"why": "You do not decide if it is fraud. You report what you saw."
+},
+{
+"id": "11-13-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Stop and escalate",
+"Ready",
+"More information from the client first",
+"Approve at 80%"
+],
+"hint": "Is this a normal question?",
+"why": "With this many signs you escalate before you ask the client anything."
+}
+]
+},
+{
+"id": "11-14",
+"title": "Joan: two homes at once",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M14",
+"goal": "Bridging. Peak debt, end debt and the plan to sell.",
+"brief": [
+"Joan has found her next home. Her old one is not listed yet."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-14-w1",
+"q": "Risks and mitigants for the sale.",
+"model": "Risk: the old home is not listed, so it may sell late or for less. But similar homes sold for $820,000 to $865,000, the plan uses only $783,000, and the average time is 74 days against a 12-month limit. So there is room on price and time, if it is listed soon.",
+"checks": [
+"Names the risk",
+"Uses market evidence",
+"Compares with the plan’s figure and time"
+]
+},
+{
+"id": "11-14-w2",
+"q": "What back-up plan would you agree with Joan?",
+"model": "List within 2 weeks. If there is no offer in 10 weeks, review the price with the agent. If it is not sold by month 6, drop the price towards $783,000 or rent it out with the lender’s agreement. Each extra month adds about $7,272.",
+"checks": [
+"Dates",
+"Clear actions",
+"Shows the cost of waiting"
+]
+},
+{
+"id": "11-14-w3",
+"q": "Explain to Joan why you did not use $950,000.",
+"model": "I hope you get that price. But the bank needs a figure that is safe even if the market is slow, so it uses $783,000. Recent sales near you were $820,000 to $865,000. If you sell for more, you will simply owe less.",
+"checks": [
+"Kind",
+"Uses evidence",
+"Says what happens if it goes better"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-14-t1",
+"topic": "bridging",
+"q": "Peak debt?",
+"n": 1212000.0,
+"u": "$",
+"calc": "1212000.0",
+"hint": "Old loan + purchase + costs − cash.",
+"why": "$265,000 + $940,000 + $52,000 − $45,000 = $1,212,000."
+},
+{
+"id": "11-14-t2",
+"topic": "bridging",
+"q": "Peak LVR on both homes?",
+"n": 66.96,
+"u": "%",
+"calc": "1212000.0/(940000+870000)*100",
+"hint": "÷ $1,810,000.",
+"why": "$1,212,000 ÷ $1,810,000 = 66.96%. Under 80%."
+},
+{
+"id": "11-14-t3",
+"topic": "bridging",
+"q": "Net sale money using the lender’s careful price?",
+"n": 764000.0,
+"u": "$",
+"calc": "764000",
+"hint": "90%, minus selling costs.",
+"why": "$783,000 − $19,000 = $764,000."
+},
+{
+"id": "11-14-t4",
+"topic": "bridging",
+"q": "End debt, before interest?",
+"n": 448000.0,
+"u": "$",
+"calc": "448000",
+"hint": "Peak minus net sale money.",
+"why": "$1,212,000 − $764,000 = $448,000."
+},
+{
+"id": "11-14-t5",
+"topic": "bridging",
+"q": "Interest for one month at 7.2% on the peak debt?",
+"n": 7272.0,
+"u": "$",
+"calc": "7272",
+"hint": "× rate ÷ 12.",
+"why": "$1,212,000 × 7.2% ÷ 12 = $7,272."
+},
+{
+"id": "11-14-t6",
+"topic": "bridging",
+"q": "End debt if it takes 6 months (simple interest)?",
+"n": 491632.0,
+"u": "$",
+"calc": "491632",
+"hint": "Add 6 months.",
+"why": "$448,000 + $43,632 = $491,632."
+},
+{
+"id": "11-14-t7",
+"topic": "service",
+"q": "That end debt tests at $4,133.91. Result a month? (Use a minus sign for a shortfall)",
+"n": 1036.09,
+"u": "$",
+"calc": "1036.09",
+"hint": "Net minus living and loan.",
+"why": "$8,270 − $3,100 − $4,133.91 = $1,036.09."
+},
+{
+"id": "11-14-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Workable on careful figures: list the home now and agree a back-up plan",
+"Approve, no questions",
+"Use $950,000",
+"Decline"
+],
+"hint": "Open bridging.",
+"why": "It can pass, but the risk is time and price, so the plan matters."
+}
+]
+},
+{
+"id": "11-15",
+"title": "The Rossi family trust",
+"topic": "mock",
+"mock": 1,
+"mins": 110,
+"minutes": 65,
+"file": "M15",
+"goal": "A trust, a company and one adult daughter.",
+"brief": [
+"Draw the map first. Then decide whose income you can count."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-15-w1",
+"q": "Describe the map in words.",
+"model": "Customers pay Rossi Tiles Trust. The trust pays its costs, including $54,000 rent to Rossi Property Pty Ltd. The trust’s profit of $138,000 goes to Carlo, Lucia and Gia. Rossi Property uses the rent to pay its loan and costs. Carlo and Lucia control both and guarantee the property loan.",
+"checks": [
+"Shows money in from customers",
+"Shows the inside rent",
+"Shows who gets profit",
+"Mentions the guarantee"
+]
+},
+{
+"id": "11-15-w2",
+"q": "Write three questions for the accountant.",
+"model": "1. Who is the appointor, and can Carlo and Lucia decide the distributions each year? 2. Does Gia keep her $30,000, or is it used by the family? 3. Is the $12,000 depreciation non-cash, and is any large equipment purchase planned?",
+"checks": [
+"Control",
+"Gia’s share",
+"Depreciation"
+]
+},
+{
+"id": "11-15-w3",
+"q": "Why mention the property company’s loan to the home loan lender?",
+"model": "Because Carlo and Lucia guaranteed it. If the shop fails, the rent stops, the property company cannot pay, and they must pay from the same income that pays their home loan. Both risks come from one business, so the lender should know.",
+"checks": [
+"Mentions the guarantee",
+"Links the two risks",
+"Ends with honesty to the lender"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-15-t1",
+"topic": "structure",
+"q": "How much did Gia receive?",
+"n": 30000.0,
+"u": "$",
+"calc": "138000-62000-46000",
+"hint": "Profit minus the two.",
+"why": "$138,000 − $62,000 − $46,000 = $30,000."
+},
+{
+"id": "11-15-t2",
+"topic": "structure",
+"q": "Income of the two borrowers from the trust, before add-backs?",
+"n": 108000.0,
+"u": "$",
+"calc": "108000",
+"hint": "Add both.",
+"why": "$62,000 + $46,000 = $108,000.",
+"traps": [
+{
+"v": 138000.0,
+"m": "Gia’s share is not the borrowers’ income."
+}
+]
+},
+{
+"id": "11-15-t3",
+"topic": "structure",
+"q": "Is the $54,000 rent new income for the family?",
+"o": [
+"No, it moves from the trust to their own company",
+"Yes",
+"Half of it",
+"Only the GST"
+],
+"hint": "Who paid it?",
+"why": "It is a cost on one side and income on the other."
+},
+{
+"id": "11-15-t4",
+"topic": "structure",
+"q": "What is left in the property company after its loan and costs?",
+"n": 1300.0,
+"u": "$",
+"calc": "54000-44500-8200",
+"hint": "Take both off.",
+"why": "$54,000 − $44,500 − $8,200 = $1,300."
+},
+{
+"id": "11-15-t5",
+"topic": "lvr",
+"q": "Home loan LVR?",
+"n": 59.72,
+"u": "%",
+"calc": "430000/720000*100",
+"hint": "÷ price.",
+"why": "$430,000 ÷ $720,000 = 59.72%."
+},
+{
+"id": "11-15-t6",
+"topic": "service",
+"q": "Result a month? (Use a minus sign for a shortfall)",
+"n": -35.67,
+"u": "$",
+"calc": "-35.67",
+"hint": "Living, car, loan.",
+"why": "$7,700 − $3,500 − $620 − $3,615.67 = −$35.67."
+},
+{
+"id": "11-15-t7",
+"topic": "structure",
+"q": "What could improve the income honestly?",
+"o": [
+"The lender’s policy on depreciation and adding back Gia’s share to the controllers, with the accountant’s letter",
+"Count the rent",
+"Count sales",
+"Ask Gia to hide"
+],
+"hint": "Policy and proof.",
+"why": "Some lenders allow it when the borrowers control the trust."
+},
+{
+"id": "11-15-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"More information needed: trust deed, FY25 distributions and the lender’s view on Gia’s share",
+"Ready",
+"Decline",
+"Approve on LVR"
+],
+"hint": "What decides the income?",
+"why": "The answer depends on documents and policy you do not have yet."
+}
+]
+},
+{
+"id": "11-16",
+"title": "Tia: 5% and a gift",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M16",
+"goal": "A first home scheme, a gift and a question about living there.",
+"brief": [
+"Tia has read about the 5% Deposit Scheme and wants to use it."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-16-w1",
+"q": "Why must you not suggest that the aunt ‘just changes the wording’?",
+"model": "Because the wording tells us the truth: the money must be repaid. Changing the letter and not the facts would be misrepresentation. If the aunt truly wants to give it, she must decide that freely, understand it will not come back, and write a new letter herself.",
+"checks": [
+"Says the facts matter",
+"Names misrepresentation",
+"Gives the honest way"
+]
+},
+{
+"id": "11-16-w2",
+"q": "Explain the position to Tia kindly.",
+"model": "You have done well to save. Right now three things stand in the way: the repayment is too high for the bank’s test, your aunt’s money is a loan, and the scheme is only for people who will live in the home. A lower price could fix the first. Let’s talk about the other two and make a plan.",
+"checks": [
+"Encouraging",
+"All three issues in plain words",
+"A way forward"
+]
+},
+{
+"id": "11-16-w3",
+"q": "About how much could she borrow on this income? Show your working.",
+"model": "Money left for a loan: $6,343.33 − $2,000 − $114 = $4,229.33 a month. At about $84 for each $10,000, that supports roughly $500,000. Closing the card adds a little more. So she should look at a much lower price or save longer.",
+"checks": [
+"Money left",
+"Uses $84 per $10,000",
+"A sensible figure",
+"What it means for price"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-16-t1",
+"topic": "firsthome",
+"q": "What deposit percentage is she putting in?",
+"n": 5.0,
+"u": "%",
+"calc": "(575000-546250)/575000*100",
+"hint": "Deposit ÷ price.",
+"why": "$28,750 ÷ $575,000 = 5%."
+},
+{
+"id": "11-16-t2",
+"topic": "savings",
+"q": "How much cash does she need in total, with costs?",
+"n": 38550.0,
+"u": "$",
+"calc": "575000-546250+9800",
+"hint": "Deposit plus costs.",
+"why": "$28,750 + $9,800 = $38,550."
+},
+{
+"id": "11-16-t3",
+"topic": "savings",
+"q": "How much did she save herself by 15 December?",
+"n": 16900.0,
+"u": "$",
+"calc": "16900",
+"hint": "Balance before the transfer.",
+"why": "$14,200 + $2,700 = $16,900."
+},
+{
+"id": "11-16-t4",
+"topic": "savings",
+"q": "Is the $24,000 a gift?",
+"o": [
+"No, it must be repaid, so it is a loan",
+"Yes, it has a letter",
+"Yes, she is family",
+"Only half"
+],
+"hint": "Read the wording.",
+"why": "‘Pay me back’ makes it a debt."
+},
+{
+"id": "11-16-t5",
+"topic": "firsthome",
+"q": "What clashes with the scheme?",
+"o": [
+"She plans to rent it out at first. Buyers must live in the home",
+"Her income",
+"Her age",
+"Her job"
+],
+"hint": "Live there.",
+"why": "The scheme is for owner-occupiers."
+},
+{
+"id": "11-16-t6",
+"topic": "service",
+"q": "Result a month? (Use a minus sign for a shortfall)",
+"n": -363.84,
+"u": "$",
+"calc": "-363.84",
+"hint": "Living, card at $114, loan.",
+"why": "$6,343.33 − $2,000 − $114 − $4,593.17 = −$363.84."
+},
+{
+"id": "11-16-t7",
+"topic": "firsthome",
+"q": "What is still unchecked that could stop everything?",
+"o": [
+"The price cap for the area",
+"The paint",
+"Her aunt’s job",
+"The agent’s name"
+],
+"hint": "Official website.",
+"why": "If $575,000 is over the cap, the home does not qualify."
+},
+{
+"id": "11-16-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Does not fit as it stands: shortfall, a loan called a gift, and a plan to rent it out",
+"Ready",
+"Ready with LMI",
+"Ask the aunt to change the letter"
+],
+"hint": "Count the problems.",
+"why": "There are three, and one cannot be fixed with paper."
+}
+]
+},
+{
+"id": "11-17",
+"title": "Dr Patel: a clinic in super",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M17",
+"goal": "SMSF after the 2026 rule change.",
+"brief": [
+"The Patels ask about two properties for their super fund: a clinic and a holiday unit."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-17-w1",
+"q": "Write a reply to the Patels about both properties.",
+"model": "For the beach unit: a super fund can no longer take a new loan to buy residential property, and you could not use it yourselves. For the clinic: it may be possible, but first please see a licensed super adviser and your solicitor about the contract name and the holding trust. Once that is settled, I can help with the loan.",
+"checks": [
+"Clear on B",
+"Careful on A",
+"Refers to the right people",
+"Says what you can do"
+]
+},
+{
+"id": "11-17-w2",
+"q": "Why is the contract in Anil’s own name a serious problem?",
+"model": "Because the fund’s property must be bought through the holding trust, and the contract says Anil is the buyer. Changing it later could mean paying duty twice or breaking super rules. Only a solicitor can say if it can be fixed.",
+"checks": [
+"Who should be the buyer",
+"A possible cost",
+"Refers to a solicitor"
+]
+},
+{
+"id": "11-17-w3",
+"q": "What must you not advise on, and why?",
+"model": "I must not tell them to use their super fund, or whether this is a good investment, because that is financial advice and needs a licence I do not hold. I can explain how the lender tests the loan.",
+"checks": [
+"Names the limit",
+"Gives the reason",
+"Says what you can do"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-17-t1",
+"topic": "smsf",
+"q": "Can the fund take a new loan to buy Property B?",
+"o": [
+"No, it is residential, and new fund loans need business real property",
+"Yes",
+"Yes, if they use it only in winter",
+"Yes, at 50%"
+],
+"hint": "Since 10 August 2026.",
+"why": "It fails the new rule, and using it themselves would break super rules too."
+},
+{
+"id": "11-17-t2",
+"topic": "smsf",
+"q": "Could Property A qualify?",
+"o": [
+"Yes, a clinic used by a medical business can be business real property",
+"No",
+"Only if empty",
+"Only if it is a house"
+],
+"hint": "Used in a business.",
+"why": "It may qualify, and their lawyer should confirm."
+},
+{
+"id": "11-17-t3",
+"topic": "smsf",
+"q": "LVR on Property A?",
+"n": 65.0,
+"u": "%",
+"calc": "533000/820000*100",
+"hint": "÷ price.",
+"why": "$533,000 ÷ $820,000 = 65%."
+},
+{
+"id": "11-17-t4",
+"topic": "smsf",
+"q": "What is left in the fund after the deposit and costs?",
+"n": 59000.0,
+"u": "$",
+"calc": "59000",
+"hint": "Take off both.",
+"why": "$392,000 − $287,000 − $46,000 = $59,000."
+},
+{
+"id": "11-17-t5",
+"topic": "smsf",
+"q": "What must be left under the 10% rule?",
+"n": 82000.0,
+"u": "$",
+"calc": "820000*.1",
+"hint": "10% of the value.",
+"why": "$820,000 × 10% = $82,000. They fall short of it."
+},
+{
+"id": "11-17-t6",
+"topic": "smsf",
+"q": "Yearly money left: rent and contributions minus repayments and costs?",
+"n": 30100.0,
+"u": "$",
+"calc": "30100",
+"hint": "In minus out.",
+"why": "$57,400 + $38,000 − $53,800 − $11,500 = $30,100."
+},
+{
+"id": "11-17-t7",
+"topic": "smsf",
+"q": "What is wrong with half rent?",
+"o": [
+"The practice must pay market rent, as a stranger would",
+"Nothing",
+"It should be free",
+"It helps the LVR"
+],
+"hint": "Arm’s length.",
+"why": "Related tenants must pay normal rent on time."
+},
+{
+"id": "11-17-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Stop: the contract name, missing trust and lack of advice must go to their lawyer and adviser first",
+"Ready",
+"Approve both",
+"Approve Property A today"
+],
+"hint": "What can you not fix?",
+"why": "These are legal and super matters, beyond a credit analyst’s role."
+}
+]
+},
+{
+"id": "11-18",
+"title": "Eli and Noa: two years later",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M18",
+"goal": "Off-the-plan. The world changed before settlement.",
+"brief": [
+"Eli and Noa signed in February 2025. Settlement is in 7 weeks. The old pre-approval has expired."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-18-w1",
+"q": "List their real options.",
+"model": "1. See a solicitor about the contract, including ending or selling it on. 2. Family help, as a true gift or a guarantee with independent advice. 3. Pay out the car loan. 4. Delay or shorten the leave, only if they want to. 5. Ask the developer for more time. Each needs numbers, and some together may not be enough.",
+"checks": [
+"Legal advice first",
+"At least three options",
+"Honest that it may not be enough"
+]
+},
+{
+"id": "11-18-w2",
+"q": "What changed since 2025, and which C does each affect?",
+"model": "Value fell by $45,000 (Collateral). Noa’s pay dropped and leave is planned (Capacity). A car loan was added (Capacity). Savings no longer cover the gap (Capital). The market has many similar units (Conditions and Collateral).",
+"checks": [
+"Value",
+"Income and leave",
+"Debt",
+"Links each to a C"
+]
+},
+{
+"id": "11-18-w3",
+"q": "Tell Eli and Noa the news.",
+"model": "This is hard news, so I want to be clear. The unit is now worth less than your contract price, and your income has changed, so the loan available is smaller than you need. Please see your solicitor this week, because the contract has dates that matter. I will prepare the numbers for each option today.",
+"checks": [
+"Honest and kind",
+"Urgent step first",
+"Says what you will do"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-18-t1",
+"topic": "valuation",
+"q": "Largest total loan at 90%?",
+"n": 598500.0,
+"u": "$",
+"calc": "598500",
+"hint": "Use the valuation.",
+"why": "$665,000 × 90% = $598,500.",
+"traps": [
+{
+"v": 639000.0,
+"m": "Use the lower figure, the valuation."
+}
+]
+},
+{
+"id": "11-18-t2",
+"topic": "valuation",
+"q": "Cash needed at settlement?",
+"n": 73500.0,
+"u": "$",
+"calc": "73500",
+"hint": "Price + costs − loan − deposit paid.",
+"why": "$710,000 + $33,000 − $598,500 − $71,000 = $73,500."
+},
+{
+"id": "11-18-t3",
+"topic": "valuation",
+"q": "Gap after their savings?",
+"n": 15500.0,
+"u": "$",
+"calc": "15500",
+"hint": "Needed minus savings.",
+"why": "$73,500 − $58,000 = $15,500."
+},
+{
+"id": "11-18-t4",
+"topic": "service",
+"q": "Result a month on current pay? (Use a minus sign for a shortfall)",
+"n": 1102.49,
+"u": "$",
+"calc": "1102.49",
+"hint": "Living, car, loan.",
+"why": "$10,080 − $3,600 − $345 − $5,032.51 = $1,102.49."
+},
+{
+"id": "11-18-t5",
+"topic": "nccp",
+"q": "Result a month during Noa’s unpaid leave? (Use a minus sign for a shortfall)",
+"n": -2860.84,
+"u": "$",
+"calc": "net(94000)-3600-345-5032.51",
+"hint": "Only Eli’s net pay, $6,116.67.",
+"why": "$6,116.67 − $3,600 − $345 − $5,032.51 = −$2,860.84."
+},
+{
+"id": "11-18-t6",
+"topic": "nccp",
+"q": "What does responsible lending require here?",
+"o": [
+"Testing the leave period, because you know it is coming",
+"Ignoring it",
+"Asking her not to have leave",
+"Waiting until May"
+],
+"hint": "Foreseeable.",
+"why": "You cannot leave out a change you already know about."
+},
+{
+"id": "11-18-t7",
+"topic": "settle",
+"q": "What is most urgent?",
+"o": [
+"The clients see their solicitor now about the contract and their options",
+"New furniture",
+"A better rate",
+"A second car"
+],
+"hint": "7 weeks.",
+"why": "They may be bound to settle, so legal advice comes first."
+},
+{
+"id": "11-18-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Does not fit today: a cash gap, and a large shortfall during planned leave",
+"Ready",
+"Ready if they sell the car",
+"Approve at the old price"
+],
+"hint": "Two separate problems.",
+"why": "It passes on today’s pay, but you know the leave is coming and the cash is short."
+}
+]
+},
+{
+"id": "11-19",
+"title": "Carl and Jo: one payment instead of six",
+"topic": "mock",
+"mock": 1,
+"mins": 105,
+"minutes": 60,
+"file": "M19",
+"goal": "Debt consolidation. Does it help, or does it hide the problem?",
+"brief": [
+"Carl and Jo are tired. They want to roll every debt into the home loan."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-19-w1",
+"q": "Explain the trade-off to Carl and Jo with real numbers.",
+"model": "Today these four debts cost about $1,823 a month in the bank’s test. Rolled in, they would cost about $406.98. That feels better, but you would pay for a car and old shopping for up to 30 years, and two years ago the cards filled up again. I want this time to be different.",
+"checks": [
+"Both monthly figures",
+"The long-term cost",
+"The pattern, kindly"
+]
+},
+{
+"id": "11-19-w2",
+"q": "What help would you point them to?",
+"model": "A free financial counsellor through the National Debt Helpline can help with a budget and talk to the lenders. They can also ask their own lenders about hardship help now. That is not a failure, and it can protect the home.",
+"checks": [
+"Names free help",
+"Mentions hardship help",
+"Kind tone"
+]
+},
+{
+"id": "11-19-w3",
+"q": "Write your internal assessment in four sentences.",
+"model": "LVR would be 73.95%. Serviceability fails before (−$1,675.79) and after (−$259.77) consolidation. Cards were consolidated two years ago and are again at the limit, with 7 cash advances in 3 months. Not suitable to proceed now. Refer to free financial counselling and review in 6 months.",
+"checks": [
+"LVR",
+"Both results",
+"The pattern",
+"Decision and next step"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-19-t1",
+"topic": "refi",
+"q": "New loan if all four debts are rolled in?",
+"n": 484400.0,
+"u": "$",
+"calc": "484400",
+"hint": "Add the balances.",
+"why": "$436,000 + $48,400 = $484,400."
+},
+{
+"id": "11-19-t2",
+"topic": "refi",
+"q": "New LVR?",
+"n": 73.95,
+"u": "%",
+"calc": "484400/655000*100",
+"hint": "÷ value.",
+"why": "$484,400 ÷ $655,000 = 73.95%."
+},
+{
+"id": "11-19-t3",
+"topic": "debts",
+"q": "Monthly cost of the four debts now?",
+"n": 1823.0,
+"u": "$",
+"calc": "1823",
+"hint": "Add the last column.",
+"why": "The four add up to $1,823."
+},
+{
+"id": "11-19-t4",
+"topic": "service",
+"q": "Result today, without consolidating? (Use a minus sign for a shortfall)",
+"n": -1675.79,
+"u": "$",
+"calc": "-1675.79",
+"hint": "Living, debts, home loan.",
+"why": "$9,513.33 − $5,700 − $1,823 − $3,666.12 = −$1,675.79."
+},
+{
+"id": "11-19-t5",
+"topic": "service",
+"q": "Result after consolidating and closing the cards? (Use a minus sign for a shortfall)",
+"n": -259.77,
+"u": "$",
+"calc": "-259.77",
+"hint": "Living and the new loan.",
+"why": "$9,513.33 − $5,700 − $4,073.10 = −$259.77."
+},
+{
+"id": "11-19-t6",
+"topic": "fivecs",
+"q": "What does the history show?",
+"o": [
+"The cause has not been fixed: they did this before, and the debts came back",
+"A one-off",
+"Strong habits",
+"Nothing"
+],
+"hint": "Two years ago.",
+"why": "The same $31,000 problem has returned."
+},
+{
+"id": "11-19-t7",
+"topic": "bid",
+"q": "What would make consolidation fair to them this time?",
+"o": [
+"Closing both cards, a real budget and help with money habits",
+"A bigger loan",
+"A new card",
+"Nothing"
+],
+"hint": "Fix the cause.",
+"why": "Without that they may end up with both debts again."
+},
+{
+"id": "11-19-t8",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Does not pass yet, and the cause must be dealt with first",
+"Ready",
+"Ready if the cards stay open",
+"Approve: it is one payment"
+],
+"hint": "Two reasons.",
+"why": "The result is still short, and the pattern is a warning."
+}
+]
+},
+{
+"id": "11-20",
+"title": "The Hart file: everything at once",
+"topic": "mock",
+"mock": 1,
+"mins": 120,
+"minutes": 75,
+"file": "M20",
+"goal": "Business income, a rental, a tax debt and a hopeful broker.",
+"brief": [
+"The broker writes: ‘Good clients, strong equity, use FY25, it was their best year. Lender wants it today.’",
+"Everything you have learned is in this file."
+],
+"lesson": [],
+"glossary": [],
+"practice": [],
+"whys": [
+{
+"id": "11-20-w1",
+"q": "Test the best alternative: sell the old home. What changes?",
+"model": "Selling at $610,000 and clearing $372,000 leaves about $238,000 before costs. That could clear the $21,600 tax debt and cut the new loan. The rental loan ($3,127.98) and the plan ($900) leave the test, and so does the rent ($1,664). The result improves by about $2,363.98 a month, before the smaller new loan helps too.",
+"checks": [
+"Cash released",
+"Debts that leave",
+"Includes the lost rent",
+"Gives the improvement"
+]
+},
+{
+"id": "11-20-w2",
+"q": "Reply to the broker.",
+"model": "I cannot use FY25. Sales fell from $318,000 to $271,000, and BAS is down again. There is an ATO debt of $21,600 that was not declared, and the rent appraisal is not supported. On true figures the file is −$1,152.10 a month. Selling the old home may fix it. I will run that option today.",
+"checks": [
+"Firm no with facts",
+"Names the missing debt",
+"Gives the result",
+"Offers a way forward"
+]
+},
+{
+"id": "11-20-w3",
+"q": "Write the full risk section: three risks, each with an honest answer.",
+"model": "1. Business income is falling, and we have no evidence yet that it will recover. 2. ATO debt of $21,600 on a plan, which would be cleared from a sale. 3. Two loans on one household, which ends if the old home is sold. Without the sale I cannot mitigate risks 1 and 3, so I do not recommend submitting as it is.",
+"checks": [
+"Three risks",
+"Does not invent mitigants",
+"Clear recommendation"
+]
+},
+{
+"id": "11-20-w4",
+"q": "Explain the outcome to Sean and Molly.",
+"model": "Your equity is strong, and Molly’s job is a real plus. The hard part is carrying two loans while the business is slower. On today’s numbers it does not pass. If you sell the old home, you could clear the tax debt and borrow less, and that looks much better. Shall I show you the numbers?",
+"checks": [
+"Starts with strengths",
+"Says the result plainly",
+"Offers the better option"
+]
+}
+],
+"cheat": [],
+"links": [],
+"test": [
+{
+"id": "11-20-t1",
+"topic": "pandl",
+"q": "Sean’s adjusted income for FY26?",
+"n": 89000.0,
+"u": "$",
+"calc": "89000",
+"hint": "Add depreciation.",
+"why": "$78,000 + $11,000 = $89,000."
+},
+{
+"id": "11-20-t2",
+"topic": "pandl",
+"q": "Which year do you use?",
+"o": [
+"FY26, because income and BAS are falling",
+"FY25, as the broker says",
+"The average",
+"Neither"
+],
+"hint": "Trend.",
+"why": "Sales, profit and recent BAS are all down."
+},
+{
+"id": "11-20-t3",
+"topic": "rent",
+"q": "Yearly counted rent at 80%, using a supported $480 a week?",
+"n": 19968.0,
+"u": "$",
+"calc": "19968",
+"hint": "Test the appraisal.",
+"why": "$480 × 52 × 80% = $19,968.",
+"traps": [
+{
+"v": 25376.0,
+"m": "Nearby homes do not support $610."
+}
+]
+},
+{
+"id": "11-20-t4",
+"topic": "valuation",
+"q": "LVR on the new home?",
+"n": 73.2,
+"u": "%",
+"calc": "560000/765000*100",
+"hint": "Lower of price and valuation.",
+"why": "$560,000 ÷ $765,000 = 73.2%."
+},
+{
+"id": "11-20-t5",
+"topic": "hidden",
+"q": "What does the undeclared tax debt cost a month?",
+"n": 900.0,
+"u": "$",
+"calc": "900",
+"hint": "Payment plan.",
+"why": "The plan costs $900 a month."
+},
+{
+"id": "11-20-t6",
+"topic": "service",
+"q": "Result a month? (Use a minus sign for a shortfall)",
+"n": -1152.1,
+"u": "$",
+"calc": "-1152.1",
+"hint": "Income + rent ($1,664) − living − card − ATO − both loans.",
+"why": "$10,476.66 + $1,664 − $4,100 − $456 − $900 − $4,708.78 − $3,127.98 = −$1,152.10."
+},
+{
+"id": "11-20-t7",
+"topic": "dti",
+"q": "DTI? Use both loans, the card limit and the tax debt, over adjusted income, salary and counted rent. (2 decimals)",
+"n": 5.46,
+"u": "#",
+"calc": "(560000+372000+12000+21600)/176968",
+"hint": "Add debts, ÷ gross.",
+"why": "$965,600 ÷ $176,968 = 5.46 times."
+},
+{
+"id": "11-20-t8",
+"topic": "bid",
+"q": "The broker asks you to use FY25. What do you say?",
+"o": [
+"No, income is falling, so FY25 would mislead the lender and could hurt the clients",
+"Yes",
+"Use both",
+"Only if Sean agrees"
+],
+"hint": "Honest and firm.",
+"why": "The evidence shows a lower income now."
+},
+{
+"id": "11-20-t9",
+"topic": "fivecs",
+"q": "Pick every serious issue.",
+"a": [
+0,
+1,
+2,
+3
+],
+"o": [
+"Falling business income",
+"Undeclared ATO debt",
+"Rent appraisal not supported",
+"Large monthly shortfall",
+"Molly is a teacher",
+"They have two children"
+],
+"hint": "Four.",
+"why": "Molly’s job is the strongest part of the file."
+},
+{
+"id": "11-20-t10",
+"topic": "mock",
+"q": "Verdict?",
+"o": [
+"Does not fit. Consider selling the old home and review",
+"Ready today",
+"Ready with FY25",
+"Ready with the card closed"
+],
+"hint": "What changes the most?",
+"why": "Keeping two loans on falling income is the heart of the problem."
+}
+]
+}
+],
+"exam": {
+"id": "11-exam",
+"title": "Final assessment",
+"minutes": 90,
+"file": "MF",
+"questions": [
+{
+"id": "11-x1",
+"topic": "payg",
+"q": "Base pay $3,300 a fortnight. Yearly?",
+"n": 85800.0,
+"u": "$",
+"calc": "3300*26",
+"hint": "× 26.",
+"why": "$3,300 × 26 = $85,800."
+},
+{
+"id": "11-x2",
+"topic": "variable",
+"q": "Overtime YTD $6,300 after 14 fortnights, shaded to 80%. Yearly counted?",
+"n": 9360.0,
+"u": "$",
+"calc": "6300/14*26*.8",
+"hint": "Annualise, then shade.",
+"why": "$450 × 26 = $11,700. × 80% = $9,360."
+},
+{
+"id": "11-x3",
+"topic": "debts",
+"q": "Car loan $216 a fortnight. Monthly?",
+"n": 468.0,
+"u": "$",
+"calc": "216*26/12",
+"hint": "× 26 ÷ 12.",
+"why": "$216 × 26 ÷ 12 = $468."
+},
+{
+"id": "11-x4",
+"topic": "debts",
+"q": "Income $92,000 with HELP, 2026–27. Yearly repayment?",
+"n": 3370.8,
+"u": "$",
+"calc": "(92000-69528)*.15",
+"hint": "Threshold $69,528, then 15%.",
+"why": "$22,472 × 15% = $3,370.80."
+},
+{
+"id": "11-x5",
+"topic": "service",
+"q": "A bank’s actual rate is 6.4%. What is it tested at, with the usual buffer?",
+"o": [
+"9.4%",
+"6.4%",
+"8.4%",
+"12.4%"
+],
+"hint": "3 points.",
+"why": "6.4% + 3% = 9.4%."
+},
+{
+"id": "11-x6",
+"topic": "creditfile",
+"q": "How long does a default stay on a credit report?",
+"o": [
+"5 years",
+"2 years",
+"7 years",
+"1 year"
+],
+"hint": "Same as enquiries.",
+"why": "5 years."
+},
+{
+"id": "11-x7",
+"topic": "valuation",
+"q": "Price $640,000, valuation $620,000, costs $26,000, maximum 90%. Cash needed?",
+"n": 108000.0,
+"u": "$",
+"calc": "640000+26000-558000",
+"hint": "Loan uses the valuation.",
+"why": "$666,000 − $558,000 = $108,000."
+},
+{
+"id": "11-x8",
+"topic": "guarantee",
+"q": "Price and loan $580,000. Limited guarantee to reach 80%?",
+"n": 116000.0,
+"u": "$",
+"calc": "116000",
+"hint": "20% of the price.",
+"why": "$580,000 − $464,000 = $116,000."
+},
+{
+"id": "11-x9",
+"topic": "papers",
+"q": "Which comes before the application is sent?",
+"o": [
+"The Preliminary Assessment",
+"Settlement",
+"The offset set-up",
+"The first repayment"
+],
+"hint": "Assess first.",
+"why": "The assessment must be done before you help them apply."
+},
+{
+"id": "11-x10",
+"topic": "bid",
+"q": "Commission is higher at a lender that is worse for the client. What do you do?",
+"o": [
+"Recommend the better lender for the client",
+"Take the commission",
+"Offer both with no view",
+"Say nothing"
+],
+"hint": "Conflict priority.",
+"why": "The client’s interests come first."
+},
+{
+"id": "11-x11",
+"topic": "pandl",
+"q": "Net profit $81,000, depreciation $13,000, one-off grant $6,000. Adjusted?",
+"n": 88000.0,
+"u": "$",
+"calc": "88000",
+"hint": "Add one, remove one.",
+"why": "$81,000 + $13,000 − $6,000 = $88,000."
+},
+{
+"id": "11-x12",
+"topic": "smsf",
+"q": "In 2027 a fund wants a new loan for a rental house. Answer?",
+"o": [
+"Not allowed",
+"Allowed at 70%",
+"Allowed with LMI",
+"Allowed if new"
+],
+"hint": "Business real property.",
+"why": "New fund borrowing for real property must be for business real property."
+},
+{
+"id": "11-x13",
+"topic": "fraud",
+"q": "The payslip adds up, but the tax is half of what it should be. What do you do?",
+"o": [
+"Stop and report, without tipping off",
+"Ask for a new one",
+"Ignore it",
+"Correct it"
+],
+"hint": "The process.",
+"why": "Escalate to your licensee."
+},
+{
+"id": "11-x14",
+"topic": "variable",
+"file": 1,
+"q": "How much of Arun’s overtime counts for the year?",
+"n": 12480.0,
+"u": "$",
+"calc": "12480",
+"hint": "13 pays, then 80%.",
+"why": "$7,800 ÷ 13 × 26 × 80% = $12,480."
+},
+{
+"id": "11-x15",
+"topic": "payg",
+"file": 1,
+"q": "Total counted household income?",
+"n": 160480.0,
+"u": "$",
+"calc": "108480+52000",
+"hint": "Base, shaded overtime and Kate.",
+"why": "$96,000 + $12,480 + $52,000 = $160,480."
+},
+{
+"id": "11-x16",
+"topic": "lvr",
+"file": 1,
+"q": "Base loan?",
+"n": 574500.0,
+"u": "$",
+"calc": "574500",
+"hint": "Costs first.",
+"why": "$665,000 − $90,500 = $574,500."
+},
+{
+"id": "11-x17",
+"topic": "lmi",
+"file": 1,
+"q": "Total LVR with LMI, on the value the lender uses?",
+"n": 90.2,
+"u": "%",
+"calc": "586300/650000*100",
+"hint": "Use the valuation.",
+"why": "$586,300 ÷ $650,000 = 90.2%. Under 95%."
+},
+{
+"id": "11-x18",
+"topic": "living",
+"file": 1,
+"q": "Living expenses a month with childcare?",
+"n": 4990.0,
+"u": "$",
+"calc": "4990",
+"hint": "Weekly × 52 ÷ 12.",
+"why": "$3,950 + $1,040 = $4,990.",
+"traps": [
+{
+"v": 4910.0,
+"m": "Four weeks a month misses four weeks a year."
+}
+]
+},
+{
+"id": "11-x19",
+"topic": "hidden",
+"file": 1,
+"q": "Which debts were not declared?",
+"a": [
+0,
+1
+],
+"o": [
+"Northlight Finance",
+"Kate’s Mastercard",
+"The Visa",
+"Rent"
+],
+"hint": "Form against credit report.",
+"why": "Both are on the credit report and not on the form."
+},
+{
+"id": "11-x20",
+"topic": "service",
+"file": 1,
+"q": "Result a month with every debt included? (Use a minus sign for a shortfall)",
+"n": -214.73,
+"u": "$",
+"calc": "-214.73",
+"hint": "Living, cards at $570, Northlight monthly, tested loan.",
+"why": "$10,673.87 − $4,990 − $570 − $398.67 − $4,929.93 = −$214.73."
+},
+{
+"id": "11-x21",
+"topic": "fix",
+"file": 1,
+"q": "Result if the Mastercard is closed and Northlight is paid out? (Use a minus sign for a shortfall)",
+"n": 525.94,
+"u": "$",
+"calc": "-214.73+342+398.67",
+"hint": "Add back $342 and the loan repayment.",
+"why": "−$214.73 + $342 + $398.67 = $525.94."
+},
+{
+"id": "11-x22",
+"topic": "fivecs",
+"file": 1,
+"q": "Which mitigant fits Kate’s probation?",
+"o": [
+"7 years in the same field, shown in her letter",
+"The house has ratings of 2",
+"Arun works nights",
+"They have a child"
+],
+"hint": "Same risk.",
+"why": "Experience answers a job risk."
+},
+{
+"id": "11-x23",
+"topic": "deal",
+"file": 1,
+"q": "Which structure suits their goals?",
+"o": [
+"Mostly fixed for a few years, with a variable part and offset for the $10,000",
+"All variable",
+"Interest only",
+"5-year fixed, no offset"
+],
+"hint": "Two goals.",
+"why": "It gives certain repayments and keeps their savings useful."
+},
+{
+"id": "11-x24",
+"topic": "mock",
+"file": 1,
+"q": "What is your verdict today?",
+"o": [
+"Not ready: explain the undeclared debts, then plan the cash for the fixes",
+"Ready",
+"Approve with the cards open",
+"Lower the childcare figure"
+],
+"hint": "What do the fixes cost?",
+"why": "The fixes make it pass, but paying out $8,300 and keeping $10,000 both need cash that is already in the deposit. The structure has to be worked again."
+}
+]
+},
+"files": {
+"M1": {
+"title": "Mock 1: Hannah Price",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Hannah Price, 31, single",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Price",
+"$520,000"
+],
+[
+"Savings",
+"$85,000, saved over 3 years"
+],
+[
+"Costs",
+"$20,500"
+],
+[
+"Goal",
+"A home to keep for 10 years, and freedom to pay extra"
+],
+[
+"Debts",
+"Credit card, limit $6,000"
+]
+]
+},
+{
+"name": "Income",
+"head": "Payslip and letter",
+"meta": [
+"Permanent, 5 years, hospital pharmacist"
+],
+"rows": [
+[
+"Gross salary",
+"$98,000"
+],
+[
+"Net a month (checked)",
+"$6,343.33"
+],
+[
+"YTD",
+"Matches the salary"
+]
+]
+},
+{
+"name": "Statements",
+"head": "Statement findings",
+"meta": [
+"October to December 2026"
+],
+"rows": [
+[
+"Living expenses, higher figure",
+"$2,150 a month"
+],
+[
+"Savings",
+"$1,900 a month in, nothing out"
+],
+[
+"Card",
+"Limit $6,000, paid in full"
+],
+[
+"Conduct",
+"No red flags"
+]
+]
+},
+{
+"name": "Property and loan",
+"head": "Valuation and lender figures",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"Valuation",
+"$520,000, 2-bedroom house, regional city, ratings 2"
+],
+[
+"LMI premium",
+"$8,900"
+],
+[
+"Total loan with LMI, tested at 9.5%",
+"$3,904.93 a month"
+],
+[
+"Credit report",
+"Clean, 1 enquiry"
+]
+]
+}
+]
+},
+"M2": {
+"title": "Mock 2: Ruby and Jack Lowry",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Ruby (36) and Jack Lowry (38), two children",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Price",
+"$690,000"
+],
+[
+"Savings",
+"$122,000"
+],
+[
+"Costs",
+"$29,000"
+],
+[
+"Declared debts",
+"Visa $9,000 limit, car loan $298 a fortnight"
+]
+]
+},
+{
+"name": "Income",
+"head": "Income summary (checked)",
+"meta": [
+"Both permanent, over 3 years"
+],
+"rows": [
+[
+"Ruby",
+"Gross $92,000, net $6,003.33 a month"
+],
+[
+"Jack",
+"Gross $74,000, net $4,983.33 a month"
+]
+]
+},
+{
+"name": "Credit reports",
+"head": "Credit report summary",
+"meta": [
+"January 2027"
+],
+"rows": [
+[
+"Visa",
+"Limit $9,000, up to date"
+],
+[
+"Store card (Jack)",
+"Limit $6,000, balance $0"
+],
+[
+"Mastercard (Ruby)",
+"Limit $8,000, balance $0"
+],
+[
+"Car loan",
+"Balance $18,600, up to date"
+],
+[
+"Defaults",
+"None"
+]
+]
+},
+{
+"name": "Costs and loan",
+"head": "Checked figures",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"Living expenses, higher figure",
+"$4,550 a month"
+],
+[
+"Valuation",
+"$690,000, 4-bedroom house, outer metro, ratings 2 to 3"
+],
+[
+"LMI premium",
+"$13,300"
+],
+[
+"Total loan tested at 9.5%",
+"$5,131.73 a month"
+]
+]
+}
+]
+},
+"M3": {
+"title": "Mock 3: Peter Nolan",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Peter Nolan, 47, single, one child",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Home value (his estimate)",
+"$760,000"
+],
+[
+"Current loan",
+"$502,000, variable, no break costs"
+],
+[
+"Cash out wanted",
+"$60,000, ‘kitchen and bathroom’"
+],
+[
+"Plans",
+"Stay until his child finishes school in 9 years"
+]
+]
+},
+{
+"name": "Income and costs",
+"head": "Checked figures",
+"meta": [
+"Permanent, 11 years, civil engineer"
+],
+"rows": [
+[
+"Gross",
+"$128,000, net $8,043.33 a month"
+],
+[
+"Living expenses, higher figure",
+"$2,950 a month"
+],
+[
+"Card",
+"Limit $5,000"
+],
+[
+"Child support received",
+"None declared"
+]
+]
+},
+{
+"name": "Loan statement",
+"head": "Current lender (fictional)",
+"meta": [
+"July to December 2026"
+],
+"rows": [
+[
+"Repayments",
+"6 of 6 on time"
+],
+[
+"Saving at the new rate on the current balance",
+"$185 a month"
+],
+[
+"Costs to switch",
+"$1,480"
+]
+]
+},
+{
+"name": "Property and quotes",
+"head": "Valuation and quotes",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"Valuation",
+"$710,000, ratings 2 to 3"
+],
+[
+"Builder’s quote",
+"$41,500, licensed, dated 9 December 2026"
+],
+[
+"Second quote",
+"None"
+],
+[
+"New loan with cash out tested at 9.5%",
+"$4,725.60 a month"
+]
+]
+}
+]
+},
+"M4": {
+"title": "Mock 4: Amara Obi",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Amara Obi, 29, single",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Price",
+"$620,000"
+],
+[
+"Loan wanted",
+"$620,000"
+],
+[
+"Costs",
+"$14,000, first home duty saving applied"
+],
+[
+"Savings",
+"$21,000"
+],
+[
+"Guarantors",
+"Her parents, Chidi (67) and Grace (64)"
+]
+]
+},
+{
+"name": "Income and costs",
+"head": "Checked figures",
+"meta": [
+"Permanent, 3 years, software tester"
+],
+"rows": [
+[
+"Gross",
+"$112,000, net $7,136.67 a month"
+],
+[
+"Living expenses, higher figure",
+"$2,300 a month"
+],
+[
+"Debts",
+"None"
+],
+[
+"Loan tested at 9.5%",
+"$5,213.30 a month"
+]
+]
+},
+{
+"name": "Guarantors",
+"head": "Guarantor details",
+"meta": [
+"January 2027"
+],
+"rows": [
+[
+"Home value",
+"$840,000"
+],
+[
+"Owing on it",
+"$455,000"
+],
+[
+"Income",
+"Chidi retired, Grace works 2 days a week"
+],
+[
+"Legal advice",
+"‘Amara will come with us to the lawyer and explain it.’"
+]
+]
+},
+{
+"name": "Property",
+"head": "Valuation",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"Valuation",
+"$620,000, townhouse, ratings 2"
+],
+[
+"Strata",
+"$640 a quarter, no levies"
+]
+]
+}
+]
+},
+"M5": {
+"title": "Mock 5: Lina Santos",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Lina Santos, 28, single",
+"Lender: to be chosen"
+],
+"rows": [
+[
+"Price",
+"$455,000"
+],
+[
+"Savings",
+"$77,000"
+],
+[
+"Costs",
+"$15,500"
+],
+[
+"Credit card",
+"Limit $3,000"
+]
+]
+},
+{
+"name": "Employment",
+"head": "Letter and payslip",
+"meta": [
+"Coastal Health (fictional), week 26 of FY 2026–27"
+],
+"rows": [
+[
+"Basis",
+"Casual registered nurse since 4 May 2026"
+],
+[
+"YTD ordinary pay",
+"$41,600 after 26 weeks"
+],
+[
+"YTD overtime",
+"$5,460 after 26 weeks"
+],
+[
+"Latest week",
+"$2,140"
+],
+[
+"Work before",
+"Nurse at another hospital, 2022 to April 2026"
+]
+]
+},
+{
+"name": "Costs",
+"head": "Checked figures",
+"meta": [
+"From statements"
+],
+"rows": [
+[
+"Living expenses, higher figure",
+"$1,950 a month"
+],
+[
+"Strata fees",
+"$285 a quarter"
+]
+]
+},
+{
+"name": "Property and loan",
+"head": "Valuation and lender figures",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"Valuation",
+"$455,000, ratings 2 to 3"
+],
+[
+"Size",
+"45 m² inside, 8 m² balcony"
+],
+[
+"LMI",
+"Not costed yet"
+],
+[
+"Base loan tested at 9.5%",
+"$3,308.76 a month"
+]
+]
+}
+]
+},
+"M6": {
+"title": "Mock 6: Jas Gill",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Jas Gill, 40, single, one child",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Price",
+"$610,000"
+],
+[
+"Loan",
+"$470,000"
+],
+[
+"Work",
+"Sole trader plumber, ABN since 2019"
+],
+[
+"Debts",
+"Van loan $520 a month, card limit $4,000"
+]
+]
+},
+{
+"name": "Tax returns",
+"head": "Business results",
+"meta": [
+"Years ended 30 June, NOAs match"
+],
+"table": {
+"cols": [
+"Line",
+"FY 2024–25",
+"FY 2025–26"
+],
+"rows": [
+[
+"Net profit",
+"71,000",
+"86,000"
+],
+[
+"Depreciation",
+"11,000",
+"9,000"
+],
+[
+"Van loan interest",
+"0",
+"3,000"
+],
+[
+"Insurance payout (in profit)",
+"0",
+"8,000"
+]
+]
+}
+},
+{
+"name": "Recent trading",
+"head": "BAS and ATO",
+"meta": [
+"To 31 December 2026"
+],
+"rows": [
+[
+"G1, last two quarters",
+"$132,000 including GST"
+],
+[
+"Same quarters last year",
+"$121,000 including GST"
+],
+[
+"ATO",
+"No debt"
+]
+]
+},
+{
+"name": "Costs and property",
+"head": "Checked figures",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"Living expenses, higher figure",
+"$2,700 a month"
+],
+[
+"Net income on $86,000",
+"$5,663.33 a month"
+],
+[
+"Valuation",
+"$610,000, standard house, ratings 2"
+],
+[
+"Loan tested at 9.5%",
+"$3,952.01 a month"
+]
+]
+}
+]
+},
+"M7": {
+"title": "Mock 7: Dana Whitlock",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Dana Whitlock, 42, one child",
+"Lender: Saltbush Specialist"
+],
+"rows": [
+[
+"Price",
+"$540,000"
+],
+[
+"Loan",
+"$421,200"
+],
+[
+"Work",
+"Permanent, 6 years, operations manager, $118,000"
+],
+[
+"Debts",
+"Card, limit $2,000"
+]
+]
+},
+{
+"name": "Credit report",
+"head": "Credit report summary",
+"meta": [
+"8 January 2027"
+],
+"rows": [
+[
+"Default 1",
+"$1,900, phone company, May 2024, paid November 2025"
+],
+[
+"Default 2",
+"$740, gas, July 2024, paid November 2025"
+],
+[
+"Repayment history",
+"Last 14 months all 0"
+],
+[
+"Enquiries",
+"2 in the last year"
+]
+]
+},
+{
+"name": "Explanation",
+"head": "Client letter and proof",
+"meta": [
+"10 January 2027"
+],
+"rows": [
+[
+"Cause",
+"Separation, February 2024. Joint bills left unpaid"
+],
+[
+"Proof",
+"Separation agreement, November 2025"
+],
+[
+"Now",
+"Own home budget, all bills on direct debit"
+]
+]
+},
+{
+"name": "Costs and loan",
+"head": "Checked figures",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"Net income",
+"$7,476.67 a month"
+],
+[
+"Living expenses, higher figure",
+"$2,450 a month"
+],
+[
+"Valuation",
+"$540,000, ratings 2"
+],
+[
+"Saltbush",
+"Rate 8.1%, buffer 2%, risk fee 1%, paid defaults to 80%"
+],
+[
+"Loan tested at 10.1%",
+"$3,727.49 a month"
+]
+]
+}
+]
+},
+"M8": {
+"title": "Mock 8: Ben and Mia Costa",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Ben (34) and Mia Costa (33), one child",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Land",
+"$310,000"
+],
+[
+"Building contract",
+"$402,000, fixed price, signed"
+],
+[
+"Own money",
+"$150,000 after all costs"
+],
+[
+"Rent now",
+"$2,250 a month, until they move in"
+],
+[
+"Debts",
+"Card, limit $4,000"
+]
+]
+},
+{
+"name": "Building documents",
+"head": "Document list",
+"meta": [
+"Received January 2027"
+],
+"rows": [
+[
+"Plans and specifications",
+"Yes"
+],
+[
+"Council approval",
+"Yes"
+],
+[
+"Builder’s licence",
+"Yes, current"
+],
+[
+"Builder’s home building insurance",
+"Not provided yet"
+],
+[
+"Variation quote",
+"$19,800, upgraded kitchen, not in the contract"
+]
+]
+},
+{
+"name": "Income and costs",
+"head": "Checked figures",
+"meta": [
+"Both permanent"
+],
+"rows": [
+[
+"Gross",
+"Ben $105,000, Mia $84,000"
+],
+[
+"Net together",
+"$12,290 a month"
+],
+[
+"Living expenses, higher figure",
+"$3,900 a month"
+],
+[
+"Savings left after own money goes in",
+"$12,500"
+]
+]
+},
+{
+"name": "Valuation and loan",
+"head": "As if complete",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"Value as if complete",
+"$698,000"
+],
+[
+"Rate",
+"6.6%"
+],
+[
+"Full loan tested at 9.6%",
+"$4,766.66 a month"
+]
+]
+}
+]
+},
+"M9": {
+"title": "Mock 9: Leah Brandt",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Leah Brandt, 33, single",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Price",
+"$585,000"
+],
+[
+"Savings",
+"$112,000"
+],
+[
+"Costs",
+"$24,000"
+],
+[
+"Debts",
+"Card, limit $5,000. ‘Nothing else’"
+],
+[
+"Work",
+"Permanent, 4 years, $108,000"
+]
+]
+},
+{
+"name": "Everyday account",
+"head": "Example Bank (fictional): everyday",
+"meta": [
+"Leah Brandt",
+"December 2026"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"01 Dec",
+"Opening balance",
+"",
+"",
+"2,210.35"
+],
+[
+"03 Dec",
+"SALARY ORCHID MEDIA",
+"",
+"3,190.15",
+"5,400.50"
+],
+[
+"04 Dec",
+"RENT",
+"1,100.00",
+"",
+"4,300.50"
+],
+[
+"07 Dec",
+"RIVERTON FIN",
+"168.00",
+"",
+"4,132.50"
+],
+[
+"08 Dec",
+"GYM",
+"38.00",
+"",
+"4,094.50"
+],
+[
+"11 Dec",
+"GROCER",
+"154.20",
+"",
+"3,940.30"
+],
+[
+"12 Dec",
+"TAX OFFICE PLAN",
+"240.00",
+"",
+"3,700.30"
+],
+[
+"17 Dec",
+"SALARY ORCHID MEDIA",
+"",
+"3,190.15",
+"6,890.45"
+],
+[
+"18 Dec",
+"RENT",
+"1,100.00",
+"",
+"5,790.45"
+],
+[
+"19 Dec",
+"TO SAVINGS",
+"1,500.00",
+"",
+"4,290.45"
+],
+[
+"21 Dec",
+"RIVERTON FIN",
+"168.00",
+"",
+"4,122.45"
+],
+[
+"31 Dec",
+"SALARY ORCHID MEDIA",
+"",
+"3,190.15",
+"7,312.60"
+]
+]
+}
+},
+{
+"name": "Credit report",
+"head": "Credit report summary",
+"meta": [
+"7 January 2027"
+],
+"rows": [
+[
+"Card",
+"Limit $5,000, up to date"
+],
+[
+"Personal loan",
+"Riverton Finance, opened September 2026, $14,000"
+],
+[
+"Enquiries",
+"Riverton, September 2026"
+]
+]
+},
+{
+"name": "Costs and loan",
+"head": "Checked figures",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"Net income",
+"$6,910 a month"
+],
+[
+"Living expenses, higher figure",
+"$2,500 a month"
+],
+[
+"Valuation",
+"$585,000, ratings 2"
+],
+[
+"Base loan tested at 9.5%",
+"$4,179.05 a month"
+]
+]
+}
+]
+},
+"M10": {
+"title": "Mock 10: Mei Lin",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Mei Lin, 39, single",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Price",
+"$780,000"
+],
+[
+"Loan",
+"$600,000"
+],
+[
+"Income stated",
+"$155,000"
+],
+[
+"Debts",
+"Card, limit $8,000"
+]
+]
+},
+{
+"name": "Company results",
+"head": "Lin Studio Pty Ltd (fictional)",
+"meta": [
+"Years ended 30 June, Mei owns 100%"
+],
+"table": {
+"cols": [
+"Line",
+"FY 2024–25",
+"FY 2025–26"
+],
+"rows": [
+[
+"Wage paid to Mei",
+"76,000",
+"80,000"
+],
+[
+"Net profit after her wage",
+"31,000",
+"46,000"
+],
+[
+"Depreciation",
+"7,000",
+"9,000"
+],
+[
+"Dividend paid from profit",
+"10,000",
+"20,000"
+]
+]
+}
+},
+{
+"name": "Company health",
+"head": "Summary at 31 December 2026",
+"meta": [
+"Accountant’s letter attached"
+],
+"rows": [
+[
+"Cash at bank",
+"$71,000"
+],
+[
+"ATO",
+"Up to date"
+],
+[
+"Equipment finance",
+"None"
+],
+[
+"Accountant",
+"Profit can be paid out without harming the company"
+]
+]
+},
+{
+"name": "Costs and property",
+"head": "Checked figures",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"Net income on $124,500",
+"$7,845 a month"
+],
+[
+"Living expenses, higher figure",
+"$2,850 a month"
+],
+[
+"Valuation",
+"$780,000, ratings 2"
+],
+[
+"Loan tested at 9.5%",
+"$5,045.13 a month"
+]
+]
+}
+]
+},
+"M11": {
+"title": "Mock 11: Sami Aziz",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Sami Aziz, 37, two children",
+"Lender: Saltbush Specialist"
+],
+"rows": [
+[
+"Price",
+"$600,000"
+],
+[
+"Loan",
+"$468,000"
+],
+[
+"Work",
+"Owns a mobile phone repair shop, ABN and GST 3 years"
+],
+[
+"Declared income",
+"$165,000 a year"
+],
+[
+"Tax returns",
+"FY25 and FY26 not lodged"
+]
+]
+},
+{
+"name": "BAS",
+"head": "BAS summary",
+"meta": [
+"Four quarters to 31 December 2026"
+],
+"table": {
+"cols": [
+"Quarter",
+"G1 including GST"
+],
+"rows": [
+[
+"Jan to Mar 2026",
+"68,200"
+],
+[
+"Apr to Jun 2026",
+"74,800"
+],
+[
+"Jul to Sep 2026",
+"63,800"
+],
+[
+"Oct to Dec 2026",
+"80,300"
+]
+]
+}
+},
+{
+"name": "Shop costs",
+"head": "From business bank statements",
+"meta": [
+"Calendar year 2026"
+],
+"rows": [
+[
+"Parts and stock",
+"$88,000 without GST"
+],
+[
+"Shop rent",
+"$39,000 without GST"
+],
+[
+"One staff member",
+"$46,000"
+],
+[
+"Other costs",
+"$14,000 without GST"
+]
+]
+},
+{
+"name": "Loan",
+"head": "Saltbush figures",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"Valuation",
+"$600,000, ratings 2"
+],
+[
+"Rate",
+"8.0%, buffer 2%"
+],
+[
+"Loan tested at 10%",
+"$4,107.03 a month"
+]
+]
+}
+]
+},
+"M12": {
+"title": "Mock 12: Owen Hale",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Owen Hale, 44, single",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Salary",
+"$115,000, permanent, 9 years"
+],
+[
+"Credit card",
+"Limit $10,000"
+],
+[
+"Purchase",
+"Established unit, $560,000, contract signed 15 January 2027"
+],
+[
+"New loan",
+"$448,000, no LMI"
+],
+[
+"Deposit",
+"Equity release, already in place on House 1"
+]
+]
+},
+{
+"name": "Property schedule",
+"head": "Existing properties",
+"meta": [
+"January 2027"
+],
+"table": {
+"cols": [
+"Property",
+"Value",
+"Loan",
+"Rent a week",
+"Loan type"
+],
+"rows": [
+[
+"House 1, regional city",
+"640,000",
+"472,000",
+"590",
+"Interest only"
+],
+[
+"Unit 2, inner city",
+"520,000",
+"416,000",
+"540",
+"Interest only"
+],
+[
+"New unit, inner city",
+"560,000",
+"448,000",
+"560",
+"Proposed"
+]
+]
+}
+},
+{
+"name": "Lender figures",
+"head": "Training figures",
+"meta": [
+"All loans tested as P&I at 9.5%"
+],
+"rows": [
+[
+"Net salary",
+"$7,306.67 a month"
+],
+[
+"Living expenses, higher figure",
+"$2,900 a month"
+],
+[
+"Existing loans tested",
+"$7,466.79 a month in total"
+],
+[
+"New loan tested",
+"$3,767.03 a month"
+]
+]
+},
+{
+"name": "Notes",
+"head": "File note",
+"meta": [
+"Call with Owen, 18 January 2027"
+],
+"rows": [
+[
+"Said",
+"‘The tax refund from negative gearing will cover any gap for ever.’"
+],
+[
+"Said",
+"‘Unit 2 had a $9,000 special levy last year. Another is likely.’"
+]
+]
+}
+]
+},
+"M13": {
+"title": "Mock 13: Nathan Cole",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Nathan Cole, 30, single",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Price",
+"$530,000"
+],
+[
+"Loan",
+"$424,000"
+],
+[
+"Work",
+"Site supervisor, permanent, $104,000"
+],
+[
+"Savings",
+"$131,000"
+],
+[
+"Debts",
+"None"
+]
+]
+},
+{
+"name": "Payslip",
+"head": "Kestrel Build Group Pty Ltd (fictional)",
+"meta": [
+"Pay date 8 January 2027, fortnightly, 14th pay"
+],
+"table": {
+"cols": [
+"Item",
+"This pay",
+"Year to date"
+],
+"rows": [
+[
+"Base salary",
+"4,000.00",
+"56,000.00"
+],
+[
+"Tax withheld",
+"−612.00",
+"−8,568.00"
+],
+[
+"Net pay",
+"3,388.00",
+"47,432.00"
+]
+]
+}
+},
+{
+"name": "Everyday account",
+"head": "Example Bank (fictional): everyday",
+"meta": [
+"Nathan Cole",
+"December 2026 to January 2027"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"10 Dec",
+"Opening balance",
+"",
+"",
+"890.40"
+],
+[
+"11 Dec",
+"KESTREL PAY",
+"",
+"2,288.00",
+"3,178.40"
+],
+[
+"14 Dec",
+"RENT",
+"780.00",
+"",
+"2,398.40"
+],
+[
+"24 Dec",
+"CASH DEPOSIT",
+"",
+"1,100.00",
+"3,498.40"
+],
+[
+"25 Dec",
+"KESTREL PAY",
+"",
+"2,288.00",
+"5,786.40"
+],
+[
+"28 Dec",
+"RENT",
+"780.00",
+"",
+"5,006.40"
+],
+[
+"08 Jan",
+"KESTREL PAY",
+"",
+"2,288.00",
+"7,294.40"
+],
+[
+"09 Jan",
+"CASH DEPOSIT",
+"",
+"1,100.00",
+"8,394.40"
+]
+]
+}
+},
+{
+"name": "Other checks",
+"head": "File notes",
+"meta": [
+"January 2027"
+],
+"rows": [
+[
+"Employment letter",
+"Mobile number only, no website found"
+],
+[
+"ABN search",
+"Kestrel Build Group registered 4 months ago"
+],
+[
+"Letter says",
+"Nathan employed ‘since March 2023’"
+],
+[
+"Savings",
+"$84,000 arrived on 2 December from ‘D MARSH’"
+],
+[
+"Loan tested at 9.5%",
+"$3,565.22 a month"
+]
+]
+}
+]
+},
+"M14": {
+"title": "Mock 14: Joan Ellery",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Joan Ellery, 52, single",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"New home",
+"$940,000"
+],
+[
+"Costs",
+"$52,000"
+],
+[
+"Cash",
+"$45,000"
+],
+[
+"Old home",
+"Valued $870,000, owing $265,000"
+],
+[
+"Sale status",
+"Not listed. ‘My friend got $950,000’"
+]
+]
+},
+{
+"name": "Income and costs",
+"head": "Checked figures",
+"meta": [
+"Permanent, 14 years"
+],
+"rows": [
+[
+"Gross",
+"$132,000, net $8,270 a month"
+],
+[
+"Living expenses, higher figure",
+"$3,100 a month"
+],
+[
+"Debts",
+"None apart from the home loan"
+]
+]
+},
+{
+"name": "Market",
+"head": "Agent’s note",
+"meta": [
+"January 2027"
+],
+"rows": [
+[
+"Similar homes",
+"Sold for $820,000 to $865,000"
+],
+[
+"Average time to sell",
+"74 days"
+],
+[
+"Selling costs",
+"$19,000"
+]
+]
+},
+{
+"name": "Lender figures",
+"head": "Kurrajong bridging",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"Sale price counted",
+"90% of the valuation"
+],
+[
+"Peak LVR limit",
+"80% of both homes"
+],
+[
+"Bridging rate",
+"7.2%, interest added to the loan"
+],
+[
+"Longest time",
+"12 months"
+]
+]
+}
+]
+},
+"M15": {
+"title": "Mock 15: Carlo and Lucia Rossi",
+"docs": [
+{
+"name": "Structure",
+"head": "Group summary (fictional)",
+"meta": [
+"Two entities"
+],
+"rows": [
+[
+"Rossi Tiles Trust",
+"Runs the tile shop. Trustee: Rossi Tiles Pty Ltd"
+],
+[
+"Rossi Property Pty Ltd",
+"Owns the shop building. Owned by Carlo and Lucia"
+],
+[
+"Borrowers",
+"Carlo (54) and Lucia (51)"
+],
+[
+"Trading since",
+"2009"
+]
+]
+},
+{
+"name": "Trust results",
+"head": "Rossi Tiles Trust",
+"meta": [
+"Year ended 30 June 2026"
+],
+"rows": [
+[
+"Net profit",
+"$138,000 (FY25: $131,000)"
+],
+[
+"Depreciation",
+"$12,000"
+],
+[
+"Rent paid to Rossi Property",
+"$54,000"
+],
+[
+"Carlo received",
+"$62,000"
+],
+[
+"Lucia received",
+"$46,000"
+],
+[
+"Gia (daughter, 24) received",
+"$30,000"
+]
+]
+},
+{
+"name": "Property company",
+"head": "Rossi Property Pty Ltd",
+"meta": [
+"Year ended 30 June 2026"
+],
+"rows": [
+[
+"Rent received",
+"$54,000, all from the trust"
+],
+[
+"Loan repayments",
+"$44,500 a year"
+],
+[
+"Other costs",
+"$8,200"
+],
+[
+"Guarantee",
+"Carlo and Lucia both signed"
+]
+]
+},
+{
+"name": "Home loan",
+"head": "Checked figures",
+"meta": [
+"Kurrajong Bank, training figures"
+],
+"rows": [
+[
+"Price",
+"$720,000"
+],
+[
+"Loan",
+"$430,000"
+],
+[
+"Net income on the two distributions",
+"$7,700 a month"
+],
+[
+"Living expenses, higher figure",
+"$3,500 a month"
+],
+[
+"Car loan",
+"$620 a month"
+],
+[
+"Loan tested at 9.5%",
+"$3,615.67 a month"
+]
+]
+}
+]
+},
+"M16": {
+"title": "Mock 16: Tia Morgan",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Tia Morgan, 27, single",
+"Lender: Kurrajong Bank (training: takes part in the scheme)"
+],
+"rows": [
+[
+"Price",
+"$575,000"
+],
+[
+"Loan",
+"$546,250"
+],
+[
+"Costs",
+"$9,800, duty saving applied"
+],
+[
+"Citizen",
+"Yes. Owned property before = No"
+],
+[
+"Income",
+"$98,000, permanent, 2 years"
+]
+]
+},
+{
+"name": "Savings",
+"head": "Example Bank (fictional): savings",
+"meta": [
+"Tia Morgan",
+"October 2026 to January 2027"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"01 Oct",
+"Opening balance",
+"",
+"",
+"14,200.00"
+],
+[
+"15 Oct",
+"FROM EVERYDAY",
+"",
+"900.00",
+"15,100.00"
+],
+[
+"16 Nov",
+"FROM EVERYDAY",
+"",
+"900.00",
+"16,000.00"
+],
+[
+"15 Dec",
+"FROM EVERYDAY",
+"",
+"900.00",
+"16,900.00"
+],
+[
+"04 Jan",
+"TRANSFER R MORGAN",
+"",
+"24,000.00",
+"40,900.00"
+]
+]
+}
+},
+{
+"name": "Gift letter",
+"head": "Letter",
+"meta": [
+"3 January 2027"
+],
+"rows": [
+[
+"From",
+"Rosa Morgan, aunt"
+],
+[
+"Amount",
+"$24,000"
+],
+[
+"Wording",
+"‘Tia can pay me back when she sells the house.’"
+]
+]
+},
+{
+"name": "Notes and figures",
+"head": "File notes",
+"meta": [
+"January 2027"
+],
+"rows": [
+[
+"Tia said",
+"‘I will rent it out the first year and stay with my aunt.’"
+],
+[
+"Price cap for the area",
+"Not checked yet"
+],
+[
+"Living expenses, higher figure",
+"$2,000 a month"
+],
+[
+"Card",
+"Limit $3,000"
+],
+[
+"Loan tested at 9.5%",
+"$4,593.17 a month"
+]
+]
+}
+]
+},
+"M17": {
+"title": "Mock 17: Patel Super Fund",
+"docs": [
+{
+"name": "Enquiry",
+"head": "Enquiry summary",
+"meta": [
+"Dr Anil and Nisha Patel",
+"Self-managed super fund, January 2027"
+],
+"rows": [
+[
+"Property A",
+"Medical clinic, $820,000, to be rented to Anil’s practice"
+],
+[
+"Property B",
+"Beach unit, $540,000, holiday letting, ‘and we can use it in winter’"
+],
+[
+"Plan",
+"One loan for each"
+]
+]
+},
+{
+"name": "Fund position",
+"head": "Fund summary",
+"meta": [
+"31 December 2026"
+],
+"rows": [
+[
+"Cash and shares",
+"$392,000"
+],
+[
+"Contributions",
+"$38,000 a year"
+],
+[
+"Fund running costs",
+"$11,500 a year"
+],
+[
+"Trustee",
+"Patel Super Pty Ltd"
+],
+[
+"Holding trust",
+"Not set up yet"
+]
+]
+},
+{
+"name": "Property A figures",
+"head": "Lender figures",
+"meta": [
+"Training lender for SMSF business property"
+],
+"rows": [
+[
+"Loan offered",
+"$533,000"
+],
+[
+"Costs",
+"$46,000"
+],
+[
+"Market rent (valuer)",
+"$57,400 a year"
+],
+[
+"Loan repayments, tested",
+"$53,800 a year"
+],
+[
+"Minimum left in the fund after settlement",
+"10% of the property value"
+]
+]
+},
+{
+"name": "Notes",
+"head": "File note",
+"meta": [
+"20 January 2027"
+],
+"rows": [
+[
+"Anil said",
+"‘The practice can pay half rent until we are busy.’"
+],
+[
+"Anil said",
+"‘I signed the clinic contract in my own name to lock it in.’"
+],
+[
+"Adviser",
+"None appointed"
+]
+]
+}
+]
+},
+"M18": {
+"title": "Mock 18: Eli and Noa Katz",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Eli (35) and Noa Katz (34), baby due in May 2027",
+"Lender: Harbourline Mutual, up to 90% including LMI"
+],
+"rows": [
+[
+"Contract price",
+"$710,000, signed February 2025"
+],
+[
+"Deposit paid",
+"$71,000"
+],
+[
+"Costs left to pay",
+"$33,000"
+],
+[
+"Savings now",
+"$58,000"
+]
+]
+},
+{
+"name": "What changed",
+"head": "File note",
+"meta": [
+"22 January 2027"
+],
+"rows": [
+[
+"Eli",
+"Same job, $94,000"
+],
+[
+"Noa",
+"Now part-time, $56,000 (was $81,000)"
+],
+[
+"Leave",
+"Noa plans 6 months of unpaid leave from May"
+],
+[
+"New debt",
+"Car loan, $345 a month since August 2026"
+]
+]
+},
+{
+"name": "Valuation",
+"head": "Valuation summary",
+"meta": [
+"January 2027"
+],
+"rows": [
+[
+"Value",
+"$665,000"
+],
+[
+"Market risk",
+"3"
+],
+[
+"Comment",
+"Several similar new units for sale"
+],
+[
+"Size",
+"62 m² inside"
+]
+]
+},
+{
+"name": "Loan",
+"head": "Harbourline figures",
+"meta": [
+"Training figures"
+],
+"rows": [
+[
+"LMI",
+"Included inside the 90% limit"
+],
+[
+"Largest loan tested at 9.5%",
+"$5,032.51 a month"
+],
+[
+"Net income now",
+"$10,080 a month"
+],
+[
+"Living expenses, higher figure",
+"$3,600 a month"
+]
+]
+}
+]
+},
+"M19": {
+"title": "Mock 19: Carl and Jo Denton",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Carl (46) and Jo Denton (44), three children",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Home value",
+"$655,000"
+],
+[
+"Home loan",
+"$436,000"
+],
+[
+"Goal",
+"‘One payment we can manage’"
+],
+[
+"Income",
+"Carl $86,000, Jo $54,000, both permanent"
+]
+]
+},
+{
+"name": "Debts",
+"head": "Debts to roll in",
+"meta": [
+"Balances, January 2027"
+],
+"table": {
+"cols": [
+"Debt",
+"Balance",
+"Limit",
+"Monthly cost counted"
+],
+"rows": [
+[
+"Car loan",
+"18,500",
+"",
+"620.00"
+],
+[
+"Visa",
+"9,200",
+"9,200",
+"349.60"
+],
+[
+"Mastercard",
+"14,300",
+"14,300",
+"543.40"
+],
+[
+"Personal loan",
+"6,400",
+"",
+"310.00"
+]
+]
+}
+},
+{
+"name": "History",
+"head": "Credit report and statements",
+"meta": [
+"January 2027"
+],
+"rows": [
+[
+"Two years ago",
+"Rolled $31,000 of cards into the home loan"
+],
+[
+"Since then",
+"Both cards used again to the limit"
+],
+[
+"Cash advances",
+"7 in the last 3 months"
+],
+[
+"Home loan",
+"On time. Visa: one month late in November"
+]
+]
+},
+{
+"name": "Lender figures",
+"head": "Training figures",
+"meta": [
+"Tested at 9.5%"
+],
+"rows": [
+[
+"Net income",
+"$9,513.33 a month"
+],
+[
+"Living expenses, higher figure",
+"$5,700 a month"
+],
+[
+"Home loan today, tested",
+"$3,666.12 a month"
+],
+[
+"New loan with all debts, tested",
+"$4,073.10 a month"
+]
+]
+}
+]
+},
+"M20": {
+"title": "Mock 20: Sean and Molly Hart",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Sean (48) and Molly Hart (45), two children",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Purpose",
+"New home, price $780,000"
+],
+[
+"New loan",
+"$560,000"
+],
+[
+"Rental property",
+"Keep the old home and rent it, loan $372,000, value $610,000"
+],
+[
+"Debts declared",
+"Card, limit $12,000"
+],
+[
+"Sean",
+"Sole trader, landscaping, 9 years"
+],
+[
+"Molly",
+"Teacher, permanent, $68,000"
+]
+]
+},
+{
+"name": "Business results",
+"head": "Sean’s tax returns",
+"meta": [
+"Years ended 30 June, NOAs match"
+],
+"table": {
+"cols": [
+"Line",
+"FY 2024–25",
+"FY 2025–26"
+],
+"rows": [
+[
+"Sales",
+"318,000",
+"271,000"
+],
+[
+"Net profit",
+"92,000",
+"78,000"
+],
+[
+"Depreciation",
+"14,000",
+"11,000"
+],
+[
+"BAS, last two quarters without GST",
+"161,000",
+"124,000"
+]
+]
+}
+},
+{
+"name": "ATO and rent",
+"head": "Supporting documents",
+"meta": [
+"January 2027"
+],
+"rows": [
+[
+"ATO account",
+"$21,600 owing, payment plan $900 a month"
+],
+[
+"Rental appraisal",
+"$610 a week"
+],
+[
+"Three similar homes",
+"Rent for $470 to $490 a week"
+],
+[
+"Old home loan",
+"On time"
+]
+]
+},
+{
+"name": "Lender figures",
+"head": "Training figures",
+"meta": [
+"All loans tested as P&I at 9.5%"
+],
+"rows": [
+[
+"Net income, FY26 adjusted plus Molly",
+"$10,476.66 a month"
+],
+[
+"Living expenses, higher figure",
+"$4,100 a month"
+],
+[
+"New loan tested",
+"$4,708.78 a month"
+],
+[
+"Rental loan tested",
+"$3,127.98 a month"
+],
+[
+"Valuation of new home",
+"$765,000, ratings 2 to 3"
+]
+]
+}
+]
+},
+"MF": {
+"title": "Final file: Arun and Kate Mehta",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Arun (37) and Kate Mehta (35), one child aged 3",
+"Lender: Kurrajong Bank"
+],
+"rows": [
+[
+"Price",
+"$665,000"
+],
+[
+"Savings",
+"$118,000, own savings"
+],
+[
+"Costs",
+"$27,500"
+],
+[
+"Goals",
+"Certain repayments while their child is in childcare. Keep $10,000 handy"
+],
+[
+"Debts",
+"Visa, limit $6,000"
+]
+]
+},
+{
+"name": "Income",
+"head": "Payslips and letter",
+"meta": [
+"13th fortnightly pay of FY 2026–27"
+],
+"rows": [
+[
+"Arun",
+"Paramedic, permanent, $96,000. Overtime YTD $7,800"
+],
+[
+"Kate",
+"Administrator, permanent part-time, $52,000"
+],
+[
+"Net on counted income",
+"$10,673.87 a month"
+],
+[
+"Kate’s letter",
+"On probation until April 2027, 7 years in the same field"
+]
+]
+},
+{
+"name": "Everyday account",
+"head": "Example Bank (fictional): everyday",
+"meta": [
+"Arun and Kate Mehta",
+"December 2026"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"01 Dec",
+"Opening balance",
+"",
+"",
+"2,875.20"
+],
+[
+"03 Dec",
+"SALARY A MEHTA",
+"",
+"2,940.10",
+"5,815.30"
+],
+[
+"04 Dec",
+"RENT",
+"1,260.00",
+"",
+"4,555.30"
+],
+[
+"07 Dec",
+"TINY STEPS CHILDCARE",
+"240.00",
+"",
+"4,315.30"
+],
+[
+"08 Dec",
+"NORTHLIGHT FINANCE",
+"184.00",
+"",
+"4,131.30"
+],
+[
+"10 Dec",
+"SALARY K MEHTA",
+"",
+"1,690.40",
+"5,821.70"
+],
+[
+"14 Dec",
+"TINY STEPS CHILDCARE",
+"240.00",
+"",
+"5,581.70"
+],
+[
+"17 Dec",
+"SALARY A MEHTA",
+"",
+"2,940.10",
+"8,521.80"
+],
+[
+"18 Dec",
+"RENT",
+"1,260.00",
+"",
+"7,261.80"
+],
+[
+"21 Dec",
+"TINY STEPS CHILDCARE",
+"240.00",
+"",
+"7,021.80"
+],
+[
+"22 Dec",
+"NORTHLIGHT FINANCE",
+"184.00",
+"",
+"6,837.80"
+],
+[
+"24 Dec",
+"SALARY K MEHTA",
+"",
+"1,690.40",
+"8,528.20"
+]
+]
+}
+},
+{
+"name": "Credit and property",
+"head": "Reports",
+"meta": [
+"January 2027"
+],
+"rows": [
+[
+"Visa",
+"Limit $6,000, used"
+],
+[
+"Mastercard (Kate)",
+"Limit $9,000, balance $0"
+],
+[
+"Personal loan",
+"Northlight Finance, balance $8,300"
+],
+[
+"Valuation",
+"$650,000, 3-bedroom house, large town, ratings 2"
+],
+[
+"LMI premium",
+"$11,800"
+]
+]
+},
+{
+"name": "Lender figures",
+"head": "Training figures",
+"meta": [
+"Kurrajong: overtime 80%, cards 3.8%, maximum 95% including LMI"
+],
+"rows": [
+[
+"Living expenses, higher figure",
+"$3,950 a month, childcare on top"
+],
+[
+"Childcare",
+"$240 a week"
+],
+[
+"Total loan tested at 9.5%",
+"$4,929.93 a month"
+]
+]
+}
+]
+}
+}
+}

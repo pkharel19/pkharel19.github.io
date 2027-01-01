@@ -1,0 +1,2314 @@
+{
+"id": 2,
+"title": "Income",
+"intro": "Every common kind of pay and income, how lenders count it, and how to prove it.",
+"chapters": [
+{
+"id": "2-1",
+"title": "Reading a payslip",
+"topic": "payg",
+"mins": 75,
+"goal": "Read any payslip, and turn one pay into a yearly figure.",
+"lesson": [
+{
+"h": "What a payslip proves",
+"p": [
+"A payslip shows who pays the client, how much, how often, and what comes out. For a lender it is the first proof of **PAYG income**. PAYG means pay as you go: the employer takes tax out before the money reaches the worker."
+]
+},
+{
+"h": "Gross, taxable and net",
+"p": [
+"**Gross** is pay before tax. **Net** is what lands in the bank. Lenders start from **gross**, then work out tax themselves. So always find the gross figure first.",
+"**Super** (superannuation) is retirement money the employer pays on top. It is not income the client can spend, so do not add it."
+]
+},
+{
+"h": "Turning one pay into a year",
+"p": [
+"Multiply by the number of pays in a year: weekly × **52**, fortnightly × **26**, monthly × **12**.",
+"Be careful with fortnightly pay. It is 26, not 24. Two pays a month would only give 24, and you would understate the income."
+]
+},
+{
+"h": "The lines that hide debts",
+"p": [
+"Read the deductions. A **novated lease** is a car lease paid through salary. **HELP** is a study debt. **Salary sacrifice** means pay the client gives up for something else, often extra super. Extra super can usually be stopped. A lease cannot be stopped so easily."
+]
+}
+],
+"example": {
+"h": "One fortnightly payslip",
+"p": [
+"Base pay this fortnight: **$3,250**. Overtime: **$310**. Super: **$427.20**. Net pay: **$2,765**.",
+"Step 1. Use base pay only: **$3,250**.",
+"Step 2. Multiply by 26: $3,250 × 26 = **$84,500** a year.",
+"Overtime is looked at on its own, because it may not last. Super is left out."
+],
+"check": "Sense check: a fortnightly pay of about $3,000 is roughly $78,000 a year. If you get $39,000 or $156,000, you used the wrong multiplier."
+},
+"glossary": [
+[
+"PAYG",
+"Pay as you go: the employer takes tax out before paying the worker."
+],
+[
+"Gross pay",
+"Pay before tax and deductions."
+],
+[
+"Net pay",
+"What reaches the bank account."
+],
+[
+"Base pay",
+"The guaranteed part of pay, without overtime or extras."
+],
+[
+"Superannuation",
+"Retirement savings the employer pays on top of wages."
+],
+[
+"Novated lease",
+"A car lease paid through salary. It is a debt."
+],
+[
+"Salary sacrifice",
+"Pay given up in return for something else, often extra super."
+]
+],
+"practice": [
+{
+"id": "2-1-p1",
+"q": "Base pay is $2,900 a fortnight. What is the yearly base income?",
+"n": 75400.0,
+"u": "$",
+"calc": "2900*26",
+"hint": "How many fortnights are in a year?",
+"why": "$2,900 × 26 = $75,400.",
+"traps": [
+{
+"v": 69600.0,
+"m": "You used 24. There are 26 fortnights in a year."
+}
+]
+},
+{
+"id": "2-1-p2",
+"q": "Base pay is $1,480 a week. What is the yearly base income?",
+"n": 76960.0,
+"u": "$",
+"calc": "1480*52",
+"hint": "Weekly pay uses 52.",
+"why": "$1,480 × 52 = $76,960."
+},
+{
+"id": "2-1-p3",
+"q": "Which figure do lenders start from?",
+"o": [
+"Gross pay",
+"Net pay",
+"Net pay plus super",
+"Gross pay plus super"
+],
+"hint": "They work out the tax themselves.",
+"why": "Lenders start from gross pay and apply their own tax calculation."
+},
+{
+"id": "2-1-p4",
+"q": "A payslip shows ‘Novated lease $285’ each fortnight. What do you do?",
+"o": [
+"Treat it as a debt and count the repayment",
+"Ignore it, because it is paid before tax",
+"Add it to income",
+"Ask the client to remove it from the payslip"
+],
+"hint": "It is a car on finance.",
+"why": "A novated lease is a debt even though it only appears on the payslip."
+},
+{
+"id": "2-1-p5",
+"q": "The lease costs $285 a fortnight. What is that a month?",
+"n": 617.5,
+"u": "$",
+"calc": "285*26/12",
+"hint": "Go to a year first, then divide by 12.",
+"why": "$285 × 26 = $7,410 a year. ÷ 12 = $617.50.",
+"traps": [
+{
+"v": 570.0,
+"m": "Doubling misses two pays a year. Use × 26 ÷ 12."
+}
+]
+}
+],
+"whys": [
+{
+"id": "2-1-w1",
+"q": "Why do lenders use base pay first and look at overtime separately?",
+"model": "Because base pay is guaranteed by the job, while overtime depends on how busy the employer is. If overtime stops, the client still has to make the repayment, so the lender counts the safe part in full and checks the rest.",
+"checks": [
+"Says base pay is guaranteed",
+"Says overtime can stop",
+"Ends with what the lender does about it"
+]
+},
+{
+"id": "2-1-w2",
+"q": "Why must you read the deductions on a payslip and not only the pay?",
+"model": "Because some debts never show on a bank statement. A novated lease or HELP repayment comes out before the pay arrives, so if you skip the deductions you miss a commitment and overstate what the client can afford.",
+"checks": [
+"Names a debt that hides there",
+"Says it does not show in the bank account",
+"Ends with the effect on affordability"
+]
+}
+],
+"cheat": [
+"Start from gross base pay. Leave super out.",
+"Weekly × 52. Fortnightly × 26. Monthly × 12.",
+"Fortnightly to monthly: × 26 ÷ 12.",
+"Read deductions: novated lease, HELP, salary sacrifice.",
+"Match the name, employer and pay period to the application."
+],
+"links": [
+[
+"Fair Work Ombudsman",
+"https://www.fairwork.gov.au"
+],
+[
+"Moneysmart",
+"https://moneysmart.gov.au"
+]
+],
+"test": [
+{
+"id": "2-1-t1",
+"q": "Base pay $3,615.38 a fortnight. Yearly base income?",
+"n": 93999.88,
+"u": "$",
+"calc": "3615.38*26",
+"hint": "Use 26.",
+"why": "$3,615.38 × 26 = $93,999.88.",
+"traps": [
+{
+"v": 86769.12,
+"m": "You used 24. There are 26 fortnights."
+}
+]
+},
+{
+"id": "2-1-t2",
+"q": "Base pay $8,250 a month. Yearly base income?",
+"n": 99000.0,
+"u": "$",
+"calc": "8250*12",
+"hint": "Use 12.",
+"why": "$8,250 × 12 = $99,000."
+},
+{
+"id": "2-1-t3",
+"q": "A payslip shows gross $4,100, net $3,140 and super $492. Which figure is income for the lender?",
+"o": [
+"$4,100",
+"$3,140",
+"$4,592",
+"$3,632"
+],
+"hint": "Before tax, without super.",
+"why": "Gross is the starting point. Super is not spendable income."
+},
+{
+"id": "2-1-t4",
+"q": "What does PAYG tell you about a client?",
+"o": [
+"They are an employee and tax comes out of each pay",
+"They are self-employed",
+"They are paid in cash",
+"They have no debts"
+],
+"hint": "Who takes the tax out?",
+"why": "The employer withholds tax, so the client is an employee."
+},
+{
+"id": "2-1-t5",
+"q": "A car lease takes $196 a fortnight from pay. Monthly cost?",
+"n": 424.67,
+"u": "$",
+"calc": "196*26/12",
+"hint": "× 26 ÷ 12.",
+"why": "$196 × 26 ÷ 12 = $424.67."
+},
+{
+"id": "2-1-t6",
+"q": "A client salary sacrifices $400 a month into extra super by choice. What is the usual view?",
+"o": [
+"It can often be stopped, so many lenders add it back with evidence",
+"It is a debt that can never change",
+"It counts as rent",
+"It proves the client is self-employed"
+],
+"hint": "Is it a choice or a contract?",
+"why": "Voluntary extra super is a choice. Check policy and get evidence that it can stop."
+},
+{
+"id": "2-1-t7",
+"q": "The payslip says ‘J. Park’, the application says ‘Min-jun Park’. Best action?",
+"o": [
+"Check that it is the same person and note how you confirmed it",
+"Ignore it",
+"Decline the file",
+"Change the payslip"
+],
+"hint": "Names must link up.",
+"why": "It may be a shortened name. Confirm it with ID or the employment letter and write a note."
+},
+{
+"id": "2-1-t8",
+"q": "Pick every line that could be a commitment.",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Novated lease",
+"HELP repayment",
+"Child support deduction",
+"Base salary",
+"Employer super"
+],
+"hint": "There are three.",
+"why": "The lease, HELP and child support all reduce what the client can spend."
+}
+]
+},
+{
+"id": "2-2",
+"title": "Year to date checks",
+"topic": "payg",
+"mins": 80,
+"goal": "Use the year-to-date figure to test whether a payslip tells the full story.",
+"lesson": [
+{
+"h": "What YTD means",
+"p": [
+"**YTD** means year to date: everything earned since the **financial year** began. In Australia the financial year runs **1 July to 30 June**. So on a December payslip, YTD covers about half a year."
+]
+},
+{
+"h": "The check",
+"p": [
+"Annualise the YTD: **YTD ÷ pays so far × pays in a year**. Then compare it with base pay for a year.",
+"If the two are close, the payslip is supported. If they are not, something has happened and you need to find out what."
+]
+},
+{
+"h": "When YTD is too high",
+"p": [
+"Look for overtime, a bonus, back pay, or a recent pay cut. The higher figure is not safe until you know which one it is."
+]
+},
+{
+"h": "When YTD is too low",
+"p": [
+"Look for a job that started after 1 July, **unpaid leave**, fewer hours, or a recent pay rise. A low YTD is not always bad. A pay rise last month makes old pays lower. But you must ask, and get a document that explains it."
+]
+}
+],
+"example": {
+"h": "The YTD that did not fit",
+"p": [
+"Base pay **$3,000 a fortnight**. YTD gross **$31,500** after **13 pays**. Start date: 3 years ago.",
+"Base for a year: $3,000 × 26 = **$78,000**.",
+"YTD for a year: $31,500 ÷ 13 × 26 = **$63,000**.",
+"That is $15,000 lower. At $3,000 a pay she should have $39,000 by now, so $7,500 is missing. That is 2.5 pays.",
+"The question to ask: ‘Did you take unpaid leave since July?’ She had five weeks off. An employer letter confirms she is back full-time."
+],
+"check": "Work out how many pays are missing. ‘2.5 pays’ is a much better question than ‘the YTD looks low’."
+},
+"glossary": [
+[
+"YTD",
+"Year to date: the total earned since 1 July."
+],
+[
+"Financial year",
+"1 July to 30 June in Australia."
+],
+[
+"Annualise",
+"Turn part of a year into a full-year figure."
+],
+[
+"Unpaid leave",
+"Time off without pay. It lowers the YTD."
+],
+[
+"Back pay",
+"Pay owed from an earlier period, paid later in one amount."
+],
+[
+"Income statement",
+"The yearly pay record an employer sends to the ATO. The client can download it from myGov."
+]
+],
+"practice": [
+{
+"id": "2-2-p1",
+"q": "YTD gross is $46,200 after 12 fortnightly pays. What is that for a full year?",
+"n": 100100.0,
+"u": "$",
+"calc": "46200/12*26",
+"hint": "Divide by the pays so far, then × 26.",
+"why": "$46,200 ÷ 12 = $3,850 a pay. × 26 = $100,100.",
+"traps": [
+{
+"v": 21323.08,
+"m": "Upside down. Divide by pays so far first, then multiply by 26."
+}
+]
+},
+{
+"id": "2-2-p2",
+"q": "YTD gross is $33,000 after 5 monthly pays. What is that for a full year?",
+"n": 79200.0,
+"u": "$",
+"calc": "33000/5*12",
+"hint": "Divide by 5, then × 12.",
+"why": "$33,000 ÷ 5 × 12 = $79,200."
+},
+{
+"id": "2-2-p3",
+"q": "Base pay suggests $78,000. The YTD annualises to $91,000. What is the most likely reason?",
+"o": [
+"Overtime or a bonus is included in the YTD",
+"The client took unpaid leave",
+"The client started the job last month",
+"The tax rate changed"
+],
+"hint": "Something is pushing the YTD up.",
+"why": "Extra pay such as overtime or a bonus lifts the YTD above base pay."
+},
+{
+"id": "2-2-p4",
+"q": "Base pay is $2,800 a fortnight. After 10 pays the YTD is $23,800. How much is missing?",
+"n": 4200.0,
+"u": "$",
+"calc": "2800*10-23800",
+"hint": "What should 10 pays add up to?",
+"why": "Ten pays should be $28,000. $28,000 − $23,800 = $4,200."
+},
+{
+"id": "2-2-p5",
+"q": "How many pays is that? (Missing $4,200, base pay $2,800)",
+"n": 1.5,
+"u": "#",
+"calc": "4200/2800",
+"hint": "Divide the gap by one pay.",
+"why": "$4,200 ÷ $2,800 = 1.5 pays. Three weeks of unpaid leave would fit."
+}
+],
+"whys": [
+{
+"id": "2-2-w1",
+"q": "Why do lenders compare YTD with base pay?",
+"model": "Because one payslip only shows one good or bad fortnight. The YTD shows months of real pay, so if it does not match base pay, the income may not be as steady as it looks and the analyst has to find out why.",
+"checks": [
+"Says one payslip is only a snapshot",
+"Says YTD covers a longer time",
+"Ends with what a mismatch means"
+]
+},
+{
+"id": "2-2-w2",
+"q": "A client’s YTD is low because she got a pay rise in November. Why can you still use the new pay?",
+"model": "Because the new base pay is what she will earn from now on, and the low YTD comes from older, smaller pays. A letter from the employer confirms the rise is permanent, so the current pay is a fair picture of future income.",
+"checks": [
+"Explains why the YTD is low",
+"Says what she will earn from now on",
+"Names a document"
+]
+}
+],
+"cheat": [
+"YTD ÷ pays so far × pays in a year.",
+"Financial year starts 1 July.",
+"High YTD: overtime, bonus, back pay.",
+"Low YTD: late start, unpaid leave, fewer hours, recent pay rise.",
+"Turn the gap into a number of pays, then ask."
+],
+"links": [
+[
+"ATO: income statements and tax tables",
+"https://www.ato.gov.au"
+]
+],
+"test": [
+{
+"id": "2-2-t1",
+"q": "YTD $52,000 after 14 fortnightly pays. Full year?",
+"n": 96571.43,
+"u": "$",
+"calc": "52000/14*26",
+"hint": "÷ 14, then × 26.",
+"why": "$52,000 ÷ 14 × 26 = $96,571.43."
+},
+{
+"id": "2-2-t2",
+"q": "YTD $28,600 after 22 weekly pays. Full year?",
+"n": 67600.0,
+"u": "$",
+"calc": "28600/22*52",
+"hint": "Weekly uses 52.",
+"why": "$28,600 ÷ 22 × 52 = $67,600."
+},
+{
+"id": "2-2-t3",
+"q": "When does the Australian financial year start?",
+"o": [
+"1 July",
+"1 January",
+"1 April",
+"30 June"
+],
+"hint": "It ends on 30 June.",
+"why": "It runs from 1 July to 30 June."
+},
+{
+"id": "2-2-t4",
+"q": "YTD annualises to $61,000, base pay to $76,000. The client started on 1 September. What is the likely cause?",
+"o": [
+"The year was annualised as if she had worked since July",
+"She had a bonus",
+"She earns overtime",
+"The payslip is false"
+],
+"hint": "Count the weeks she really worked.",
+"why": "She missed July and August, so dividing by all the pays since July understates her income."
+},
+{
+"id": "2-2-t5",
+"q": "Base $3,400 a fortnight. YTD after 9 pays is $25,500. How much is missing?",
+"n": 5100.0,
+"u": "$",
+"calc": "3400*9-25500",
+"hint": "Nine full pays minus the YTD.",
+"why": "$30,600 − $25,500 = $5,100."
+},
+{
+"id": "2-2-t6",
+"q": "In that case, how many pays are missing?",
+"n": 1.5,
+"u": "#",
+"calc": "5100/3400",
+"hint": "Gap ÷ one pay.",
+"why": "$5,100 ÷ $3,400 = 1.5 pays."
+},
+{
+"id": "2-2-t7",
+"q": "The YTD is 15% above base pay, and overtime shows on every payslip. What next?",
+"o": [
+"Test the overtime against the lender’s rule",
+"Use the higher YTD in full",
+"Ignore the overtime completely",
+"Ask the client to work more"
+],
+"hint": "Variable income has its own rules.",
+"why": "Count base pay in full, then treat overtime under the lender’s policy."
+},
+{
+"id": "2-2-t8",
+"q": "Which document best explains a low YTD caused by unpaid leave?",
+"o": [
+"A letter from the employer with dates and a return to full-time work",
+"A photo of the client at work",
+"The contract of sale",
+"A credit report"
+],
+"hint": "It must come from someone independent.",
+"why": "The employer can confirm the leave dates and that normal pay has resumed."
+}
+]
+},
+{
+"id": "2-3",
+"title": "Job types and probation",
+"topic": "jobtype",
+"mins": 75,
+"goal": "Know how safe each kind of job is, and what proof it needs.",
+"lesson": [
+{
+"h": "Permanent work",
+"p": [
+"**Permanent full-time** and **permanent part-time** both come with paid leave and notice. Lenders treat them alike: count the base pay for the hours in the contract. Part-time is not weaker income. It is just fewer hours."
+]
+},
+{
+"h": "Casual work",
+"p": [
+"A **casual** has no promised hours and no paid leave. So lenders want time in the job, often **6 to 12 months**, and they use an average, not the best week. Many also allow for unpaid time off by using fewer than 52 weeks."
+]
+},
+{
+"h": "Contract work",
+"p": [
+"A **fixed-term** employee has an end date. A **contractor** may invoice through an ABN. Ask: how long is left, has it been renewed before, and is this normal in the industry? A nurse on a third 12-month contract is different from someone on a first 3-month one."
+]
+},
+{
+"h": "Probation",
+"p": [
+"**Probation** is a trial period at the start of a job, often 3 to 6 months. It is easier to end the job during this time. Lenders may still accept it if the client has a solid history in the same work."
+]
+}
+],
+"example": {
+"h": "Averaging a casual",
+"p": [
+"Lina is a casual in aged care for 14 months. Her last payslip is **$1,620** for a busy week. YTD gross is **$31,200** after **26 weeks**.",
+"Best week × 52 would be $84,240. That is not safe.",
+"YTD: $31,200 ÷ 26 = **$1,200** a week. × 52 = **$62,400**.",
+"Kurrajong Bank’s training rule is 12 months as a casual. She has 14, so the income can be used, at the average."
+],
+"check": "If a casual’s yearly figure is based on one payslip, stop. You need the average."
+},
+"glossary": [
+[
+"Permanent part-time",
+"Ongoing work with fewer hours, with paid leave."
+],
+[
+"Casual",
+"Work with no promised hours and no paid leave, usually at a higher hourly rate."
+],
+[
+"Fixed-term contract",
+"A job that ends on a set date."
+],
+[
+"Contractor",
+"Someone who provides work under a contract, often with an ABN."
+],
+[
+"Probation",
+"A trial period at the start of a job."
+],
+[
+"Gap in employment",
+"Time between jobs without work."
+]
+],
+"practice": [
+{
+"id": "2-3-p1",
+"q": "A casual has YTD gross of $29,400 after 21 weeks. Yearly income from the average?",
+"n": 72800.0,
+"u": "$",
+"calc": "29400/21*52",
+"hint": "Weekly average, then × 52.",
+"why": "$29,400 ÷ 21 = $1,400. × 52 = $72,800."
+},
+{
+"id": "2-3-p2",
+"q": "A lender counts casuals over 48 weeks to allow for unpaid time off. Average $1,400 a week. Yearly income?",
+"n": 67200.0,
+"u": "$",
+"calc": "1400*48",
+"hint": "Use 48, not 52.",
+"why": "$1,400 × 48 = $67,200."
+},
+{
+"id": "2-3-p3",
+"q": "A permanent part-timer earns $46,000 with paid leave. How do most lenders treat it?",
+"o": [
+"Count all $46,000",
+"Count half",
+"Count 80%",
+"Do not count it"
+],
+"hint": "Permanent is the key word.",
+"why": "Permanent part-time income is counted like full-time income."
+},
+{
+"id": "2-3-p4",
+"q": "Which client on probation is the lower risk?",
+"o": [
+"2 months in the role, 7 years in the same trade",
+"2 months in the role, first job in a new industry",
+"2 months in the role after a year without work",
+"2 months in the role, paid in cash"
+],
+"hint": "Look at the history behind the job.",
+"why": "Long experience in the same trade means they are likely to keep or find similar work."
+}
+],
+"whys": [
+{
+"id": "2-3-w1",
+"q": "Why not use a casual’s single highest payslip?",
+"model": "Because a casual’s hours change every week, one busy week does not show what they usually earn. If you multiply the best week by 52 you overstate the income, so the client could be approved for a loan they cannot repay.",
+"checks": [
+"Says hours are not promised",
+"Says one week is not typical",
+"Ends with the harm"
+]
+},
+{
+"id": "2-3-w2",
+"q": "Write a mitigant. Risk: Ravi is 3 months into a 6-month probation. Facts: 9 years as a diesel fitter, no gaps, employer letter says he is performing well.",
+"model": "Ravi is still on probation with 3 months to go, but he has worked as a diesel fitter for 9 years with no gaps, and his employer’s letter confirms he is performing well. So his income is likely to continue.",
+"checks": [
+"Names the problem",
+"Uses ‘but’ and the 9 years",
+"Names the letter",
+"Ends with a conclusion"
+]
+}
+],
+"cheat": [
+"Permanent part-time counts like full-time.",
+"Casual: time in the job, and the average. Never the best week.",
+"Contract: time left, renewals, normal for the industry?",
+"Probation: look for years in the same work.",
+"Gaps: ask why, and get proof."
+],
+"links": [
+[
+"Fair Work: types of employees",
+"https://www.fairwork.gov.au"
+]
+],
+"test": [
+{
+"id": "2-3-t1",
+"q": "Casual YTD $36,400 after 28 weeks. Yearly income from the average over 52 weeks?",
+"n": 67600.0,
+"u": "$",
+"calc": "36400/28*52",
+"hint": "÷ 28, then × 52.",
+"why": "$36,400 ÷ 28 = $1,300. × 52 = $67,600."
+},
+{
+"id": "2-3-t2",
+"q": "Part-time, permanent: $38.50 an hour, 24 hours a week. Yearly income?",
+"n": 48048.0,
+"u": "$",
+"calc": "38.5*24*52",
+"hint": "Hours × rate × 52.",
+"why": "$38.50 × 24 = $924 a week. × 52 = $48,048."
+},
+{
+"id": "2-3-t3",
+"q": "A casual has been in the job 4 months. Kurrajong wants 12 months, Harbourline wants 6. What is the honest answer today?",
+"o": [
+"Neither lender’s rule is met yet",
+"Harbourline will accept it",
+"Kurrajong will accept it",
+"It does not matter for casuals"
+],
+"hint": "Compare 4 with each rule.",
+"why": "Four months is under both. Ask whether there is earlier work in the same field, or wait."
+},
+{
+"id": "2-3-t4",
+"q": "Which one has paid leave?",
+"o": [
+"Permanent part-time",
+"Casual",
+"Contractor with an ABN",
+"Labour hire paid by the day"
+],
+"hint": "Paid leave comes with ongoing work.",
+"why": "Permanent staff get paid leave, full-time or part-time."
+},
+{
+"id": "2-3-t5",
+"q": "A teacher is on her fourth 12-month contract at the same school. What is the best view?",
+"o": [
+"Lower risk, because the contract keeps being renewed",
+"The same risk as a first contract",
+"Too risky to count",
+"It is casual income"
+],
+"hint": "Look at the pattern.",
+"why": "Four renewals show steady demand for her work."
+},
+{
+"id": "2-3-t6",
+"q": "What should you ask for when a client has a 5-month gap between jobs?",
+"o": [
+"The reason, with something that supports it",
+"Nothing, gaps do not matter",
+"A new credit card",
+"A higher deposit straight away"
+],
+"hint": "Say, show, explain.",
+"why": "There may be a good reason, such as study or parental leave. Ask and record it."
+},
+{
+"id": "2-3-t7",
+"q": "Which mitigant fits a probation risk?",
+"o": [
+"But she has worked as a pharmacist for 11 years",
+"But she has a large deposit",
+"But the house is new",
+"But she has no credit card"
+],
+"hint": "It must answer the job risk.",
+"why": "Industry history answers doubts about the job."
+},
+{
+"id": "2-3-t8",
+"q": "Pick the facts that make contract income safer.",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Renewed twice before",
+"9 months left to run",
+"5 years in the same industry",
+"First contract ever",
+"Ends next month"
+],
+"hint": "Three are good signs.",
+"why": "Renewals, time left and experience all support it."
+}
+]
+},
+{
+"id": "2-4",
+"title": "Overtime, allowances and bonuses",
+"topic": "variable",
+"mins": 85,
+"goal": "Shade variable income correctly, and add up a full income.",
+"lesson": [
+{
+"h": "Variable income",
+"p": [
+"**Variable income** changes: overtime, shift penalties, **commission** and **bonuses**. It is real, but it may not last. So lenders often count only part of it. Counting part is called **shading**.",
+"**Training rule:** Kurrajong counts **80%** of regular overtime, bonuses and commission. Real lenders differ. Some count 100% of overtime for essential workers, such as nurses and police."
+]
+},
+{
+"h": "How much history?",
+"p": [
+"Overtime usually needs a pattern over some months, seen on payslips and the YTD. Bonuses and commission usually need **two years** of proof, because they are paid less often."
+]
+},
+{
+"h": "Two years that differ",
+"p": [
+"If a bonus is **rising**, lenders often use the average, or the lower year. If it is **falling**, use the **latest, lower** year. The latest year is closer to what comes next."
+]
+},
+{
+"h": "Allowances",
+"p": [
+"Ask: is it extra pay, or is it paying the client back? A permanent shift allowance is extra pay. A car allowance may be income if it is paid every month, whatever they spend. A **reimbursement** for petrol is not income. The money has already been spent."
+]
+}
+],
+"example": {
+"h": "Building the total",
+"p": [
+"Nurse. Base **$88,000**. Overtime YTD **$7,200** after **12** fortnights. Permanent shift allowance **$90 a fortnight**.",
+"Overtime for a year: $7,200 ÷ 12 × 26 = **$15,600**. At 80%: **$12,480**.",
+"Shift allowance: $90 × 26 = **$2,340**, counted in full in this training rule because it is permanent.",
+"Total: $88,000 + $12,480 + $2,340 = **$102,820**."
+],
+"check": "Order matters: annualise first, then shade. Shade only the variable part, never the base."
+},
+"glossary": [
+[
+"Variable income",
+"Pay that changes, such as overtime, bonuses and commission."
+],
+[
+"Shading",
+"Counting only part of an income to allow for risk."
+],
+[
+"Commission",
+"Pay based on sales."
+],
+[
+"Bonus",
+"Extra pay, often yearly, for results."
+],
+[
+"Allowance",
+"Extra pay for a condition of the job, such as shift work."
+],
+[
+"Reimbursement",
+"Money paying the client back for a cost. Not income."
+]
+],
+"practice": [
+{
+"id": "2-4-p1",
+"q": "Overtime YTD is $5,400 after 9 fortnights. Yearly overtime before shading?",
+"n": 15600.0,
+"u": "$",
+"calc": "5400/9*26",
+"hint": "Annualise first.",
+"why": "$5,400 ÷ 9 × 26 = $15,600."
+},
+{
+"id": "2-4-p2",
+"q": "Now shade that $15,600 at 80%.",
+"n": 12480.0,
+"u": "$",
+"calc": "15600*0.8",
+"hint": "Multiply by 0.8.",
+"why": "$15,600 × 80% = $12,480."
+},
+{
+"id": "2-4-p3",
+"q": "Bonuses: $12,000 two years ago, $8,000 last year. Which figure do you start from?",
+"n": 8000.0,
+"u": "$",
+"calc": "8000",
+"hint": "Is it rising or falling?",
+"why": "It is falling, so start from the latest, lower year: $8,000.",
+"traps": [
+{
+"v": 10000.0,
+"m": "Averaging hides the fall. Use the latest year."
+}
+]
+},
+{
+"id": "2-4-p4",
+"q": "Base $76,000, yearly overtime $9,100, shaded at 80%. Total counted income?",
+"n": 83280.0,
+"u": "$",
+"calc": "76000+9100*.8",
+"hint": "Shade only the overtime.",
+"why": "$76,000 + $7,280 = $83,280.",
+"traps": [
+{
+"v": 68080.0,
+"m": "You shaded the base too. Base pay is counted in full."
+}
+]
+},
+{
+"id": "2-4-p5",
+"q": "An employer pays $0.90 a kilometre after the client sends in a travel log. What is it?",
+"o": [
+"A reimbursement, not income",
+"Variable income at 80%",
+"Base pay",
+"Rental income"
+],
+"hint": "Who already spent the money?",
+"why": "It pays the client back for costs, so there is nothing left over."
+}
+],
+"whys": [
+{
+"id": "2-4-w1",
+"q": "Why is overtime shaded but base pay is not?",
+"model": "Because base pay is promised in the employment contract, while overtime can be cut at any time. The home loan repayment stays the same either way, so the lender counts only part of the overtime to leave room if it drops.",
+"checks": [
+"Compares promised with not promised",
+"Says the repayment does not change",
+"Ends with leaving room"
+]
+},
+{
+"id": "2-4-w2",
+"q": "Why use the latest year when a bonus is falling?",
+"model": "Because a falling bonus suggests next year could be lower again. An average would include the old, higher year and overstate the income, so the latest figure is the safer guide.",
+"checks": [
+"Says the trend is down",
+"Says what the average would do wrong",
+"Ends with safer or more realistic"
+]
+}
+],
+"cheat": [
+"Annualise, then shade, then add to full base pay.",
+"Training rule: 80% of overtime, bonus and commission.",
+"Rising: average or lower year. Falling: latest year.",
+"Bonuses and commission: two years of proof.",
+"Reimbursement is not income."
+],
+"links": [
+[
+"ATO: allowances and reimbursements",
+"https://www.ato.gov.au"
+]
+],
+"test": [
+{
+"id": "2-4-t1",
+"q": "Overtime YTD $6,600 after 11 fortnights, shaded at 80%. Counted yearly overtime?",
+"n": 12480.0,
+"u": "$",
+"calc": "6600/11*26*.8",
+"hint": "Annualise, then × 0.8.",
+"why": "$6,600 ÷ 11 × 26 = $15,600. × 80% = $12,480.",
+"traps": [
+{
+"v": 15600.0,
+"m": "You forgot the shading."
+},
+{
+"v": 5280.0,
+"m": "Annualise first."
+}
+]
+},
+{
+"id": "2-4-t2",
+"q": "Commission: $18,000, then $24,000. The lender averages a rising income, then shades to 80%. Counted?",
+"n": 16800.0,
+"u": "$",
+"calc": "(18000+24000)/2*.8",
+"hint": "Average first.",
+"why": "Average $21,000. × 80% = $16,800."
+},
+{
+"id": "2-4-t3",
+"q": "Base $91,000. Bonus $10,000 last year, $14,000 the year before. 80% rule. Total counted income?",
+"n": 99000.0,
+"u": "$",
+"calc": "91000+10000*.8",
+"hint": "The bonus is falling.",
+"why": "Use $10,000 × 80% = $8,000. $91,000 + $8,000 = $99,000.",
+"traps": [
+{
+"v": 100600.0,
+"m": "You averaged a falling bonus. Use the latest year."
+}
+]
+},
+{
+"id": "2-4-t4",
+"q": "Which needs the longest history?",
+"o": [
+"A yearly bonus",
+"Base salary",
+"A permanent shift allowance",
+"Weekly overtime"
+],
+"hint": "How often is it paid?",
+"why": "A bonus is paid once a year, so you need two years to see a pattern."
+},
+{
+"id": "2-4-t5",
+"q": "A lender counts 100% of overtime for police. Your client is a police officer. What does this show?",
+"o": [
+"Lender choice can change the income used",
+"All lenders count 100%",
+"Shading is illegal",
+"Overtime is base pay"
+],
+"hint": "Policies differ.",
+"why": "Same client, different lender, different counted income."
+},
+{
+"id": "2-4-t6",
+"q": "‘Car allowance $15,000 a year, paid monthly, no log needed.’ What is the first question?",
+"o": [
+"Does the lender’s policy count it, and is there a car loan to match?",
+"What colour is the car?",
+"Is it a gift?",
+"Can we double it?"
+],
+"hint": "It may be income, and it may come with a debt.",
+"why": "A fixed allowance may count. A car loan or lease often sits beside it."
+},
+{
+"id": "2-4-t7",
+"q": "Permanent shift allowance $115 a fortnight, counted in full. Yearly amount?",
+"n": 2990.0,
+"u": "$",
+"calc": "115*26",
+"hint": "× 26.",
+"why": "$115 × 26 = $2,990."
+},
+{
+"id": "2-4-t8",
+"q": "What is wrong here: ‘$80,000 base + $10,000 overtime = $90,000 × 80% = $72,000’?",
+"o": [
+"The base was shaded as well as the overtime",
+"The overtime should be ignored",
+"It should be × 120%",
+"Nothing is wrong"
+],
+"hint": "Which part is variable?",
+"why": "Only the overtime is shaded: $80,000 + $8,000 = $88,000."
+}
+]
+},
+{
+"id": "2-5",
+"title": "Rental income",
+"topic": "rent",
+"mins": 75,
+"goal": "Count rent the way a lender does, and check it is real.",
+"lesson": [
+{
+"h": "Why not all of it",
+"p": [
+"Lenders usually count **70% to 90%** of gross rent. **Training rule: 80%.** The missing part covers **vacancy** (weeks with no tenant), agent fees, rates, insurance and repairs."
+]
+},
+{
+"h": "Proof",
+"p": [
+"For a property already rented: a signed **lease** and bank statements or an agent’s statement showing the rent arriving. For a property being bought: a **rental appraisal**, which is an agent’s or valuer’s estimate."
+]
+},
+{
+"h": "Testing an appraisal",
+"p": [
+"An appraisal is an opinion. Compare it with similar homes on the same street. If three neighbours rent for $560 to $580 and the appraisal says $720, ask why before you use it."
+]
+},
+{
+"h": "The loan on that property",
+"p": [
+"Rent is only half the story. The investment loan repayment, body corporate fees and land tax sit on the other side. Never count the rent and forget the debt."
+]
+},
+{
+"h": "Short-stay and boarders",
+"p": [
+"Holiday letting goes up and down with the seasons, so many lenders use a lower figure or a normal long-term rent. Rent from a boarder is often not counted at all."
+]
+}
+],
+"example": {
+"h": "From weekly rent to counted income",
+"p": [
+"Rent **$620 a week**.",
+"Year: $620 × 52 = **$32,240**.",
+"At 80%: **$25,792** a year, or **$2,149.33** a month.",
+"The lease says $620, but the bank shows **$590** a week arriving. The $30 gap could be an agent’s fee. Ask for the agent’s statement before choosing a figure."
+],
+"check": "Convert weekly to yearly with 52, never with 4 × 12. Four weeks a month loses four weeks of rent."
+},
+"glossary": [
+[
+"Gross rent",
+"All rent before any costs."
+],
+[
+"Vacancy",
+"Time when no tenant is paying."
+],
+[
+"Lease",
+"The signed agreement between landlord and tenant."
+],
+[
+"Rental appraisal",
+"An estimate of the rent a property should earn."
+],
+[
+"Body corporate fees",
+"Shared building costs paid by unit owners. Also called strata fees."
+],
+[
+"Negative gearing",
+"When a rental property costs more than it earns. From 1 July 2027 new limits apply to losses on many established homes."
+]
+],
+"practice": [
+{
+"id": "2-5-p1",
+"q": "Rent is $540 a week. Yearly gross rent?",
+"n": 28080.0,
+"u": "$",
+"calc": "540*52",
+"hint": "× 52.",
+"why": "$540 × 52 = $28,080.",
+"traps": [
+{
+"v": 25920.0,
+"m": "You used 4 weeks × 12 months. A year has 52 weeks."
+}
+]
+},
+{
+"id": "2-5-p2",
+"q": "At the 80% training rule, how much is counted for the year?",
+"n": 22464.0,
+"u": "$",
+"calc": "540*52*.8",
+"hint": "Take 80% of $28,080.",
+"why": "$28,080 × 80% = $22,464."
+},
+{
+"id": "2-5-p3",
+"q": "How much is that a month?",
+"n": 1872.0,
+"u": "$",
+"calc": "540*52*.8/12",
+"hint": "÷ 12.",
+"why": "$22,464 ÷ 12 = $1,872."
+},
+{
+"id": "2-5-p4",
+"q": "An appraisal says $700 a week. Similar homes nearby rent for $560. What do you do?",
+"o": [
+"Ask for support or use a safer figure",
+"Use $700 because an agent wrote it",
+"Use $840",
+"Ignore the rent completely without asking"
+],
+"hint": "It is an opinion. Test it.",
+"why": "Nearby rents do not support $700, so challenge it or use a lower, supported figure."
+}
+],
+"whys": [
+{
+"id": "2-5-w1",
+"q": "Why do lenders count only part of the rent?",
+"model": "Because the owner does not keep all of it. Some weeks the home may be empty, and agent fees, rates, insurance and repairs have to be paid. The loan repayment is due every month anyway, so the lender counts less to allow for that.",
+"checks": [
+"Mentions vacancy",
+"Mentions ownership costs",
+"Ends with the repayment still being due"
+]
+},
+{
+"id": "2-5-w2",
+"q": "Why check the bank statement when you already have a signed lease?",
+"model": "Because the lease only shows what the tenant agreed to pay. The bank statement shows what really arrives. If the tenant has stopped paying or the rent has changed, the lease alone would overstate the income.",
+"checks": [
+"Says what the lease proves",
+"Says what the statement proves",
+"Ends with the risk of overstating"
+]
+}
+],
+"cheat": [
+"Weekly rent × 52 × 80% (training rule).",
+"Rented now: lease and money arriving. Buying: appraisal.",
+"Test an appraisal against the same street.",
+"Count the investment loan and costs too.",
+"Boarder and short-stay rent: check policy first."
+],
+"links": [
+[
+"ATO: negative gearing changes from 1 July 2027",
+"https://www.ato.gov.au/negativegearing"
+],
+[
+"Moneysmart",
+"https://moneysmart.gov.au"
+]
+],
+"test": [
+{
+"id": "2-5-t1",
+"q": "Rent $485 a week. Counted yearly rent at 80%?",
+"n": 20176.0,
+"u": "$",
+"calc": "485*52*.8",
+"hint": "× 52, then × 0.8.",
+"why": "$485 × 52 = $25,220. × 80% = $20,176."
+},
+{
+"id": "2-5-t2",
+"q": "Two rentals: $510 and $430 a week. Counted monthly rent at 80%?",
+"n": 3258.67,
+"u": "$",
+"calc": "(510+430)*52*.8/12",
+"hint": "Add, year, shade, month.",
+"why": "$940 × 52 × 80% ÷ 12 = $3,258.67."
+},
+{
+"id": "2-5-t3",
+"q": "Monthly rent is $2,300. Counted yearly rent at 80%?",
+"n": 22080.0,
+"u": "$",
+"calc": "2300*12*.8",
+"hint": "Monthly uses 12.",
+"why": "$2,300 × 12 × 80% = $22,080."
+},
+{
+"id": "2-5-t4",
+"q": "Which is the best proof of rent for a home that is already let?",
+"o": [
+"Signed lease plus statements showing the rent arriving",
+"The client’s word",
+"An old appraisal",
+"A photo of the tenant"
+],
+"hint": "Agreement plus money.",
+"why": "The lease shows the terms, and the statement shows it is being paid."
+},
+{
+"id": "2-5-t5",
+"q": "The lease ended 8 months ago but the same rent still arrives. What is it?",
+"o": [
+"Often a periodic lease. Confirm it with the agent and keep the statements",
+"Proof of fraud",
+"Income you can never use",
+"A gift"
+],
+"hint": "Many leases roll on.",
+"why": "A tenancy can continue after the fixed term. Confirm and record it."
+},
+{
+"id": "2-5-t6",
+"q": "What does counting 80% allow for?",
+"o": [
+"Vacancy and ownership costs",
+"The client’s income tax",
+"The deposit",
+"LMI"
+],
+"hint": "What eats into rent?",
+"why": "Empty weeks, fees, rates, insurance and repairs."
+},
+{
+"id": "2-5-t7",
+"q": "A client lists $32,000 rent, but no loan on the rental property. What do you ask?",
+"o": [
+"Who owns it, and is there a debt against it?",
+"Nothing",
+"What is the paint colour?",
+"Can the rent go up?"
+],
+"hint": "Rent often comes with a loan.",
+"why": "Confirm ownership and any loan, or the picture is one-sided."
+},
+{
+"id": "2-5-t8",
+"q": "A friend pays the client $200 a week to live in the spare room. Usual lender view?",
+"o": [
+"Often not counted, so check policy",
+"Counted at 100%",
+"Counted as a bonus",
+"Counted as base pay"
+],
+"hint": "It can end tomorrow.",
+"why": "Boarder income is informal and easy to lose."
+}
+]
+},
+{
+"id": "2-6",
+"title": "Other income",
+"topic": "other",
+"mins": 80,
+"goal": "Use three questions to judge any unusual income.",
+"lesson": [
+{
+"h": "Three questions",
+"p": [
+"For any other income, ask: **Will it continue? Can we prove it? Does the lender accept it?** If one answer is no, do not rely on it."
+]
+},
+{
+"h": "Government payments",
+"p": [
+"Some payments last, such as Age Pension. Others end, such as **Family Tax Benefit** when children grow up. Lenders often set a child age limit, because the loan runs for 30 years. **JobSeeker** is temporary support, so it is normally not counted."
+]
+},
+{
+"h": "Child support received",
+"p": [
+"It can count if there is a formal assessment or agreement, regular payments for some months, and enough years left. Child support **paid** is the opposite. It is an expense."
+]
+},
+{
+"h": "Foreign income",
+"p": [
+"Money earned in another country has two extra risks: the **exchange rate** can move, and it is harder to check. So lenders accept only some currencies and shade it heavily."
+]
+},
+{
+"h": "Investments and pensions",
+"p": [
+"Dividends and interest need tax returns, usually two years. If the client is selling the shares to fund the deposit, that income ends. Do not count it."
+]
+}
+],
+"example": {
+"h": "Three questions on child support",
+"p": [
+"Farah gets **$280 a week** for two children aged **7 and 15**. It is a formal assessment, paid on time for 2 years.",
+"**Will it continue?** For the 7-year-old, yes, about 11 years. For the 15-year-old, only about 3.",
+"**Can we prove it?** Yes: the assessment notice and bank statements.",
+"**Does the lender accept it?** Kurrajong’s training rule: counted for children under **13**.",
+"So only the younger child’s share counts. If the notice splits it evenly: $140 × 52 = **$7,280** a year."
+],
+"check": "Ask how old the children will be in five years. If the payment is gone by then, it cannot hold up a 30-year loan."
+},
+"glossary": [
+[
+"Family Tax Benefit",
+"A government payment to help with the cost of children."
+],
+[
+"Child support",
+"Money one parent pays the other for the care of children."
+],
+[
+"Exchange rate",
+"What one currency is worth in another."
+],
+[
+"Dividend",
+"A share of company profit paid to shareholders."
+],
+[
+"JobSeeker",
+"A government payment while someone looks for work."
+]
+],
+"practice": [
+{
+"id": "2-6-p1",
+"q": "Child support received is $210 a week, fully accepted. Yearly amount?",
+"n": 10920.0,
+"u": "$",
+"calc": "210*52",
+"hint": "× 52.",
+"why": "$210 × 52 = $10,920."
+},
+{
+"id": "2-6-p2",
+"q": "A client earns the equivalent of A$120,000 overseas. The lender counts 70%. Counted?",
+"n": 84000.0,
+"u": "$",
+"calc": "120000*.7",
+"hint": "Take 70%.",
+"why": "$120,000 × 70% = $84,000."
+},
+{
+"id": "2-6-p3",
+"q": "The client pays $600 a month in child support. Where does it go?",
+"o": [
+"Expenses",
+"Income",
+"Savings",
+"Security"
+],
+"hint": "Which way does the money move?",
+"why": "Money going out is an expense, outside HEM."
+},
+{
+"id": "2-6-p4",
+"q": "Which income will most likely still be there in 10 years?",
+"o": [
+"Age Pension",
+"JobSeeker",
+"Child support for a 16-year-old",
+"Parental leave pay"
+],
+"hint": "Will it continue?",
+"why": "The Age Pension is long-term. The others end."
+},
+{
+"id": "2-6-p5",
+"q": "A client is selling $90,000 of shares for the deposit and lists the dividends as income. What is the problem?",
+"o": [
+"The dividends stop when the shares are sold",
+"Dividends are never income",
+"The shares are a debt",
+"Nothing"
+],
+"hint": "You cannot use it twice.",
+"why": "The shares can be the deposit or the income, not both."
+}
+],
+"whys": [
+{
+"id": "2-6-w1",
+"q": "Why are lenders careful with foreign income? Give two reasons.",
+"model": "Because the exchange rate can fall, the same pay can be worth fewer Australian dollars, and it is harder to check an overseas employer and its documents. So lenders accept fewer currencies and count less of it.",
+"checks": [
+"Names the exchange rate",
+"Names the difficulty of checking",
+"Ends with what lenders do"
+]
+},
+{
+"id": "2-6-w2",
+"q": "Why does a child’s age matter when counting child support or family payments?",
+"model": "Because those payments usually stop when the child grows up, but the loan may run for 30 years. If the child is 15, the income ends in about 3 years and the repayment does not, so the lender may not count it.",
+"checks": [
+"Says the payment ends",
+"Compares it with the loan term",
+"Ends with not counting it"
+]
+}
+],
+"cheat": [
+"Will it continue? Can we prove it? Does the lender accept it?",
+"Child support received may be income. Child support paid is an expense.",
+"Check children’s ages against the lender’s limit.",
+"Foreign income: accepted currency, shaded, harder to verify.",
+"Do not count income from something being sold."
+],
+"links": [
+[
+"Services Australia",
+"https://www.servicesaustralia.gov.au"
+]
+],
+"test": [
+{
+"id": "2-6-t1",
+"q": "Child support of $175 a week, accepted in full. Yearly?",
+"n": 9100.0,
+"u": "$",
+"calc": "175*52",
+"hint": "× 52.",
+"why": "$175 × 52 = $9,100."
+},
+{
+"id": "2-6-t2",
+"q": "Family payment of $390 a fortnight, accepted in full. Yearly?",
+"n": 10140.0,
+"u": "$",
+"calc": "390*26",
+"hint": "× 26.",
+"why": "$390 × 26 = $10,140."
+},
+{
+"id": "2-6-t3",
+"q": "Foreign salary equal to A$145,000, counted at 60%. Counted income?",
+"n": 87000.0,
+"u": "$",
+"calc": "145000*.6",
+"hint": "Take 60%.",
+"why": "$145,000 × 60% = $87,000."
+},
+{
+"id": "2-6-t4",
+"q": "Which one fails ‘will it continue’?",
+"o": [
+"Child support for a child aged 17",
+"Permanent salary",
+"Age Pension",
+"Ongoing disability support confirmed as long-term"
+],
+"hint": "Look for an end date.",
+"why": "It will usually end within about a year."
+},
+{
+"id": "2-6-t5",
+"q": "Child support is paid in cash with no agreement. Which question fails?",
+"o": [
+"Can we prove it?",
+"Will it continue?",
+"Is the property insured?",
+"Is the LVR high?"
+],
+"hint": "Where is the paper trail?",
+"why": "With no agreement and no bank record, it cannot be verified."
+},
+{
+"id": "2-6-t6",
+"q": "JobSeeker is listed as income for a 30-year loan. Best response?",
+"o": [
+"Do not count it, because it is temporary",
+"Count it in full",
+"Shade it to 80%",
+"Treat it as savings"
+],
+"hint": "What is it for?",
+"why": "It supports people between jobs."
+},
+{
+"id": "2-6-t7",
+"q": "Pick the proofs you would want for child support received.",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Assessment notice or agreement",
+"Statements showing payments",
+"Children’s dates of birth",
+"The client’s car registration",
+"A credit card statement"
+],
+"hint": "Three help.",
+"why": "They show the amount, that it is paid, and how long it will last."
+},
+{
+"id": "2-6-t8",
+"q": "The exchange rate moves from 0.90 to 0.80. What happens to A$ income from that country’s currency, if A$1 used to buy 0.90?",
+"o": [
+"Foreign pay is worth more A$, which shows how much it can swing",
+"Nothing changes",
+"The client loses the job",
+"The loan gets smaller"
+],
+"hint": "Each A$ now costs less of the foreign money.",
+"why": "It rose this time, but it can just as easily fall. That swing is the risk."
+}
+]
+},
+{
+"id": "2-7",
+"title": "A whole income file",
+"topic": "payg",
+"mins": 90,
+"goal": "Work out a household’s counted income from real-looking documents.",
+"lesson": [
+{
+"h": "Work in this order",
+"p": [
+"**1.** List every income the client claims. **2.** Find the document for each. **3.** Annualise. **4.** Shade by policy. **5.** Add up. **6.** List what does not match."
+]
+},
+{
+"h": "Do not lose anyone",
+"p": [
+"With two applicants, make two columns. A common mistake is to spend all your time on the hard income and then leave the simple salary out of the total."
+]
+},
+{
+"h": "Say what you did not count",
+"p": [
+"A good note says what you left out and why: ‘Second job not counted: only 2 months’ history.’ The assessor then knows you saw it."
+]
+}
+],
+"example": {
+"h": "A clear income note",
+"p": [
+"‘**Applicant 1:** base $84,000, two payslips and YTD support it. Overtime $9,360 a year from YTD, counted at 80% = $7,488.",
+"**Applicant 2:** permanent part-time $41,600, counted in full.",
+"**Not counted:** weekend market stall, no tax return yet.",
+"**Total counted: $133,088.**’"
+],
+"check": "Add the total twice, in two different orders. If they differ, you have a slip."
+},
+"glossary": [
+[
+"Household income",
+"The counted income of all borrowers together."
+],
+[
+"Verified",
+"Checked against a document."
+],
+[
+"Uncounted income",
+"Income you know about but did not use, with the reason noted."
+]
+],
+"practice": [
+{
+"id": "2-7-p1",
+"q": "What is Priya’s yearly base income?",
+"n": 88000.12,
+"u": "$",
+"calc": "3384.62*26",
+"hint": "Her payslip is fortnightly.",
+"why": "$3,384.62 × 26 = $88,000.12, which matches her $88,000 salary."
+},
+{
+"id": "2-7-p2",
+"q": "What is her yearly overtime, before shading?",
+"n": 11700.0,
+"u": "$",
+"calc": "5850/13*26",
+"hint": "Use the overtime YTD and 13 pays.",
+"why": "$5,850 ÷ 13 × 26 = $11,700."
+},
+{
+"id": "2-7-p3",
+"q": "How much overtime counts at Kurrajong’s 80%?",
+"n": 9360.0,
+"u": "$",
+"calc": "11700*.8",
+"hint": "Shade it.",
+"why": "$11,700 × 80% = $9,360."
+},
+{
+"id": "2-7-p4",
+"q": "What is Dev’s yearly casual income from his average?",
+"n": 52000.0,
+"u": "$",
+"calc": "26000/26*52",
+"hint": "YTD ÷ weeks worked × 52.",
+"why": "$26,000 ÷ 26 = $1,000 a week. × 52 = $52,000."
+},
+{
+"id": "2-7-p5",
+"q": "What is the household’s total counted income?",
+"n": 149360.0,
+"u": "$",
+"calc": "88000+9360+52000",
+"hint": "Base, shaded overtime and Dev.",
+"why": "$88,000 + $9,360 + $52,000 = $149,360.",
+"traps": [
+{
+"v": 97360.0,
+"m": "You left Dev out."
+}
+]
+}
+],
+"whys": [
+{
+"id": "2-7-w1",
+"q": "Write a short note on Dev’s income: what you counted, how, and what proves it.",
+"model": "Dev is a casual warehouse worker with 16 months in the job. I used his year-to-date average of $1,000 a week, not his latest pay of $1,310, which gives $52,000 a year. His payslip YTD and employer letter support it, and 16 months meets Kurrajong’s 12-month casual rule.",
+"checks": [
+"States the amount and method",
+"Says why the latest pay was not used",
+"Names a document",
+"Links to the policy rule"
+]
+},
+{
+"id": "2-7-w2",
+"q": "Dev’s delivery-app income was not counted. Why, and how would you explain it to him?",
+"model": "It started only 2 months ago and there is no tax return, so we cannot show that it will continue. I would tell him it does not hurt the application, and that after a longer record and a tax return it may be counted.",
+"checks": [
+"Gives the reason (short history or no proof)",
+"Is kind and clear",
+"Says what would change it"
+]
+}
+],
+"cheat": [
+"List, match, annualise, shade, add, flag.",
+"Two applicants, two columns.",
+"Write down what you did not count, and why.",
+"Check the total twice."
+],
+"links": [
+[
+"ATO",
+"https://www.ato.gov.au"
+]
+],
+"test": [
+{
+"id": "2-7-t1",
+"q": "What is the best first step with a household’s income?",
+"o": [
+"List every income claimed, then find a document for each",
+"Add up the payslips",
+"Shade everything",
+"Call the lender"
+],
+"hint": "Know what you are checking.",
+"why": "A list stops you missing one."
+},
+{
+"id": "2-7-t2",
+"q": "Applicant 1: $79,000 base. Applicant 2: $36,400 permanent part-time. Counted total?",
+"n": 115400.0,
+"u": "$",
+"calc": "79000+36400",
+"hint": "Both count in full.",
+"why": "$79,000 + $36,400 = $115,400."
+},
+{
+"id": "2-7-t3",
+"q": "Base $95,000, bonus $12,000 rising from $10,000. Average, then 80%. Total?",
+"n": 103800.0,
+"u": "$",
+"calc": "95000+11000*.8",
+"hint": "Average the bonus first.",
+"why": "$95,000 + $8,800 = $103,800."
+},
+{
+"id": "2-7-t4",
+"q": "Casual YTD $19,800 after 18 weeks, over 52 weeks. Yearly?",
+"n": 57200.0,
+"u": "$",
+"calc": "19800/18*52",
+"hint": "÷ 18 × 52.",
+"why": "$1,100 × 52 = $57,200."
+},
+{
+"id": "2-7-t5",
+"q": "A second job started 5 weeks ago. What do you write?",
+"o": [
+"Not counted: only 5 weeks of history",
+"Counted in full",
+"Leave it out and say nothing",
+"Counted at 200%"
+],
+"hint": "Show that you saw it.",
+"why": "Say what you left out and why."
+},
+{
+"id": "2-7-t6",
+"q": "Rent $450 a week at 80%. Yearly counted?",
+"n": 18720.0,
+"u": "$",
+"calc": "450*52*.8",
+"hint": "× 52 × 0.8.",
+"why": "$450 × 52 × 80% = $18,720."
+},
+{
+"id": "2-7-t7",
+"q": "Your total is $131,400 one way and $123,400 another way. What now?",
+"o": [
+"Find the slip before going further",
+"Use the higher one",
+"Use the lower one",
+"Average them"
+],
+"hint": "They cannot both be right.",
+"why": "An $8,000 gap means a digit or an item is wrong."
+},
+{
+"id": "2-7-t8",
+"q": "Base pay matches the bank, but the payslip employer name is different from the application. What is this?",
+"o": [
+"A discrepancy to clear up",
+"Proof of fraud",
+"Nothing",
+"A rental issue"
+],
+"hint": "Trading name or something else?",
+"why": "Companies often trade under another name. Confirm it and note it."
+}
+],
+"file": "F3"
+}
+],
+"exam": {
+"id": "2-exam",
+"title": "Income exam",
+"minutes": 45,
+"file": "F4",
+"questions": [
+{
+"id": "2-x1",
+"topic": "payg",
+"q": "Base pay $2,730 a fortnight. Yearly base income?",
+"n": 70980.0,
+"u": "$",
+"calc": "2730*26",
+"hint": "× 26.",
+"why": "$2,730 × 26 = $70,980.",
+"traps": [
+{
+"v": 65520.0,
+"m": "There are 26 fortnights, not 24."
+}
+]
+},
+{
+"id": "2-x2",
+"topic": "payg",
+"q": "YTD $43,400 after 14 fortnights. Full year?",
+"n": 80600.0,
+"u": "$",
+"calc": "43400/14*26",
+"hint": "÷ 14 × 26.",
+"why": "$3,100 × 26 = $80,600."
+},
+{
+"id": "2-x3",
+"topic": "payg",
+"q": "YTD is far below base pay. The client has been there 5 years. What do you ask about first?",
+"o": [
+"Unpaid leave or fewer hours",
+"A bonus",
+"The valuation",
+"The deposit"
+],
+"hint": "What lowers the YTD?",
+"why": "Time off without pay is the usual cause when the start date does not explain it."
+},
+{
+"id": "2-x4",
+"topic": "jobtype",
+"q": "How is permanent part-time income usually treated?",
+"o": [
+"Counted in full for the contracted hours",
+"Shaded to 50%",
+"Not accepted",
+"Counted as casual"
+],
+"hint": "Permanent is the key.",
+"why": "It is ongoing work with paid leave."
+},
+{
+"id": "2-x5",
+"topic": "jobtype",
+"q": "Casual YTD $30,600 after 24 weeks. Yearly over 52 weeks?",
+"n": 66300.0,
+"u": "$",
+"calc": "30600/24*52",
+"hint": "÷ 24 × 52.",
+"why": "$1,275 × 52 = $66,300."
+},
+{
+"id": "2-x6",
+"topic": "variable",
+"q": "Commission fell from $30,000 to $19,000. Which figure do you start from?",
+"o": [
+"$19,000",
+"$30,000",
+"$24,500",
+"$49,000"
+],
+"hint": "Falling means the latest year.",
+"why": "The lower, latest year is the safer guide."
+},
+{
+"id": "2-x7",
+"topic": "variable",
+"q": "Overtime YTD $4,200 after 7 fortnights, at 80%. Counted yearly?",
+"n": 12480.0,
+"u": "$",
+"calc": "4200/7*26*.8",
+"hint": "Annualise, then shade.",
+"why": "$600 × 26 = $15,600. × 80% = $12,480."
+},
+{
+"id": "2-x8",
+"topic": "rent",
+"q": "Rent $595 a week at 80%. Counted a month?",
+"n": 2062.67,
+"u": "$",
+"calc": "595*52*.8/12",
+"hint": "Year, shade, month.",
+"why": "$595 × 52 × 80% ÷ 12 = $2,062.67."
+},
+{
+"id": "2-x9",
+"topic": "other",
+"q": "Which income fails ‘can we prove it’?",
+"o": [
+"Cash child support with no agreement",
+"Salary paid into a bank",
+"Age Pension with a statement",
+"Rent through an agent"
+],
+"hint": "Look for a paper trail.",
+"why": "Cash with no agreement leaves nothing to verify."
+},
+{
+"id": "2-x10",
+"topic": "other",
+"q": "The client pays child support. What is it?",
+"o": [
+"An expense outside HEM",
+"Income",
+"A deposit",
+"A credit card"
+],
+"hint": "Which way does it go?",
+"why": "It is a fixed cost."
+},
+{
+"id": "2-x11",
+"topic": "payg",
+"file": 1,
+"q": "In the file, what is Hamish’s yearly base income?",
+"n": 90000.0,
+"u": "$",
+"calc": "7500*12",
+"hint": "He is paid monthly.",
+"why": "$7,500 × 12 = $90,000."
+},
+{
+"id": "2-x12",
+"topic": "variable",
+"file": 1,
+"q": "What bonus do you start from for Hamish, before shading?",
+"n": 9000.0,
+"u": "$",
+"calc": "9000",
+"hint": "Compare the two years.",
+"why": "The bonus fell from $13,000 to $9,000, so start from $9,000.",
+"traps": [
+{
+"v": 11000.0,
+"m": "You averaged a falling bonus."
+}
+]
+},
+{
+"id": "2-x13",
+"topic": "payg",
+"file": 1,
+"q": "What does Hamish’s base YTD annualise to?",
+"n": 90000.0,
+"u": "$",
+"calc": "45000/6*12",
+"hint": "Six monthly pays.",
+"why": "$45,000 ÷ 6 × 12 = $90,000. It matches his base."
+},
+{
+"id": "2-x14",
+"topic": "payg",
+"file": 1,
+"q": "What is Sofia’s yearly income at her contract hours?",
+"n": 53300.0,
+"u": "$",
+"calc": "41*25*52",
+"hint": "Rate × hours × 52.",
+"why": "$41 × 25 × 52 = $53,300."
+},
+{
+"id": "2-x15",
+"topic": "payg",
+"file": 1,
+"q": "Sofia’s YTD is lower than expected. By how much, after 13 fortnights?",
+"n": 4100.0,
+"u": "$",
+"calc": "41*50*13-22550",
+"hint": "13 full fortnights minus the YTD.",
+"why": "$2,050 × 13 = $26,650. $26,650 − $22,550 = $4,100."
+},
+{
+"id": "2-x16",
+"topic": "rent",
+"file": 1,
+"q": "How much rent is counted a year, using what really arrives in the bank?",
+"n": 20800.0,
+"u": "$",
+"calc": "500*52*.8",
+"hint": "Check the statement, not only the lease.",
+"why": "$500 × 52 × 80% = $20,800.",
+"traps": [
+{
+"v": 22464.0,
+"m": "You used the lease. The bank shows $500 a week."
+}
+]
+},
+{
+"id": "2-x17",
+"topic": "payg",
+"file": 1,
+"q": "Total counted household income at Kurrajong? (Base, bonus at 80%, Sofia, rent from the bank)",
+"n": 171300.0,
+"u": "$",
+"calc": "90000+9000*.8+53300+20800",
+"hint": "Four parts.",
+"why": "$90,000 + $7,200 + $53,300 + $20,800 = $171,300.",
+"traps": [
+{
+"v": 150500.0,
+"m": "You left out the rent."
+},
+{
+"v": 118000.0,
+"m": "You left out Sofia."
+}
+]
+},
+{
+"id": "2-x18",
+"topic": "payg",
+"file": 1,
+"q": "Pick the two things you must ask about.",
+"a": [
+0,
+1
+],
+"o": [
+"Why Sofia’s YTD is low",
+"Why the rent received is less than the lease",
+"Why Hamish is paid monthly",
+"Why Sofia works part-time"
+],
+"hint": "Look for say versus show.",
+"why": "The YTD gap and the rent gap are mismatches. Monthly pay and part-time work are normal."
+}
+]
+},
+"files": {
+"F3": {
+"title": "File 3: Priya and Dev Nair",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Applicants: Priya Nair (33) and Dev Nair (35)",
+"Lender: Kurrajong Bank (invented training lender)"
+],
+"rows": [
+[
+"Priya",
+"Accounts officer, permanent full-time, $88,000 a year plus super"
+],
+[
+"Dev",
+"Warehouse worker, casual, 16 months"
+],
+[
+"Other",
+"Dev: food delivery app, started 2 months ago"
+],
+[
+"Children",
+"One, aged 3"
+]
+],
+"note": "Kurrajong policy: overtime at 80% with a 6-month pattern. Casual: 12 months in the job, use the average."
+},
+{
+"name": "Priya payslip",
+"head": "Lakeside Foods Pty Ltd (fictional)",
+"meta": [
+"Employee: Priya Nair",
+"Pay date 30 December 2026, 13th fortnightly pay of FY 2026–27"
+],
+"table": {
+"cols": [
+"Item",
+"This pay",
+"Year to date"
+],
+"rows": [
+[
+"Base salary",
+"3,384.62",
+"44,000.06"
+],
+[
+"Overtime",
+"420.00",
+"5,850.00"
+],
+[
+"Gross",
+"3,804.62",
+"49,850.06"
+],
+[
+"Employer super",
+"406.15",
+"5,280.01"
+]
+]
+}
+},
+{
+"name": "Dev payslip",
+"head": "Northgate Logistics Pty Ltd (fictional)",
+"meta": [
+"Employee: Dev Nair, casual",
+"Week ending 27 December 2026, 26th week of FY 2026–27"
+],
+"table": {
+"cols": [
+"Item",
+"This week",
+"Year to date"
+],
+"rows": [
+[
+"Ordinary hours",
+"1,310.00",
+"26,000.00"
+],
+[
+"Gross",
+"1,310.00",
+"26,000.00"
+]
+]
+}
+},
+{
+"name": "Employer letter",
+"head": "Northgate Logistics Pty Ltd (fictional)",
+"meta": [
+"21 December 2026"
+],
+"rows": [
+[
+"Employee",
+"Dev Nair"
+],
+[
+"Basis",
+"Casual, since 25 August 2025"
+],
+[
+"Usual hours",
+"28 to 38 a week, depending on orders"
+]
+]
+}
+]
+},
+"F4": {
+"title": "File 4: Hamish Lowe and Sofia Lowe",
+"docs": [
+{
+"name": "Application",
+"head": "Application summary",
+"meta": [
+"Applicants: Hamish Lowe (41) and Sofia Lowe (39)",
+"Lender: Kurrajong Bank (invented training lender)"
+],
+"rows": [
+[
+"Hamish",
+"Sales manager, permanent, $90,000 plus bonus"
+],
+[
+"Sofia",
+"Dental assistant, permanent part-time, 25 hours a week"
+],
+[
+"Rental property",
+"Unit 4, leased at $540 a week"
+],
+[
+"Children",
+"Two, aged 6 and 9"
+]
+],
+"note": "Kurrajong policy: bonus at 80%, two years of proof, latest year if falling. Rent at 80% of rent received."
+},
+{
+"name": "Hamish payslip",
+"head": "Coolabah Building Supplies Pty Ltd (fictional)",
+"meta": [
+"Employee: Hamish Lowe",
+"Pay date 31 December 2026, 6th monthly pay of FY 2026–27"
+],
+"table": {
+"cols": [
+"Item",
+"This month",
+"Year to date"
+],
+"rows": [
+[
+"Base salary",
+"7,500.00",
+"45,000.00"
+],
+[
+"Gross",
+"7,500.00",
+"45,000.00"
+]
+]
+}
+},
+{
+"name": "Bonus letter",
+"head": "Coolabah Building Supplies Pty Ltd (fictional)",
+"meta": [
+"2 September 2026"
+],
+"rows": [
+[
+"Bonus FY 2024–25",
+"$13,000"
+],
+[
+"Bonus FY 2025–26",
+"$9,000"
+]
+]
+},
+{
+"name": "Sofia payslip",
+"head": "Bright Street Dental (fictional)",
+"meta": [
+"Employee: Sofia Lowe, permanent part-time",
+"Pay date 30 December 2026, 13th fortnightly pay of FY 2026–27"
+],
+"table": {
+"cols": [
+"Item",
+"This pay",
+"Year to date"
+],
+"rows": [
+[
+"Ordinary hours (50 × $41.00)",
+"2,050.00",
+"22,550.00"
+],
+[
+"Gross",
+"2,050.00",
+"22,550.00"
+]
+]
+}
+},
+{
+"name": "Rental account",
+"head": "Example Bank (fictional)",
+"meta": [
+"Hamish and Sofia Lowe",
+"December 2026"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"01 Dec",
+"Opening balance",
+"",
+"",
+"2,410.00"
+],
+[
+"04 Dec",
+"RENT UNIT 4",
+"",
+"500.00",
+"2,910.00"
+],
+[
+"11 Dec",
+"RENT UNIT 4",
+"",
+"500.00",
+"3,410.00"
+],
+[
+"15 Dec",
+"STRATA LEVY",
+"620.00",
+"",
+"2,790.00"
+],
+[
+"18 Dec",
+"RENT UNIT 4",
+"",
+"500.00",
+"3,290.00"
+],
+[
+"25 Dec",
+"RENT UNIT 4",
+"",
+"500.00",
+"3,790.00"
+]
+]
+}
+}
+]
+}
+}
+}

@@ -1,0 +1,2028 @@
+{
+"id": 7,
+"title": "Compliance",
+"intro": "The law behind every file: what you must ask, give, write and keep.",
+"chapters": [
+{
+"id": "7-1",
+"title": "Responsible lending",
+"topic": "nccp",
+"mins": 75,
+"goal": "Explain the three steps, and what makes a loan unsuitable.",
+"lesson": [
+{
+"h": "The law",
+"p": [
+"The **National Consumer Credit Protection Act** (NCCP) covers credit for people, such as home loans and credit cards. You work under an **Australian credit licence**, your own or your licensee’s. ASIC is the regulator."
+]
+},
+{
+"h": "Three steps",
+"p": [
+"**1. Ask** about the client’s goals and finances. **2. Verify** what they told you. **3. Assess** if the loan is **not unsuitable**.",
+"Step 2 is the one people skip. Asking is not enough."
+]
+},
+{
+"h": "What makes a loan unsuitable",
+"p": [
+"Either: the client could not repay, or only with **substantial hardship**. Or: the loan does not meet their **needs and goals**. One is enough."
+]
+},
+{
+"h": "Look ahead",
+"p": [
+"You must think about changes you can **foresee**: a baby coming, retirement, a contract ending. ‘It works today’ is not the test."
+]
+},
+{
+"h": "Substantial hardship",
+"p": [
+"For example, having to sell the family home to keep up, or going without basics. A client’s promise to ‘eat less’ is not a plan."
+]
+}
+],
+"example": {
+"h": "A loan that passes the calculator",
+"p": [
+"Gail is **63**. She wants a 30-year loan and passes serviceability on her salary. She plans to retire at **67**.",
+"**Ask:** how will you repay after 67? She says: ‘I will downsize.’ **Verify:** her home is worth $900,000 and the loan is $280,000.",
+"**Assess:** selling a larger home is a real plan **if** she wants that and the numbers work. Write down the plan, her words and the evidence."
+],
+"check": "‘Not unsuitable’ has two parts: can she afford it, and does it meet her needs? Check both."
+},
+"glossary": [
+[
+"NCCP",
+"National Consumer Credit Protection Act: the law on consumer credit."
+],
+[
+"Not unsuitable",
+"The legal test: affordable without hardship, and meets the client’s needs."
+],
+[
+"Substantial hardship",
+"Serious difficulty, such as losing the home or going without basics."
+],
+[
+"ASIC",
+"The regulator for credit, financial services and companies."
+],
+[
+"Credit licence",
+"Permission from ASIC to work in credit."
+],
+[
+"Foreseeable",
+"Something you could reasonably expect."
+]
+],
+"practice": [
+{
+"id": "7-1-p1",
+"q": "You asked about income and the client told you. Which step is still missing before you assess?",
+"o": [
+"Verify",
+"Settle",
+"Value",
+"Insure"
+],
+"hint": "Ask, then…?",
+"why": "You must take reasonable steps to check it."
+},
+{
+"id": "7-1-p2",
+"q": "A client can afford the loan, but wants to sell in 2 years and it has a 5-year fixed rate. Is it suitable?",
+"o": [
+"Likely unsuitable, because it does not meet their goals",
+"Yes, because it is affordable",
+"Yes, if the rate is low",
+"It cannot be assessed"
+],
+"hint": "Two parts to the test.",
+"why": "Break costs clash with the plan to sell."
+},
+{
+"id": "7-1-p3",
+"q": "A couple expects a baby in 4 months, with unpaid leave planned. What must you do?",
+"o": [
+"Test the budget for the leave period",
+"Ignore it",
+"Decline them",
+"Wait for the birth"
+],
+"hint": "Foreseeable change.",
+"why": "You know it is coming, so include it."
+},
+{
+"id": "7-1-p4",
+"q": "Which is substantial hardship?",
+"o": [
+"Selling the family home to make repayments",
+"Buying fewer coffees",
+"Changing phone plans",
+"Holidaying closer to home"
+],
+"hint": "Serious or small?",
+"why": "Losing the home is serious."
+}
+],
+"whys": [
+{
+"id": "7-1-w1",
+"q": "Why is ‘asking’ not enough under responsible lending?",
+"model": "Because clients can forget or leave things out, the answers may be wrong. If you do not check them against documents, you could recommend a loan that the client cannot afford. So the law expects reasonable steps to verify.",
+"checks": [
+"Says answers may be wrong",
+"Says checking uses documents",
+"Ends with harm or the law"
+]
+},
+{
+"id": "7-1-w2",
+"q": "A 60-year-old wants a 25-year loan. Why must you ask about retirement?",
+"model": "Because their income may drop long before the loan ends. That is a change you can foresee, so you need a real plan, such as super, downsizing or extra repayments, and you must write it down.",
+"checks": [
+"Says income may drop",
+"Says it is foreseeable",
+"Names a plan and a record"
+]
+}
+],
+"cheat": [
+"Ask, verify, assess.",
+"Unsuitable = cannot repay without hardship, or does not meet needs.",
+"Look ahead: baby, retirement, contract end.",
+"Write the plan and keep the evidence."
+],
+"links": [
+[
+"ASIC: Responsible lending",
+"https://www.asic.gov.au/responsiblelending"
+],
+[
+"Moneysmart",
+"https://moneysmart.gov.au"
+]
+],
+"test": [
+{
+"id": "7-1-t1",
+"q": "Put the steps in order.",
+"o": [
+"Ask, verify, assess",
+"Assess, ask, verify",
+"Verify, assess, ask",
+"Settle, ask, assess"
+],
+"hint": "You cannot check before you ask.",
+"why": "Ask, then verify, then assess."
+},
+{
+"id": "7-1-t2",
+"q": "Who regulates consumer credit?",
+"o": [
+"ASIC",
+"APRA",
+"AFCA",
+"The RBA"
+],
+"hint": "Conduct and licences.",
+"why": "ASIC regulates credit. APRA supervises banks."
+},
+{
+"id": "7-1-t3",
+"q": "How many reasons are needed for a loan to be unsuitable?",
+"o": [
+"One",
+"Two",
+"Three",
+"All of them"
+],
+"hint": "Either, or.",
+"why": "Hardship or not meeting needs: one is enough."
+},
+{
+"id": "7-1-t4",
+"q": "A contract worker’s contract ends in 5 months. What is this?",
+"o": [
+"A foreseeable change to ask about",
+"Irrelevant",
+"A reason to lie",
+"A valuation point"
+],
+"hint": "Can you see it coming?",
+"why": "You need to know if it will be renewed."
+},
+{
+"id": "7-1-t5",
+"q": "‘I will just skip groceries some weeks.’ What does it tell you?",
+"o": [
+"The loan would cause hardship",
+"The client is careful",
+"It passes",
+"HEM is too high"
+],
+"hint": "Going without basics.",
+"why": "That is a sign of substantial hardship."
+},
+{
+"id": "7-1-t6",
+"q": "The client passes the calculator. Is the loan automatically suitable?",
+"o": [
+"No, it must also meet their needs and goals",
+"Yes",
+"Yes, if LMI is paid",
+"Only for investors"
+],
+"hint": "Two parts.",
+"why": "Affordability is half of the test."
+},
+{
+"id": "7-1-t7",
+"q": "Which are reasonable steps to verify income?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Payslips",
+"Bank statements",
+"Calling the employer or getting a letter",
+"Asking twice",
+"Trusting your feeling"
+],
+"hint": "Evidence.",
+"why": "Three are independent evidence."
+},
+{
+"id": "7-1-t8",
+"q": "Why write down a retirement plan in the client’s own words?",
+"o": [
+"It shows you asked and what the answer was",
+"It is polite",
+"It makes the note longer",
+"It replaces evidence"
+],
+"hint": "Proof later.",
+"why": "A record shows your assessment was reasonable."
+}
+]
+},
+{
+"id": "7-2",
+"title": "Best interests duty",
+"topic": "bid",
+"mins": 75,
+"goal": "Recommend what is best for the client, and be able to show why.",
+"lesson": [
+{
+"h": "A higher duty",
+"p": [
+"Since 1 January 2021 mortgage brokers must act in the client’s **best interests**. Responsible lending asks: is it **not unsuitable**? Best interests asks: is it **right for them**, compared with the other options?"
+]
+},
+{
+"h": "Conflicts",
+"p": [
+"If your interests and the client’s clash, **theirs come first**. This is the **conflict priority rule**. Commission, a free lunch or a lender you like are never reasons."
+]
+},
+{
+"h": "Best is not always cheapest",
+"p": [
+"A slightly higher rate with an **offset account** may cost less for a client with savings. A faster lender may be best when finance is due on Friday. Price matters a lot, but so do features, speed and policy."
+]
+},
+{
+"h": "Show your work",
+"p": [
+"Write down: what the client wanted, which options you compared, why this one won and what its downsides are. If a cheaper loan was available, say why it was not recommended."
+]
+},
+{
+"h": "What ASIC found",
+"p": [
+"ASIC reviewed eight large aggregator groups and published its report in October 2026. It said brokers need to do better at **showing** how advice is in the client’s best interests. Your notes are that proof."
+]
+}
+],
+"example": {
+"h": "The offset sum",
+"p": [
+"Loan **$500,000**. Savings **$60,000** that stay in the bank.",
+"Loan A: **6.20%**, no offset. Interest a year: $500,000 × 6.20% = **$31,000**.",
+"Loan B: **6.35%** with offset. Interest is charged on $500,000 − $60,000 = $440,000: × 6.35% = **$27,940**.",
+"B costs less by **$3,060** a year, before fees, even with a higher rate."
+],
+"check": "‘Why not the cheapest?’ If your note cannot answer that, it is not finished."
+},
+"glossary": [
+[
+"Best interests duty",
+"The duty to act in the client’s best interests."
+],
+[
+"Conflict of interest",
+"When what is good for you may not be good for the client."
+],
+[
+"Conflict priority rule",
+"The client’s interests come first."
+],
+[
+"Offset account",
+"A bank account whose balance reduces the loan amount that interest is charged on."
+],
+[
+"Commission",
+"Money a lender pays the broker."
+]
+],
+"practice": [
+{
+"id": "7-2-p1",
+"q": "Loan $450,000, offset $40,000, rate 6.4%. Yearly interest?",
+"n": 26240.0,
+"u": "$",
+"calc": "410000*.064",
+"hint": "Charge interest on loan minus offset.",
+"why": "$410,000 × 6.4% = $26,240.",
+"traps": [
+{
+"v": 28800.0,
+"m": "The offset lowers the amount that interest is charged on."
+}
+]
+},
+{
+"id": "7-2-p2",
+"q": "The same loan at 6.2% with no offset. Yearly interest?",
+"n": 27900.0,
+"u": "$",
+"calc": "450000*.062",
+"hint": "On the full loan.",
+"why": "$450,000 × 6.2% = $27,900."
+},
+{
+"id": "7-2-p3",
+"q": "Which loan costs less in interest, and by how much?",
+"o": [
+"The offset loan, by $1,660",
+"The no-offset loan, by $1,660",
+"They are equal",
+"The offset loan, by $900"
+],
+"hint": "Subtract the two.",
+"why": "$27,900 − $26,240 = $1,660."
+},
+{
+"id": "7-2-p4",
+"q": "Lender X pays you more commission. Lender Y is better for the client. What do you do?",
+"o": [
+"Recommend Y",
+"Recommend X",
+"Split the loan",
+"Let a coin decide"
+],
+"hint": "Whose interests?",
+"why": "The client’s interests come first."
+}
+],
+"whys": [
+{
+"id": "7-2-w1",
+"q": "Why is best interests a higher duty than responsible lending?",
+"model": "Because a loan can be affordable and meet basic needs, and still be worse than another option. Responsible lending stops a bad loan, while best interests asks you to compare and recommend what is right for this client.",
+"checks": [
+"Says what responsible lending does",
+"Says best interests compares options",
+"Gives the difference"
+]
+},
+{
+"id": "7-2-w2",
+"q": "Why must you record why a cheaper loan was not chosen?",
+"model": "Because someone checking the file later will see the lower rate and ask. Without a reason it looks like a conflict of interest. With a reason, such as an offset or a policy fit, the note shows the client came first.",
+"checks": [
+"Says it will be questioned",
+"Mentions conflict",
+"Gives an example reason"
+]
+}
+],
+"cheat": [
+"Client first, always.",
+"Best = price, features, speed and policy, for this client.",
+"Offset: interest on loan minus offset balance.",
+"Record options, reason and downsides.",
+"Commission is never a reason."
+],
+"links": [
+[
+"ASIC: RG 273 Best interests duty",
+"https://asic.gov.au/regulatory-resources/find-a-document/regulatory-guides/rg-273-mortgage-brokers-best-interests-duty/"
+],
+[
+"ASIC: 2026 review of brokers’ best interests practices",
+"https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-240mr-asic-review-finds-room-for-improvement-in-mortgage-brokers-best-interests-duty-practices"
+]
+],
+"test": [
+{
+"id": "7-2-t1",
+"q": "Loan $600,000, offset $90,000, rate 6.3%. Yearly interest?",
+"n": 32130.0,
+"u": "$",
+"calc": "510000*.063",
+"hint": "Loan minus offset.",
+"why": "$510,000 × 6.3% = $32,130."
+},
+{
+"id": "7-2-t2",
+"q": "A client has no savings and never will. Is paying more for an offset in their best interests?",
+"o": [
+"Probably not",
+"Yes, always",
+"Yes, offsets are free",
+"It does not matter"
+],
+"hint": "Who benefits?",
+"why": "With nothing in it, an offset gives no benefit."
+},
+{
+"id": "7-2-t3",
+"q": "Finance is due in 3 days. Lender A is cheaper but takes 12 days. What is reasonable?",
+"o": [
+"Recommend the faster lender and record why",
+"Choose A and miss the date",
+"Tell no one",
+"Ask the seller to lend"
+],
+"hint": "The client’s real need.",
+"why": "Missing the date could cost them the home."
+},
+{
+"id": "7-2-t4",
+"q": "Which is a conflict of interest?",
+"o": [
+"A lender offers you a holiday for more loans",
+"The client likes blue",
+"The rate is fixed",
+"A valuation is late"
+],
+"hint": "What could sway you?",
+"why": "A reward could influence advice."
+},
+{
+"id": "7-2-t5",
+"q": "What four things belong in a recommendation note?",
+"o": [
+"Goals, options compared, reason, downsides",
+"Name, age, star sign, car",
+"Rate only",
+"Commission, bonus, target, rank"
+],
+"hint": "Show your work.",
+"why": "They show how you decided."
+},
+{
+"id": "7-2-t6",
+"q": "A refinance saves $30 a month, costs $1,400, and the client may sell in 2 years. Best interests?",
+"o": [
+"Not in their interests. It takes about 47 months to recover",
+"Yes, any saving is good",
+"Yes, because of commission",
+"Only on a fixed rate"
+],
+"hint": "Costs ÷ saving.",
+"why": "$1,400 ÷ $30 is about 47 months, longer than 24."
+},
+{
+"id": "7-2-t7",
+"q": "What did ASIC’s October 2026 review say brokers should improve?",
+"o": [
+"Showing how advice is in the client’s best interests",
+"Typing speed",
+"Office size",
+"Selling insurance"
+],
+"hint": "Evidence.",
+"why": "Better records and reasons were needed."
+},
+{
+"id": "7-2-t8",
+"q": "The client insists on a loan you do not think is best. What do you do?",
+"o": [
+"Explain why, record their choice and reasons, and check it is not unsuitable",
+"Refuse to talk",
+"Say nothing",
+"Change their form"
+],
+"hint": "Their choice, your advice.",
+"why": "Advise clearly and keep a record."
+}
+]
+},
+{
+"id": "7-3",
+"title": "The fact find and goals",
+"topic": "rno",
+"mins": 80,
+"goal": "Ask good questions, and write goals that are specific.",
+"lesson": [
+{
+"h": "Requirements and objectives",
+"p": [
+"**R&O** means requirements and objectives: what the client needs and why. Weak: ‘Wants a good rate.’ Strong: ‘Wants a repayment that will not change, because one income stops in June when the baby arrives.’"
+]
+},
+{
+"h": "Ask, then ask why",
+"p": [
+"The first answer is rarely the real one. ‘I want the cheapest rate.’ Why? ‘Because money is tight.’ Then ask: is the lowest rate, the lowest repayment or certainty most important?"
+]
+},
+{
+"h": "Cover these",
+"p": [
+"Purpose. Loan amount and term. Fixed or variable. P&I or interest only, **and why**. Features. Plans for the next 5 years. What worries them most."
+]
+},
+{
+"h": "When goals clash",
+"p": [
+"A client wants ‘the cheapest loan’ and ‘to fix for 5 years’ and ‘to pay extra every month’. Fixed loans often limit extra repayments. Say so. Ask what matters most. Write the answer."
+]
+},
+{
+"h": "Interest only needs a reason",
+"p": [
+"Good reasons: a short building period, or an investor’s plan. ‘To make it affordable’ is a warning, because repayments will jump later."
+]
+}
+],
+"example": {
+"h": "From weak to strong",
+"p": [
+"**Weak:** ‘Client wants to refinance for a better deal.’",
+"Follow-up questions: What does better mean? What is the repayment now? How long will you stay?",
+"**Strong:** ‘Clients want to cut the repayment by about $200 a month, because childcare starts in March. They plan to stay at least 7 years, and want to keep paying $100 extra a month.’"
+],
+"check": "Could this note belong to any client? If yes, it is too general."
+},
+"glossary": [
+[
+"Requirements and objectives",
+"What the client needs and wants from the loan, and why."
+],
+[
+"Fact find",
+"The record of the client’s goals and finances."
+],
+[
+"Extra repayment",
+"Paying more than the minimum."
+],
+[
+"Redraw",
+"Taking back extra money already paid into a loan."
+]
+],
+"practice": [
+{
+"id": "7-3-p1",
+"q": "Which R&O is strongest?",
+"o": [
+"‘Wants to keep $30,000 available for IVF next year, so needs an offset or redraw.’",
+"‘Wants a good loan.’",
+"‘Wants a low rate.’",
+"‘Refinance.’"
+],
+"hint": "Specific, with a reason.",
+"why": "It has an amount, a reason and a feature."
+},
+{
+"id": "7-3-p2",
+"q": "A client wants interest only ‘to make it affordable’. What is your concern?",
+"o": [
+"They may not afford the higher repayment later",
+"None",
+"The rate is too low",
+"The valuation"
+],
+"hint": "What happens in year 6?",
+"why": "If P&I is not affordable, the loan may be unsuitable."
+},
+{
+"id": "7-3-p3",
+"q": "‘I want the cheapest.’ Best follow-up?",
+"o": [
+"‘What would a lower repayment help you do?’",
+"‘Okay.’",
+"‘Everyone says that.’",
+"‘How much do you earn?’"
+],
+"hint": "Find the why.",
+"why": "It opens up the real goal."
+},
+{
+"id": "7-3-p4",
+"q": "A client wants to fix 100% and also pay $2,000 extra a month. What do you explain?",
+"o": [
+"Many fixed loans limit extra repayments, so a split may suit",
+"Nothing",
+"Fixed is always better",
+"Extra repayments are illegal"
+],
+"hint": "Two goals clash.",
+"why": "A split gives certainty and flexibility."
+}
+],
+"whys": [
+{
+"id": "7-3-w1",
+"q": "Why is ‘wants a better deal’ not good enough?",
+"model": "Because it could mean a lower rate, a lower repayment, more features or cash out. If you do not know which, you cannot show that the loan you chose meets their needs, so the recommendation has nothing to stand on.",
+"checks": [
+"Says it has many meanings",
+"Says what you cannot show",
+"Ends with the effect on the recommendation"
+]
+},
+{
+"id": "7-3-w2",
+"q": "Why ask what a client plans to do in the next five years?",
+"model": "Because plans such as selling, having a baby or changing jobs decide which loan fits. A fixed rate could bring break costs if they sell, so knowing the plan early prevents a loan that hurts them later.",
+"checks": [
+"Names a plan",
+"Links it to a loan feature",
+"Ends with avoiding harm"
+]
+}
+],
+"cheat": [
+"Goal + number + reason.",
+"Ask why at least twice.",
+"Ask about the next 5 years.",
+"Clashing goals? Ask which matters most, and write it.",
+"Interest only needs a real reason."
+],
+"links": [
+[
+"ASIC: RG 273",
+"https://asic.gov.au/regulatory-resources/find-a-document/regulatory-guides/rg-273-mortgage-brokers-best-interests-duty/"
+]
+],
+"test": [
+{
+"id": "7-3-t1",
+"q": "What makes an R&O strong?",
+"o": [
+"It is specific and gives a reason",
+"It is long",
+"It uses technical words",
+"It fits every client"
+],
+"hint": "Goal, number, reason.",
+"why": "Specific notes support the advice."
+},
+{
+"id": "7-3-t2",
+"q": "‘Cash out $50,000.’ What is missing?",
+"o": [
+"The purpose",
+"The client’s height",
+"The postcode of the bank",
+"Nothing"
+],
+"hint": "For what?",
+"why": "Purpose matters to the lender and to the advice."
+},
+{
+"id": "7-3-t3",
+"q": "The client plans to sell in 18 months. Which loan clashes?",
+"o": [
+"3-year fixed",
+"Variable",
+"A loan with offset",
+"P&I variable"
+],
+"hint": "Break costs.",
+"why": "Selling during the fixed term may cost money."
+},
+{
+"id": "7-3-t4",
+"q": "Which goal fits an offset account?",
+"o": [
+"‘Keep savings handy and still cut interest’",
+"‘Lowest rate, no savings’",
+"‘Never change the repayment’",
+"‘Borrow from family’"
+],
+"hint": "Savings sitting beside the loan.",
+"why": "An offset rewards money kept in the account."
+},
+{
+"id": "7-3-t5",
+"q": "Which questions belong in every fact find?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"What are your plans for the next few years?",
+"What worries you most?",
+"Why do you want this loan type?",
+"What is your favourite film?",
+"Who did you vote for?"
+],
+"hint": "Three shape the loan.",
+"why": "The others have nothing to do with credit."
+},
+{
+"id": "7-3-t6",
+"q": "The note says ‘wants stability’. The loan is 100% variable. What is the problem?",
+"o": [
+"The recommendation does not match the goal",
+"The rate is high",
+"No problem",
+"The LVR"
+],
+"hint": "Compare them.",
+"why": "A variable repayment can move."
+},
+{
+"id": "7-3-t7",
+"q": "A couple disagrees: one wants fixed, one wants flexible. What do you do?",
+"o": [
+"Explain options, such as a split, and record what they agree",
+"Choose for them",
+"Ignore one",
+"Ask the lender"
+],
+"hint": "Both are clients.",
+"why": "Both voices matter."
+},
+{
+"id": "7-3-t8",
+"q": "When should you write down the goals?",
+"o": [
+"During or straight after the talk",
+"A month later",
+"After settlement",
+"Never"
+],
+"hint": "Memory fades.",
+"why": "Notes made at the time are more reliable."
+}
+]
+},
+{
+"id": "7-4",
+"title": "Credit Guide and Preliminary Assessment",
+"topic": "papers",
+"mins": 75,
+"goal": "Give the right document at the right time.",
+"lesson": [
+{
+"h": "Two documents, two subjects",
+"p": [
+"**Credit Guide:** about **us**. Who we are, licence number, fees, commissions, main lenders, how to complain, and the client’s right to ask for the assessment.",
+"**Preliminary Assessment (PA):** about **them**. Goals, finances, checks made, and why the loan is not unsuitable."
+]
+},
+{
+"h": "Timing",
+"p": [
+"Give the **Credit Guide** as soon as it is clear you are likely to help. Finish the **PA** **before** you recommend or apply. A PA dated after submission is a serious problem."
+]
+},
+{
+"h": "The client can ask for the PA",
+"p": [
+"It is free. If they ask within 2 years, it is generally due within **7 business days**. Later, up to 7 years, it is generally **21 business days**. The law sets this, not the client or the broker."
+]
+},
+{
+"h": "Complaints",
+"p": [
+"First, **internal dispute resolution**: the client complains to the business. If that does not fix it, they can go to **AFCA**, the Australian Financial Complaints Authority. It is free for them."
+]
+}
+],
+"example": {
+"h": "A timeline that works",
+"p": [
+"**3 March:** first call, Credit Guide emailed. **10 March:** fact find. **18 March:** documents checked. **20 March:** PA finished. **21 March:** recommendation. **22 March:** application sent.",
+"Change one date: PA finished on **24 March**. Now it was made after the application. It looks like paperwork done to fill a gap."
+],
+"check": "Read the dates in order. Guide, fact find, checks, PA, recommendation, application."
+},
+"glossary": [
+[
+"Preliminary Assessment",
+"The written record of why the loan is not unsuitable."
+],
+[
+"Internal dispute resolution",
+"The business’s own complaints process."
+],
+[
+"AFCA",
+"The free, independent body for complaints about financial firms."
+],
+[
+"Business day",
+"Monday to Friday, without public holidays."
+]
+],
+"practice": [
+{
+"id": "7-4-p1",
+"q": "Which document lists commissions?",
+"o": [
+"Credit Guide",
+"Preliminary Assessment",
+"Loan contract",
+"Valuation"
+],
+"hint": "About us.",
+"why": "The Credit Guide covers fees and commissions."
+},
+{
+"id": "7-4-p2",
+"q": "Which document explains why the loan suits this client?",
+"o": [
+"Preliminary Assessment",
+"Credit Guide",
+"Payslip",
+"Contract of sale"
+],
+"hint": "About them.",
+"why": "The PA holds the assessment."
+},
+{
+"id": "7-4-p3",
+"q": "Application 5 May. PA dated 9 May. What is wrong?",
+"o": [
+"The PA was made after applying",
+"The application is late",
+"Nothing",
+"The guide is missing"
+],
+"hint": "Order of dates.",
+"why": "The assessment must come first."
+},
+{
+"id": "7-4-p4",
+"q": "A client asks for a copy of the PA 5 months after the advice. How long do you generally have?",
+"o": [
+"7 business days",
+"21 business days",
+"2 years",
+"As long as you like"
+],
+"hint": "Within 2 years.",
+"why": "A request within 2 years is generally due in 7 business days."
+}
+],
+"whys": [
+{
+"id": "7-4-w1",
+"q": "Why does the Credit Guide come early, before any advice?",
+"model": "Because the client should know who they are dealing with, what it costs and how you are paid before they rely on you. If they learn about commission only at the end, they cannot judge the advice fairly.",
+"checks": [
+"Names what the client learns",
+"Says before they rely on you",
+"Ends with fair choice"
+]
+},
+{
+"id": "7-4-w2",
+"q": "Why is a PA dated after the application a serious problem?",
+"model": "Because the law wants the check done before you help the client apply. A later date suggests nobody tested the loan first, so the client may have been put into something unsuitable, and the file cannot prove otherwise.",
+"checks": [
+"Says it must come first",
+"Says what a late date suggests",
+"Ends with no proof"
+]
+}
+],
+"cheat": [
+"Guide = us, early. PA = them, before advice and applying.",
+"PA copy: 7 business days if within 2 years, 21 after that.",
+"Complaint: the business first, then AFCA.",
+"Check dates in order."
+],
+"links": [
+[
+"ASIC: disclosure overview",
+"https://asic.gov.au/regulatory-resources/credit/responsible-lending/responsible-lending-disclosure-obligations-overview-for-credit-licensees-and-representatives/"
+],
+[
+"AFCA",
+"https://www.afca.org.au"
+]
+],
+"test": [
+{
+"id": "7-4-t1",
+"q": "When do you give the Credit Guide?",
+"o": [
+"As soon as it is clear you are likely to help",
+"At settlement",
+"After approval",
+"Only if asked"
+],
+"hint": "Early.",
+"why": "Before the client relies on your help."
+},
+{
+"id": "7-4-t2",
+"q": "A client complains and you cannot fix it. Where can they go?",
+"o": [
+"AFCA",
+"APRA",
+"The RBA",
+"The valuer"
+],
+"hint": "Free and independent.",
+"why": "AFCA handles complaints about financial firms."
+},
+{
+"id": "7-4-t3",
+"q": "What does a PA copy cost the client?",
+"o": [
+"Nothing",
+"$50",
+"1% of the loan",
+"A commission"
+],
+"hint": "It is their right.",
+"why": "It must be free."
+},
+{
+"id": "7-4-t4",
+"q": "What belongs in a PA?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"The client’s goals",
+"Their income, costs and debts",
+"Why the loan is not unsuitable",
+"Your commission target",
+"The lender’s share price"
+],
+"hint": "About the client.",
+"why": "Three describe the client and the test."
+},
+{
+"id": "7-4-t5",
+"q": "A request comes 4 years after the advice. How long do you generally have?",
+"o": [
+"21 business days",
+"7 business days",
+"24 hours",
+"No need to give it"
+],
+"hint": "After 2 years.",
+"why": "It is the longer period, up to 7 years."
+},
+{
+"id": "7-4-t6",
+"q": "Which order is right?",
+"o": [
+"Credit Guide, fact find, PA, application",
+"Application, PA, guide",
+"PA, guide, fact find",
+"Fact find, application, guide"
+],
+"hint": "Us, them, then the lender.",
+"why": "That order protects everyone."
+},
+{
+"id": "7-4-t7",
+"q": "The client’s income changes after the PA but before applying. What do you do?",
+"o": [
+"Update the PA and re-check the loan",
+"Nothing",
+"Delete the PA",
+"Tell them to hide it"
+],
+"hint": "Still true?",
+"why": "The assessment must reflect the real position."
+},
+{
+"id": "7-4-t8",
+"q": "Who sets the deadline for giving a copy of the PA?",
+"o": [
+"The law",
+"The client",
+"The BDM",
+"The analyst"
+],
+"hint": "Not a person.",
+"why": "It is set by law."
+}
+]
+},
+{
+"id": "7-5",
+"title": "Records and audits",
+"topic": "records",
+"mins": 75,
+"goal": "Write notes that still make sense in seven years.",
+"lesson": [
+{
+"h": "If it is not written, it did not happen",
+"p": [
+"Keep records for at least **7 years**. An auditor or AFCA will not remember your good intentions. They will read the file."
+]
+},
+{
+"h": "What auditors look for",
+"p": [
+"Dates in the right order. Goals that are specific. Evidence for each figure. A reason for the lender. An answer for each red flag. No blank fields."
+]
+},
+{
+"h": "A good file note",
+"p": [
+"**Who, when, what was asked, what was answered, what you did.** One short paragraph, written the same day."
+]
+},
+{
+"h": "Never fix the past",
+"p": [
+"If you forgot a note, write it now with **today’s date** and say so: ‘Late note, written 4 June, about the call on 28 May.’ Never backdate."
+]
+},
+{
+"h": "Privacy",
+"p": [
+"Store ID and statements safely. Send them through secure portals, not personal email. Collect only what you need. If information leaks, tell your licensee at once."
+]
+}
+],
+"example": {
+"h": "A note that holds up",
+"p": [
+"‘**12 Jan 2027, call with Tess Kelly, 4:10 pm.** Asked about $165 to Silverline Finance on 8 Dec. She said it is a fridge loan, $640 left. Asked for a statement. She will pay it out from savings. Added to debts for now. Will become a condition. MP’",
+"Compare: ‘Spoke to client re loan, all good.’"
+],
+"check": "Could a stranger act on your note in two years? That is the standard."
+},
+"glossary": [
+[
+"Audit",
+"A check of files against the rules."
+],
+[
+"File note",
+"A short, dated record of a talk or decision."
+],
+[
+"Backdate",
+"Put a false earlier date on something. Never do it."
+],
+[
+"Data breach",
+"Private information is lost or seen by the wrong person."
+]
+],
+"practice": [
+{
+"id": "7-5-p1",
+"q": "Which is the best file note?",
+"o": [
+"‘4 Feb, call. Asked about 2 enquiries in Dec. Client compared car loans, none taken. Email saved.’",
+"‘Talked. Fine.’",
+"‘Enquiries okay.’",
+"‘Client is honest.’"
+],
+"hint": "Who, when, asked, answered, did.",
+"why": "It has a date, question, answer and proof."
+},
+{
+"id": "7-5-p2",
+"q": "You forgot to write a note last week. What do you do?",
+"o": [
+"Write it today, dated today, and say it is late",
+"Backdate it",
+"Leave it out",
+"Ask the client to write it"
+],
+"hint": "Honest date.",
+"why": "A late note is fine. A false date is not."
+},
+{
+"id": "7-5-p3",
+"q": "The file says ‘Lender chosen: best fit’. What will an auditor ask?",
+"o": [
+"Best fit for what, and compared with which others?",
+"Nothing",
+"What is the logo?",
+"Who is the CEO?"
+],
+"hint": "Reason and options.",
+"why": "It gives no reason or comparison."
+},
+{
+"id": "7-5-p4",
+"q": "You email a client’s passport to the wrong person. First step?",
+"o": [
+"Tell your licensee straight away",
+"Hope it is fine",
+"Delete your sent mail and say nothing",
+"Blame the client"
+],
+"hint": "Data breach.",
+"why": "Quick reporting limits the harm."
+}
+],
+"whys": [
+{
+"id": "7-5-w1",
+"q": "Why does a generic goal such as ‘wants a competitive rate’ fail an audit?",
+"model": "Because it could be on any file, it does not show that anyone asked this client what they need. Without a specific goal, the auditor cannot see why this loan was right, so the recommendation looks unsupported.",
+"checks": [
+"Says it could fit anyone",
+"Says it does not prove you asked",
+"Ends with an unsupported recommendation"
+]
+},
+{
+"id": "7-5-w2",
+"q": "Why must you never backdate a note?",
+"model": "Because it makes a false record. Even if the facts are true, the wrong date misleads the reader, and if it is found, nobody will trust the rest of the file. A late note with its real date is honest and still useful.",
+"checks": [
+"Says it is false",
+"Says trust in the file is lost",
+"Gives the honest option"
+]
+}
+],
+"cheat": [
+"Keep records for at least 7 years.",
+"Who, when, asked, answered, did.",
+"Late note? Real date, and say it is late.",
+"Every red flag needs a written answer.",
+"Secure portal, not personal email."
+],
+"links": [
+[
+"OAIC: privacy",
+"https://www.oaic.gov.au"
+],
+[
+"ASIC",
+"https://asic.gov.au"
+]
+],
+"test": [
+{
+"id": "7-5-t1",
+"q": "How long should records be kept?",
+"o": [
+"At least 7 years",
+"1 year",
+"2 years",
+"Until settlement"
+],
+"hint": "Longer than most think.",
+"why": "At least seven years."
+},
+{
+"id": "7-5-t2",
+"q": "What does a good file note include?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"Date",
+"What was asked and answered",
+"What you did next",
+"Your mood",
+"The weather"
+],
+"hint": "Useful facts.",
+"why": "Three help the next reader."
+},
+{
+"id": "7-5-t3",
+"q": "A file has an undeclared BNPL debt on the statements and no comment. What will an auditor say?",
+"o": [
+"You missed it, or saw it and did not act",
+"Well done",
+"It is the lender’s job only",
+"It does not matter"
+],
+"hint": "Silence is a finding.",
+"why": "Each red flag needs a note."
+},
+{
+"id": "7-5-t4",
+"q": "The PA is dated two days after submission. What type of finding is it?",
+"o": [
+"Serious",
+"Minor",
+"None",
+"Good practice"
+],
+"hint": "Order of dates.",
+"why": "It suggests no assessment was done first."
+},
+{
+"id": "7-5-t5",
+"q": "A more expensive loan was chosen and no reason was given. What does it look like?",
+"o": [
+"A conflict of interest or poor advice",
+"Good service",
+"A typing error",
+"A discount"
+],
+"hint": "Why not the cheaper one?",
+"why": "Without a reason, it looks as if the client did not come first."
+},
+{
+"id": "7-5-t6",
+"q": "How should a client send you bank statements?",
+"o": [
+"Through a secure portal",
+"On social media",
+"By text to your own phone",
+"On a shared public drive"
+],
+"hint": "Protect their data.",
+"why": "Use secure, approved channels."
+},
+{
+"id": "7-5-t7",
+"q": "A colleague offers to ‘tidy the dates’ before an audit. What do you do?",
+"o": [
+"Refuse and tell your manager or licensee",
+"Agree",
+"Ask for help with yours",
+"Look away"
+],
+"hint": "False records.",
+"why": "Changing dates is dishonest."
+},
+{
+"id": "7-5-t8",
+"q": "Your note says ‘client confirmed’. What is better?",
+"o": [
+"‘Client confirmed by email on 3 March that the Visa is closed. Letter attached.’",
+"‘Client confirmed again’",
+"‘Confirmed!!’",
+"‘Yes’"
+],
+"hint": "How, when, what, proof.",
+"why": "It can be checked."
+}
+]
+},
+{
+"id": "7-6",
+"title": "A compliance case",
+"topic": "records",
+"mins": 90,
+"goal": "Audit a file, and say what must be fixed.",
+"lesson": [
+{
+"h": "Think like an auditor",
+"p": [
+"Start with the **dates**. Then the **goals**. Then ask of each number: what proves it? Then ask of the recommendation: why this one?"
+]
+},
+{
+"h": "Grade your findings",
+"p": [
+"**Serious:** could hurt the client or break the law. **Fix now:** missing but can be done properly. **Improve:** weak wording."
+]
+},
+{
+"h": "What you can fix, and what you cannot",
+"p": [
+"You can add a late note with its real date. You can get a missing document before submission. You cannot make an assessment that was never done appear in the past. That must be reported."
+]
+}
+],
+"example": {
+"h": "Three findings",
+"p": [
+"‘**Serious:** PA dated 14 Feb, application 12 Feb. Report to licensee. **Fix now:** HELP debt on payslip is not in the liabilities. Ask, add, re-run. **Improve:** R&O says ‘good rate’. Call the client and write a specific goal, dated today.’"
+],
+"check": "For every finding: what, how serious, who does what next."
+},
+"glossary": [
+[
+"Remediation",
+"Putting right something that went wrong."
+],
+[
+"Breach",
+"Breaking a rule or law."
+]
+],
+"practice": [
+{
+"id": "7-6-p1",
+"q": "Look at the dates. What is the most serious problem?",
+"o": [
+"The PA is dated after the application",
+"The fact find was on a Monday",
+"The Credit Guide was emailed",
+"The file is new"
+],
+"hint": "Put them in order.",
+"why": "The PA is 21 January and the application was 19 January."
+},
+{
+"id": "7-6-p2",
+"q": "Which goal needs rewriting?",
+"o": [
+"‘Wants a competitive rate and good service’",
+"‘Plans to stay 8 years’",
+"‘Wants to keep $25,000 handy for repairs’",
+"‘Expects unpaid leave from June’"
+],
+"hint": "Which could fit anyone?",
+"why": "It is generic."
+},
+{
+"id": "7-6-p3",
+"q": "What foreseeable change was not tested?",
+"o": [
+"Unpaid leave from June to October",
+"The rate",
+"The postcode",
+"The phone number"
+],
+"hint": "Read the fact find.",
+"why": "Five months on one income should have been tested."
+},
+{
+"id": "7-6-p4",
+"q": "The chosen loan is 6.55%. A cheaper one was 6.30%. On $480,000, what is the yearly interest difference?",
+"n": 1200.0,
+"u": "$",
+"calc": "480000*.0025",
+"hint": "The 0.25% gap.",
+"why": "$480,000 × 0.25% = $1,200. No reason was recorded."
+}
+],
+"whys": [
+{
+"id": "7-6-w1",
+"q": "Write the finding about the more expensive loan.",
+"model": "The client was given a loan at 6.55% when one at 6.30% was compared, a difference of about $1,200 a year. The file has no reason, and the chosen lender pays a higher commission. It looks like a conflict, so the reason must be explained and recorded, or the advice reviewed.",
+"checks": [
+"States the facts and amount",
+"Says no reason is recorded",
+"Mentions conflict",
+"Says what happens next"
+]
+},
+{
+"id": "7-6-w2",
+"q": "What do you do about the late PA, and what must you not do?",
+"model": "I report it to my licensee as a serious finding, because the check should have come first. I do not change the date or make a new PA that looks older. We can review the loan now and write an honest note with today’s date.",
+"checks": [
+"Says report it",
+"Says do not change the date",
+"Gives the honest next step"
+]
+}
+],
+"cheat": [
+"Dates, goals, proof, reason.",
+"Serious, fix now, improve.",
+"What, how serious, who does what next.",
+"You cannot repair the past. You can be honest about it."
+],
+"links": [
+[
+"ASIC: complying with your credit obligations",
+"https://asic.gov.au/regulatory-resources/credit/credit-general-conduct-obligations/faqs-complying-with-your-credit-obligations/"
+]
+],
+"test": [
+{
+"id": "7-6-t1",
+"q": "What do you check first in an audit?",
+"o": [
+"The order of dates",
+"The font",
+"The client’s age",
+"The logo"
+],
+"hint": "Quick and revealing.",
+"why": "Dates show if steps were done in the right order."
+},
+{
+"id": "7-6-t2",
+"q": "Missing payslip, application not yet sent. How do you grade it?",
+"o": [
+"Fix now",
+"Serious breach",
+"Ignore",
+"Improve wording"
+],
+"hint": "Can it still be done properly?",
+"why": "Get it before submission."
+},
+{
+"id": "7-6-t3",
+"q": "The R&O is vague, but the client can still be called. What do you do?",
+"o": [
+"Call, write the real goal, date it today",
+"Invent a goal",
+"Leave it",
+"Backdate it"
+],
+"hint": "Honest repair.",
+"why": "A real conversation with a real date."
+},
+{
+"id": "7-6-t4",
+"q": "Which finding must be reported to the licensee?",
+"o": [
+"An application sent before the assessment",
+"A spelling mistake",
+"A long note",
+"A blue folder"
+],
+"hint": "Law and harm.",
+"why": "It may be a breach."
+},
+{
+"id": "7-6-t5",
+"q": "Two loans on $520,000: 6.10% and 6.45%. Yearly interest difference?",
+"n": 1820.0,
+"u": "$",
+"calc": "520000*.0035",
+"hint": "0.35%.",
+"why": "$520,000 × 0.35% = $1,820."
+},
+{
+"id": "7-6-t6",
+"q": "Living expenses say $2,000. Statements show $3,100. The PA used $2,000. What is the effect?",
+"o": [
+"The assessment may be wrong, so re-run it",
+"None",
+"The rate falls",
+"LMI is refunded"
+],
+"hint": "Wrong input.",
+"why": "The client’s real cost is higher, so the loan may be unsuitable."
+},
+{
+"id": "7-6-t7",
+"q": "What does a good finding include?",
+"o": [
+"What, how serious, who does what next",
+"Blame",
+"A joke",
+"A guess"
+],
+"hint": "Action.",
+"why": "It helps someone fix it."
+},
+{
+"id": "7-6-t8",
+"q": "Why audit your own file before sending it?",
+"o": [
+"You find problems while they are easy to fix",
+"It is fun",
+"The lender pays you",
+"It hides mistakes"
+],
+"hint": "Early is cheap.",
+"why": "You protect the client and yourself."
+}
+],
+"file": "F13"
+}
+],
+"exam": {
+"id": "7-exam",
+"title": "Compliance exam",
+"minutes": 45,
+"file": "F14",
+"questions": [
+{
+"id": "7-x1",
+"topic": "nccp",
+"q": "The three steps of responsible lending are:",
+"o": [
+"Ask, verify, assess",
+"Sell, sign, settle",
+"Value, insure, lend",
+"Apply, approve, pay"
+],
+"hint": "In order.",
+"why": "Ask, verify, assess."
+},
+{
+"id": "7-x2",
+"topic": "nccp",
+"q": "Which fact makes a loan likely to be unsuitable?",
+"o": [
+"The client would need to sell their home to keep paying",
+"The client has two children",
+"The client is 30",
+"The client has a car"
+],
+"hint": "Hardship.",
+"why": "That is substantial hardship."
+},
+{
+"id": "7-x3",
+"topic": "bid",
+"q": "What does the conflict priority rule say?",
+"o": [
+"The client’s interests come first",
+"The lender’s come first",
+"The broker’s come first",
+"Everyone is equal"
+],
+"hint": "Who wins?",
+"why": "The client."
+},
+{
+"id": "7-x4",
+"topic": "bid",
+"q": "Loan $520,000, offset $55,000, rate 6.4%. Yearly interest?",
+"n": 29760.0,
+"u": "$",
+"calc": "465000*.064",
+"hint": "Loan minus offset.",
+"why": "$465,000 × 6.4% = $29,760."
+},
+{
+"id": "7-x5",
+"topic": "rno",
+"q": "Which is a strong goal?",
+"o": [
+"‘Repayment under $3,000, because one income stops in May.’",
+"‘Good rate.’",
+"‘Nice bank.’",
+"‘Refinance.’"
+],
+"hint": "Number and reason.",
+"why": "It is specific."
+},
+{
+"id": "7-x6",
+"topic": "rno",
+"q": "A client wants interest only because P&I is too high. What is that?",
+"o": [
+"A warning sign",
+"A good reason",
+"Normal",
+"A valuation issue"
+],
+"hint": "What happens later?",
+"why": "Repayments will rise when the period ends."
+},
+{
+"id": "7-x7",
+"topic": "papers",
+"q": "Which document is about the client?",
+"o": [
+"Preliminary Assessment",
+"Credit Guide",
+"Commission statement",
+"Licence"
+],
+"hint": "Us or them?",
+"why": "The PA is about them."
+},
+{
+"id": "7-x8",
+"topic": "papers",
+"q": "A client asks for their PA 14 months after the advice. Generally due in:",
+"o": [
+"7 business days",
+"21 business days",
+"7 years",
+"90 days"
+],
+"hint": "Within 2 years.",
+"why": "It is the shorter period."
+},
+{
+"id": "7-x9",
+"topic": "records",
+"q": "You find a note missing from March. Today is May. What date goes on the new note?",
+"o": [
+"Today’s date",
+"The March date",
+"No date",
+"Settlement date"
+],
+"hint": "Honest.",
+"why": "Say that it is a late note."
+},
+{
+"id": "7-x10",
+"topic": "records",
+"q": "How long do you keep records?",
+"o": [
+"At least 7 years",
+"12 months",
+"2 years",
+"5 years"
+],
+"hint": "Seven.",
+"why": "At least seven years."
+},
+{
+"id": "7-x11",
+"topic": "papers",
+"file": 1,
+"q": "In the file, what is wrong with the Credit Guide?",
+"o": [
+"It was given after the fact find and the recommendation",
+"It was given too early",
+"It was given in person",
+"Nothing"
+],
+"hint": "Check the dates.",
+"why": "It was given on 2 February, after the recommendation on 30 January."
+},
+{
+"id": "7-x12",
+"topic": "nccp",
+"file": 1,
+"q": "What future change does the fact find mention that the PA ignores?",
+"o": [
+"Ravi’s contract ends in July",
+"A new baby",
+"A pay rise",
+"A move overseas"
+],
+"hint": "Read the fact find.",
+"why": "The contract end is foreseeable and was not tested."
+},
+{
+"id": "7-x13",
+"topic": "bid",
+"file": 1,
+"q": "How much interest a year would they pay on the recommended loan?",
+"n": 37240.0,
+"u": "$",
+"calc": "560000*.0665",
+"hint": "No offset balance will be used.",
+"why": "$560,000 × 6.65% = $37,240."
+},
+{
+"id": "7-x14",
+"topic": "bid",
+"file": 1,
+"q": "And on the cheaper loan that was compared?",
+"n": 35392.0,
+"u": "$",
+"calc": "560000*.0632",
+"hint": "6.32%.",
+"why": "$560,000 × 6.32% = $35,392."
+},
+{
+"id": "7-x15",
+"topic": "bid",
+"file": 1,
+"q": "What is the yearly difference?",
+"n": 1848.0,
+"u": "$",
+"calc": "560000*.0033",
+"hint": "Subtract.",
+"why": "$37,240 − $35,392 = $1,848."
+},
+{
+"id": "7-x16",
+"topic": "bid",
+"file": 1,
+"q": "The reason recorded is ‘has an offset’. Why is it weak?",
+"o": [
+"The clients have almost no savings to put in it",
+"Offsets are illegal",
+"It is too long",
+"The rate is lower"
+],
+"hint": "Look at their savings.",
+"why": "An offset with $1,500 in it saves very little."
+},
+{
+"id": "7-x17",
+"topic": "nccp",
+"file": 1,
+"q": "What debt is missing from the PA?",
+"o": [
+"The $240 a month to Brightpay",
+"The rent",
+"The car insurance",
+"The phone"
+],
+"hint": "Compare the statement with the PA.",
+"why": "The statement shows it and the PA does not."
+},
+{
+"id": "7-x18",
+"topic": "records",
+"file": 1,
+"q": "Which findings are serious?",
+"a": [
+0,
+1,
+2
+],
+"o": [
+"The contract end was not tested",
+"The dearer loan has no good reason",
+"A debt is missing from the assessment",
+"The note uses a nickname",
+"The file has 40 pages"
+],
+"hint": "Harm or law.",
+"why": "Three could mean the loan is unsuitable or not in their interests."
+}
+]
+},
+"files": {
+"F13": {
+"title": "File 13: Audit file, Hannah and Pete Doyle",
+"docs": [
+{
+"name": "Timeline",
+"head": "File timeline",
+"meta": [
+"Broker file, January 2027"
+],
+"rows": [
+[
+"Credit Guide",
+"5 January 2027, by email"
+],
+[
+"Fact find",
+"11 January 2027"
+],
+[
+"Documents checked",
+"15 January 2027"
+],
+[
+"Application sent",
+"19 January 2027"
+],
+[
+"Preliminary Assessment",
+"21 January 2027"
+]
+]
+},
+{
+"name": "Fact find",
+"head": "Fact find extract",
+"meta": [
+"11 January 2027"
+],
+"rows": [
+[
+"Goal 1",
+"‘Wants a competitive rate and good service’"
+],
+[
+"Goal 2",
+"‘Plans to stay 8 years’"
+],
+[
+"Goal 3",
+"‘Wants to keep $25,000 handy for repairs’"
+],
+[
+"Future",
+"Hannah expects unpaid leave from June to October"
+]
+]
+},
+{
+"name": "Recommendation",
+"head": "Loan comparison",
+"meta": [
+"Loan $480,000, 30 years"
+],
+"rows": [
+[
+"Lender A",
+"6.30%, offset, commission 0.65%"
+],
+[
+"Lender B (chosen)",
+"6.55%, offset, commission 0.70%"
+],
+[
+"Reason given",
+"None"
+]
+]
+},
+{
+"name": "Assessment extract",
+"head": "Preliminary Assessment",
+"meta": [
+"21 January 2027"
+],
+"rows": [
+[
+"Income used",
+"Both salaries, full year"
+],
+[
+"Result",
+"Surplus $240 a month"
+]
+]
+}
+]
+},
+"F14": {
+"title": "File 14: Audit file, Ravi and Meera Shah",
+"docs": [
+{
+"name": "Timeline",
+"head": "File timeline",
+"meta": [
+"Broker file, January to February 2027"
+],
+"rows": [
+[
+"Fact find",
+"18 January 2027"
+],
+[
+"Documents checked",
+"25 January 2027"
+],
+[
+"Preliminary Assessment",
+"29 January 2027"
+],
+[
+"Recommendation",
+"30 January 2027"
+],
+[
+"Credit Guide",
+"2 February 2027"
+],
+[
+"Application sent",
+"4 February 2027"
+]
+]
+},
+{
+"name": "Fact find",
+"head": "Fact find extract",
+"meta": [
+"18 January 2027"
+],
+"rows": [
+[
+"Goal",
+"‘Lowest cost over time. Savings are mostly used for the deposit, about $1,500 left.’"
+],
+[
+"Ravi",
+"IT contractor, contract ends 31 July 2027, not renewed yet"
+],
+[
+"Meera",
+"Permanent, full-time"
+]
+]
+},
+{
+"name": "Recommendation",
+"head": "Loan comparison",
+"meta": [
+"Loan $560,000, 30 years"
+],
+"rows": [
+[
+"Loan 1",
+"6.32%, no offset"
+],
+[
+"Loan 2 (chosen)",
+"6.65%, with offset"
+],
+[
+"Reason given",
+"‘Has an offset’"
+]
+]
+},
+{
+"name": "Assessment extract",
+"head": "Preliminary Assessment",
+"meta": [
+"29 January 2027"
+],
+"rows": [
+[
+"Income used",
+"Both incomes, no end date noted"
+],
+[
+"Debts",
+"Credit card, limit $5,000"
+],
+[
+"Result",
+"Surplus $310 a month"
+]
+]
+},
+{
+"name": "Everyday account",
+"head": "Example Bank (fictional): everyday",
+"meta": [
+"Ravi and Meera Shah",
+"January 2027"
+],
+"table": {
+"cols": [
+"Date",
+"Description",
+"Out",
+"In",
+"Balance"
+],
+"rows": [
+[
+"01 Jan",
+"Opening balance",
+"",
+"",
+"4,120.00"
+],
+[
+"05 Jan",
+"RENT",
+"1,250.00",
+"",
+"2,870.00"
+],
+[
+"08 Jan",
+"BRIGHTPAY LOAN",
+"240.00",
+"",
+"2,630.00"
+],
+[
+"14 Jan",
+"SALARY M SHAH",
+"",
+"3,015.40",
+"5,645.40"
+],
+[
+"15 Jan",
+"R SHAH CONTRACTING",
+"",
+"4,800.00",
+"10,445.40"
+],
+[
+"19 Jan",
+"RENT",
+"1,250.00",
+"",
+"9,195.40"
+],
+[
+"28 Jan",
+"SALARY M SHAH",
+"",
+"3,015.40",
+"12,210.80"
+]
+]
+}
+}
+]
+}
+}
+}
